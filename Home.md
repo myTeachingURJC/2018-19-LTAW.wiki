@@ -7,50 +7,29 @@
 * **Cuatrimestre**: 2Q
 * **Teoría**: Martes, de 11 a 13h 
 * **Laboratorio**: Lunes, de 11 a 13h (L3.210 Laboratorios III)
-* **Créditos**: 
+* **Créditos**: 6
 * **Descripción**: Estudiar el campo de los servicios multipledia a través de Internet, centrándonos en las **tecnologías de servidor**: Node .js, django, electron...
 
 # Contenidos
 
-### Bloque I: Introducción
-
-* **Tema 1**. [Introducción a las tecnologías web](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web)
-* **Tema 2**. Protocolos: HTTP
-
-### Bloque II: Web cliente
-
-* **Tema 3**. HTML5
-* **Tema 4**. CSS
-* **Tema 5**. Javascript
-* **Tema 6**. Elementos de audio y vídeo
-
-### Bloque III: Multimedia
-
-* **Tema 7**. Codificación multimedia
-* **Tema 8**. Comunicación multimedia
-* **Tema 9**. Streaming
+TODO
 
 
 # Profesores
 
+* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 * [Juan González-Gómez](https://github.com/Obijuan)
 
 # Estudiantes
 
-* [Nieves Canas Martín](https://github.com/nievescanas) ([CV](https://nievescanas.github.io/2018-19-CSAAI-mi-CV/))
-* [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/))
-
 TODO
 
-# Autor
+# Autores
 
+* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
-
-# Creditos
-
-* Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
 # Licencia
 
