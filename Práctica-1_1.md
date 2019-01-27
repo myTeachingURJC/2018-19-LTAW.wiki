@@ -8,7 +8,7 @@
 * [Enunciado Práctica 1-1](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#enunciado-pr%C3%A1ctica-1)
   * [Componentes obligatorios](#componentes-obligatorios)
 * [Herramientas](#herramientas)
-* [Actividades](#actividades)
+* [Actividades](#actividades-guiadas)
   * [Preparar el entorno en Github](#preparar-el-entorno-en-github)
   * [Manejo de github desde la interfaz de Atom](#manejo-de-github-desde-la-interfaz-de-atom)
   * [Instalación de node.js 10.15.0 LTS](#instalaci%C3%B3n-de-nodejs-10150-lts)
