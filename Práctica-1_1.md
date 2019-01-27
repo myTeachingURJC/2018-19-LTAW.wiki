@@ -300,6 +300,7 @@ $ npm start
 
 Esto lanza el **servidor web**. Ahora desde el **navegador local** nos conectamos a la URL: [http://localhost:8080/](http://localhost:8080/). En el navegador veremos el texto "Hello world!"
 
+Para **detener** el servidor, pulsamos **control-C** desde el terminal donde lo hemos lanzado
 
 (TODO)
 
