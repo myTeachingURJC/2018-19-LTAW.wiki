@@ -62,6 +62,22 @@ Github lo podéis manejar como queráis. En esta primera sesión vamos a ver un 
 
 * **Abrir el navegador** y **comprobar** que efectivamente se han subido los cambios
 
+### Instalación de Node.js 10.15.0 LTS
+
+La versión que vamos a utilizar es la **10.15.0 LTS**. Es multiplataforma: Linux, Mac, Windows. [Se puede descargar desde aquí](https://nodejs.org/es/)
+
+#### Instalación en Ubuntu 8.04
+
+Se instala muy fácilmente en **Ubuntu 8.04** con los siguientes **comandos**:
+
+```
+sudo apt-get install curl
+
+curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+
+sudo apt-get install nodejs
+```
+
 ### Arrancando Node.js: Modo intérprete
 
 (TODO)
