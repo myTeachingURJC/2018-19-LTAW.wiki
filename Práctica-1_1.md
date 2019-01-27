@@ -273,6 +273,33 @@ $
 
 ### Mi primer servidor web en nodejs
 
+En una carpeta nueva, creamos los ficheros:
+
+* [server.js](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/server/server.js)
+* [package.json](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/server/package.json)
+
+Este es un servidor web "Hola mundo", que lo único que hace es generar una **respuesta en HTML** cada vez que recibe una **petición** en el **puerto 8080**
+
+```javascript
+var http = require('http');
+
+http.createServer(function (req, res) {
+  res.writeHead(200, {'Content-Type': 'text/html'});
+  res.end('Hello World!');
+}).listen(8080);
+```
+
+Lo arrancamos con **npm start**:
+
+```
+$ npm start
+
+> web-server@0.0.1 start /home/obijuan/develop/myTeachingURJC/2018-19-LTAW/wiki/L01-Practica-1/downloads/server
+> node server.js
+```
+
+Esto lanza el **servidor web**. Ahora desde el **navegador local** nos conectamos a la URL: [http://localhost:8080/](http://localhost:8080/). En el navegador veremos el texto "Hello world!"
+
 
 (TODO)
 
