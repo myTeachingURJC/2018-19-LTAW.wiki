@@ -199,8 +199,18 @@ Un ejemplo de **package.json** es este (está en [formato JSON](https://es.wikip
     "url": "https://github.com/myTeachingURJC/2018-19-LTAW.git"
   }
 }
+```
+
+La herramienta **npm** nos **instala las dependencias** necesarias, y nos **comprueba** si el proyecto es correcto. Ejecutamos este comando:
 
 ```
+$ npm install
+up to date in 1.136s
+found 0 vulnerabilities
+$
+```
+
+En nuestro caso, **NO** nos instala nada porque no tenemos dependencias. Cualquier error de sintaxis en el fichero package.json se mostrará en la consola, bien como warning o bien como error
 
 (TODO)
 
