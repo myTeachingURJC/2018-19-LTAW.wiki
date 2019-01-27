@@ -47,6 +47,20 @@ Github lo podéis manejar como queráis. En esta primera sesión vamos a ver un 
    * En la entrada "To Directory", poner la ruta del directorio local donde clonar el repo
    * Apretar el botón de **Clone**
 
+* **Abrir el README de la práctica 1**, y hacer alguna **modificación** para aprender a subirlo a github. Por ejemplo añadir el título de la práctica: "Práctica 1: Servidor web de una tienda" 
+
+* **Grabar el fichero**. Automáticamente veréis que su nombre (y los directorios donde está alojado) cambian a color naranja. Esto indica que es un archivo que tiene cambios con respecto a lo que está en el repositorio (versión anterior)
+
+*  **Añadir los cambios**. En la ventana de la derecha (Git) hacemos **doble click** sobre el fichero Practica-1/README, para añadirlo como cambio. Pasará a la ventana inferior
+
+*  **Hacer el commit**. Ahora escribirmos un comentario en la ventana "Commit message" (es obligatorio escribir siempre un mensaje en cada commit) y pulsamos el botón de **Commit to master**
+
+* **Hacer un push** para enviarlo a nuestro repositorio remoto. Pulsamos en la parte inferior, en el botón de **Push**
+
+* Nos pedirá nuestros datos para iniciar **sesión en github** y se subirán los cambios
+
+* **Abrir el navegador** y **comprobar** que efectivamente se han subido los cambios
+
 (TODO)
 
 # Autores
