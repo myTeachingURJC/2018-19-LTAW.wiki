@@ -136,7 +136,7 @@ obijuan@Dagobah:~/Practica-1$
 
 Escribimos el siguiente programa hola mundo en el fichero hello.js:
 
-```nodejs
+```javascript
 //-- Programa hola mundo en node.js
 console.log("¡Hola mundo!");
 
