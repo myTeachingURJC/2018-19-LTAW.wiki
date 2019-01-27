@@ -134,7 +134,7 @@ obijuan@Dagobah:~/Practica-1$
 
 ### Probando el "Hola mundo"
 
-Escribimos el siguiente programa hola mundo en el fichero hello.js:
+Escribimos el siguiente programa **hola mundo** en el fichero [hello.js](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/hello/hello.js):
 
 ```javascript
 //-- Programa hola mundo en node.js
@@ -144,6 +144,32 @@ console.log("¡Hola mundo!");
 process.stdout.write(".......\n")
 ```
 
+Y lo **ejecutamos** así:
+
+```
+$ node hello.js 
+¡Hola mundo!
+.......
+$
+```
+
+También lo podemos arrancar en **modo interactivo** con la orden **.load hello.js**
+
+```
+$ node
+> .load hello.js
+//-- Programa hola mundo en node.js
+console.log("¡Hola mundo!");
+//-- Otra forma de imprimir
+process.stdout.write(".......\n")
+ 
+¡Hola mundo!
+.......
+true
+>
+```
+
+### Mi primer projecto nodejs
 
 (TODO)
 
