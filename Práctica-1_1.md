@@ -131,6 +131,8 @@ Para **salir del modo interactivo** escribirmos el **comando .exit** o bien le d
 obijuan@Dagobah:~/Practica-1$
 ```
 
+### Probando el "Hola mundo"
+
 (TODO)
 
 # Autores
