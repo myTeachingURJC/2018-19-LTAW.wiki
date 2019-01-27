@@ -15,7 +15,7 @@
     * [Instalación en Ubuntu 8.04](#instalaci%C3%B3n-en-ubuntu-804)
   * [Arrancando Node.js: Modo intérprete](#arrancando-nodejs-modo-int%C3%A9rprete)
   * [Probando el "Hola mundo"](#probando-el-hola-mundo)
-  * [Mi primer proyecto nodejs](#mi-primer-projecto-nodejs)
+  * [Mi primer proyecto nodejs](#mi-primer-proyecto-nodejs)
 
 
 ## Enunciado Práctica 1
@@ -170,7 +170,7 @@ true
 >
 ```
 
-### Mi primer projecto nodejs
+### Mi primer proyecto nodejs
 
 Todos los **proyectos en node** incluyen un fichero denominado **package.json** que contiene **información** sobre el proyecto. La información contenido en ese fichero la usa el gestor de paquetes **npm**
 
