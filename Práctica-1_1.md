@@ -1,7 +1,12 @@
 # Sesión Laboratorio 1: Práctica 1-1
 
 * **Tiempo**: 2h
-* **Objetivos de la sesión**:
+* **Objetivos de la sesión**: 
+  * Toma de contacto con node
+  * Aprender a manejar github desde Atom
+  * Saber hacer programas simples con node
+  * Poner en marcha un servidor web muy básico
+
 
 ## Contenido 
 
