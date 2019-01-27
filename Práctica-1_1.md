@@ -2,8 +2,10 @@
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**:
- 
-TODO
+
+## Contenido 
+
+* 
 
 ## Enunciado Práctica 1
 
