@@ -97,8 +97,39 @@ $ npm -v
 6.4.1
 ```
 
+Node.js es un **intérprete** (igual que python). Podemos pasarle el fichero **javascript** que queremos que ejecute, o bien podemos hacer pruebas en **modo interactivo**
 
-Node.js es un intérprete (igual que python). Podemos 
+* **Lanzamos node**. Nos aparecerá un prompt ">" donde podemos escribir directamente código en **javascript**
+
+```
+$ node
+> 
+```
+
+* **Nuestra primera instrucción**.  Probamos a **imprimir un mensaje** en la consola. Una forma de hacerlo es con el método **console.log()**
+
+```
+> console.log("hola")
+hola
+undefined
+>
+```
+
+La función console.log() añade siempre al final un **retorno de línea**. También podemos imprimir información en la consola usando el método **process.stdout.write()**
+
+```
+> process.stdout.write("hola\n")
+hola
+true
+>
+```
+
+Para **salir del modo interactivo** escribirmos el **comando .exit*** o bien le damos a control-C dos veces (En las máquinas Linux también salimos apretando control-D)
+
+```
+> .exit
+obijuan@Dagobah:~/Practica-1$
+```
 
 (TODO)
 
