@@ -303,7 +303,7 @@ $ npm start
 Arrancando servidor...
 ```
 
-Esto lanza el **servidor web**. Ahora desde el **navegador local** nos conectamos a la URL: [http://localhost:8080/](http://localhost:8080/). En el navegador veremos el texto "Hello world!". En la terminal veremos el mensaje "Petición atendida" cada vez que un cliente se conecta:
+Esto lanza el **servidor web**. Ahora desde el **navegador local** nos conectamos a la URL: [http://localhost:8080/](http://localhost:8080/). En el navegador veremos el texto "Hello world!". En la terminal veremos el mensaje **"Petición atendida"** cada vez que un cliente se conecta:
 
 ```
 obijuan@Dagobah:~/develop/myTeachingURJC/2018-19-LTAW/wiki/L01-Practica-1/downloads/server$ npm start
