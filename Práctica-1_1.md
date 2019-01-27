@@ -25,9 +25,25 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 ## Actividades
 
+Actividades **guiadas** por el profesor. Haremos lo siguiente:
+
+### Preparar el entorno en github
+
 * **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
 
 * **Haz un fork** del repositorio [2018-19-LTAW-practicas](https://github.com/myTeachingURJC/2018-19-LTAW-practicas). Contiene la estructura (plantilla) para que hagas tus prácticas ahí
+
+### Manejo de github desde la interfaz de Atom
+
+Github lo podéis manejar como queráis. En esta primera sesión vamos a ver un mini-tutorial de cómo manejar github desde la **interfaz gráfica de Atom**
+
+* **Clonar** el repositorio 2018-19-LTAW-practicas que tienes en **tu página de github**
+   * Abrir el Atom
+   * Ir a View/Toggle Command Palette y escribir "clone"
+   * Pulsar en la opción: **Github:Clone**
+   * En la entrada "Clone from" copiar la URL del repositorio a clonar
+   * En la entrada "To Directory", poner la ruta del directorio local donde clonar el repo
+   * Apretar el botón de "Clone"
 
 (TODO)
 
