@@ -212,6 +212,65 @@ $
 
 En nuestro caso, **NO** nos instala nada porque no tenemos dependencias. Cualquier error de sintaxis en el fichero package.json se mostrará en la consola, bien como warning o bien como error
 
+### npm start: Añadiedo script de arranque
+
+Los proyectos de **node.js** típicamente se usan mediante estos **dos comandos**:
+
+* **npm install** --> Comprueba el proyecto e instala todas las dependencias necesarias
+* **npm start** --> Ejecuta el proyecto
+
+En el fichero **package.json**, podemos añadir la entrada "sripts" donde definir cómo arranca nuestro programa, o cómo se realizan test. Añadiremos el objetivo "start" para ejecutar nuestro programa hola mundo, y el objetivo "test" que simplemente llama a node con la opción -v:
+
+```
+{
+  "name": "hello",
+  "description": "Proyecto hola mundo",
+  "keywords": [
+    "ltaw",
+    "test"
+  ],
+  "version": "0.0.1",
+  "author": "Juan Gonzalez-Gómez (Obijuan)",
+  "main": "hello.js",
+  "devDependencies": {},
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/myTeachingURJC/2018-19-LTAW.git"
+  },
+  "scripts": {
+    "start": "node hello.js",
+    "test": "node -v"
+  }
+}
+```
+
+Ahora ejecutamos el hola mundo scribiendo el comando "npm start":
+
+```
+$ npm start
+
+> hello@0.0.1 start /home/obijuan/develop/myTeachingURJC/2018-19-LTAW/wiki/L01-Practica-1/downloads/hello2
+> node hello.js
+
+¡Hola mundo!
+.......
+$
+```
+
+y probamos también el **objetivo test**:
+
+```
+$ npm test
+
+> hello@0.0.1 test /home/obijuan/develop/myTeachingURJC/2018-19-LTAW/wiki/L01-Practica-1/downloads/hello2
+> node -v
+
+v10.15.0
+$
+```
+
+
 (TODO)
 
 # Autores
