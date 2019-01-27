@@ -15,7 +15,7 @@
     * [Instalación en Ubuntu 8.04](#instalaci%C3%B3n-en-ubuntu-804)
   * [Arrancando Node.js: Modo intérprete](#arrancando-nodejs-modo-int%C3%A9rprete)
   * [Probando el "Hola mundo"](#probando-el-hola-mundo)
-  * [Mi primer proyecto nodejs](h#mi-primer-projecto-nodejs)
+  * [Mi primer proyecto nodejs](#mi-primer-projecto-nodejs)
 
 
 ## Enunciado Práctica 1
