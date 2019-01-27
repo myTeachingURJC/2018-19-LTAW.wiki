@@ -172,6 +172,36 @@ true
 
 ### Mi primer projecto nodejs
 
+Todos los **proyectos en node** incluyen un fichero denominado **package.json** que contiene **información** sobre el proyecto. La información contenido en ese fichero la usa el gestor de paquetes **npm**
+
+En nuestro [proyecto Hola mundo](https://github.com/myTeachingURJC/2018-19-LTAW/tree/master/wiki/L01-Practica-1/downloads/hello) debemos tener **dos ficheros** al menos:
+
+* **hello.js**
+* **package.json**
+
+Un ejemplo de **package.json** es este (está en [formato JSON](https://es.wikipedia.org/wiki/JSON))
+
+```json
+{
+  "name": "hello",
+  "description": "Proyecto hola mundo",
+  "keywords": [
+    "ltaw",
+    "test"
+  ],
+  "version": "0.0.1",
+  "author": "Juan Gonzalez-Gómez (Obijuan)",
+  "main": "hello.js",
+  "devDependencies": {},
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/myTeachingURJC/2018-19-LTAW.git"
+  }
+}
+
+```
+
 (TODO)
 
 # Autores
