@@ -24,7 +24,7 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 ## Actividades
 
-* Créate una cuenta de Github (si es que no la tienes ya). Envía tu nombre real y tu usuario de github en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
+* **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
 
 (TODO)
 
