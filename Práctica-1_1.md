@@ -11,6 +11,7 @@
 * [Actividades](#actividades)
   * [Preparar el entorno en Github](#preparar-el-entorno-en-github)
   * [Manejo de github desde la interfaz de Atom](#manejo-de-github-desde-la-interfaz-de-atom)
+  * [Arrancando Node.js: Modo intérprete](#arrancando-nodejs-modo-int%C3%A9rprete)
 
 ## Enunciado Práctica 1
 
