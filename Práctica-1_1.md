@@ -14,6 +14,7 @@
   * [Instalación de node.js 10.15.0 LTS](#instalaci%C3%B3n-de-nodejs-10150-lts)
     * [Instalación en Ubuntu 8.04](#instalaci%C3%B3n-en-ubuntu-804)
   * [Arrancando Node.js: Modo intérprete](#arrancando-nodejs-modo-int%C3%A9rprete)
+  * [Probando el "Hola mundo"](#probando-el-hola-mundo)
 
 
 ## Enunciado Práctica 1
