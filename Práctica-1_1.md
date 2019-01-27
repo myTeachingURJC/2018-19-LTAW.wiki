@@ -134,6 +134,17 @@ obijuan@Dagobah:~/Practica-1$
 
 ### Probando el "Hola mundo"
 
+Escribimos el siguiente programa hola mundo en el fichero hello.js:
+
+```nodejs
+//-- Programa hola mundo en node.js
+console.log("¡Hola mundo!");
+
+//-- Otra forma de imprimir
+process.stdout.write(".......\n")
+```
+
+
 (TODO)
 
 # Autores
