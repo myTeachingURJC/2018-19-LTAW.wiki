@@ -10,6 +10,7 @@
 * [Herramientas](#herramientas)
 * [Actividades](#actividades)
   * [Preparar el entorno en Github](#preparar-el-entorno-en-github)
+  * [Manejo de github desde la interfaz de Atom](#manejo-de-github-desde-la-interfaz-de-atom)
 
 ## Enunciado Práctica 1
 
