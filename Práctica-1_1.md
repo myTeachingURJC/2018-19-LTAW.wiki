@@ -27,7 +27,7 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 * **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
 
-* **Haz un fork** del repositorio [2018-19-LTAW-practicas](). Contiene la estructura (plantilla) para que hagas tus prácticas ahí
+* **Haz un fork** del repositorio [2018-19-LTAW-practicas](https://github.com/myTeachingURJC/2018-19-LTAW-practicas). Contiene la estructura (plantilla) para que hagas tus prácticas ahí
 
 (TODO)
 
