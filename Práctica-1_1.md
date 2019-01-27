@@ -124,7 +124,7 @@ true
 >
 ```
 
-Para **salir del modo interactivo** escribirmos el **comando .exit*** o bien le damos a control-C dos veces (En las máquinas Linux también salimos apretando control-D)
+Para **salir del modo interactivo** escribirmos el **comando .exit** o bien le damos a control-C dos veces (En las máquinas Linux también salimos apretando control-D)
 
 ```
 > .exit
