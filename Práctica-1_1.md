@@ -61,6 +61,8 @@ Github lo podéis manejar como queráis. En esta primera sesión vamos a ver un 
 
 * **Abrir el navegador** y **comprobar** que efectivamente se han subido los cambios
 
+### Arrancando Node.js: Modo intérprete
+
 (TODO)
 
 # Autores
