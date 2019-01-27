@@ -9,6 +9,7 @@
   * [Componentes obligatorios](#componentes-obligatorios)
 * [Herramientas](#herramientas)
 * [Actividades](#actividades)
+  * [Preparar el entorno en Github](#preparar-el-entorno-en-github)
 
 ## Enunciado Práctica 1
 
