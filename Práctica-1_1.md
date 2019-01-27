@@ -45,7 +45,7 @@ Github lo podéis manejar como queráis. En esta primera sesión vamos a ver un 
    * Pulsar en la opción: **Github:Clone**
    * En la entrada "Clone from" copiar la URL del repositorio a clonar
    * En la entrada "To Directory", poner la ruta del directorio local donde clonar el repo
-   * Apretar el botón de "Clone"
+   * Apretar el botón de **Clone**
 
 (TODO)
 
