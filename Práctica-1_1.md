@@ -11,6 +11,7 @@
 * [Actividades](#actividades)
   * [Preparar el entorno en Github](#preparar-el-entorno-en-github)
   * [Manejo de github desde la interfaz de Atom](#manejo-de-github-desde-la-interfaz-de-atom)
+  * [Instalación de node.js 10.15.0 LTS](#instalaci%C3%B3n-de-nodejs-10150-lts)
   * [Arrancando Node.js: Modo intérprete](#arrancando-nodejs-modo-int%C3%A9rprete)
 
 ## Enunciado Práctica 1
