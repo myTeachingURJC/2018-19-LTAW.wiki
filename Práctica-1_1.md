@@ -37,7 +37,7 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 ### Manejo de github desde la interfaz de Atom
 
-Github lo podéis manejar como queráis. En esta primera sesión vamos a ver un mini-tutorial de cómo manejar github desde la **interfaz gráfica de Atom**
+Github lo podéis manejar como queráis. En esta primera sesión vamos a ver un **mini-tutorial** de cómo manejar github desde la **interfaz gráfica de Atom**
 
 * **Clonar** el repositorio 2018-19-LTAW-practicas que tienes en **tu página de github**
    * Abrir el Atom
