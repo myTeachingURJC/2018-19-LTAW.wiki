@@ -11,10 +11,28 @@
 
 ## Actividades guiadas
 
-(TODO)
-
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
+### Ejemplo 1: Lectura de un fichero de texto
+
+Los **ficheros** se leen desde los programas de node.js usando el [módulo fs](https://nodejs.org/api/fs.html)
+
+* Crea un fichero de texto: **test.txt** y guardalo
+* Ejecuta este programa en node (**fs_test1.js**). Simplemente abre el fichero e imprime en pantalla su contenido
+
+```
+var fs = require('fs');
+
+//-- Funcion llamada cuando se ha terminado de leer el fichero
+function show_file(err, data) {
+    console.log(data)
+}
+
+//-- Leer el fichero. Al terminar se invoca a la función show_file
+fs.readFile('test.txt', 'utf8', show_file);
+```
+
+(TODO)
 
 ## Actividades NO guiadas
 
