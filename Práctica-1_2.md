@@ -20,7 +20,7 @@ Los **ficheros** se leen desde los programas de node.js usando el [módulo fs](h
 * Crea un fichero de texto: **test.txt** y guardalo
 * Ejecuta este programa en node (**fs_test1.js**). Simplemente abre el fichero e imprime en pantalla su contenido
 
-```
+```javascript
 var fs = require('fs');
 
 //-- Funcion llamada cuando se ha terminado de leer el fichero
