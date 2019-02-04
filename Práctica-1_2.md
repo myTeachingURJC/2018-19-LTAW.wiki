@@ -8,6 +8,8 @@
 ## Contenido 
 
 * [Actividades guiadas](#actividades-guiadas)
+  * [Ejemplo 1: Lectura de un fichero de texto](#ejemplo-1-lectura-de-un-fichero-de-texto)
+
 (TODO)
 
 ## Actividades guiadas
