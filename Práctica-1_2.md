@@ -147,6 +147,8 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 ---> Final del fichero
 ```
 
+### Ejemplo 4: Operador => 
+
 (TODO)
 
 ## Actividades NO guiadas
