@@ -229,6 +229,48 @@ ENOENT: no such file or directory, open 'test2.txt'
 $
 ``` 
 
+## Actividades guidas: módulo http
+
+Actividades **guiadas** por el profesor, para entender el [Módulo http](https://nodejs.org/api/http.html) de node.js
+
+### Ejemplo 7: Creando un servidor "nulo"
+
+Vamos a entender mejor el funcionamiento del **módulo http**, y de los **servidores** que creamos con él. Emmpezaremos por un **servidor** todavía más **básico**: No responde a las peticiones, simplemente nos notifica por la consola cada vez que llega una
+
+```javascript
+var http = require('http');
+
+console.log("Arrancando servidor...")
+
+//-- Configurar el servidor. Cada vez que llegue una peteicion se emite un
+//-- evento y se invoa a la funcion server_req
+server = http.createServer(server_req)
+
+//-- Funcion de retrollamada de servicio de las peticiones
+//-- No se devuelve mensaje, se indica en consola que ha llegado
+//-- una peticion
+function server_req(req, res) {
+  console.log("---> Peticion recibida")
+}
+
+//-- Queremos que el servidor escuche peticiones en puerto 8080
+server.listen(8080);
+```
+
+* Al **ejecutarlo** obtenemos esta salida:
+
+```
+$ node http-test1.js 
+Arrancando servidor...
+
+
+```
+
+y se queda esperando a que lleguen peticiones. Si nos conectamos a [esta URL local](http://localhost:8080) desde nuestro navegador, en la consola aparecerá el mensaje de **petición recibida**:
+
+```
+
+```
 (TODO)
 
 ## Actividades NO guiadas
