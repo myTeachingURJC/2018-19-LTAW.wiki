@@ -134,7 +134,7 @@ En el **tercer** parámetro de readFile() se ha incluido directamente la **funci
 
 **Lanzar la lectura** del fichero test.txt y **seguir ejecutando instrucciones**. Cuando el fichero se haya leido, ejecutar las instrucciones que están entre llaves
 
-Por supuesto la salida es exactamente la misma que en el ejemplo anterior
+Por supuesto la **salida** es exactamente la misma que en el ejemplo anterior
 
 ```javascript
 $ node fs_test3.js 
