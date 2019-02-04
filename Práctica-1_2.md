@@ -145,7 +145,7 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 (contenido del fichero de prueba)
 
 ---> Final del fichero
-``
+```
 
 (TODO)
 
