@@ -195,6 +195,39 @@ Pero como nuestro programa no lo tiene en cuenta, simplemente **imprime** el con
 
 ### Ejemplo 6: Procesando errores
 
+Es muy importante gestionar los errores. Para detectar si hay algún error al leer el fichero, hay que comprobar si el **parámetro err** está definido. En caso contrario todo habrá ido bien y los datos estarán en el parámetro data
+
+El **objeto err** tiene la **propiedad message** que contiene la cadena con el **mensaje de error**, para tener una pista de qué es lo que lo ha originado
+
+```
+var fs = require('fs');
+
+//-- Leer el fichero
+fs.readFile('test2.txt', 'utf8', (err, data) => {
+    if (err) {
+      console.log()
+      console.log("-------> ERROR!!")
+      console.log(err.message)
+      console.log()
+    }
+    else { //-- Lectura normal, cuando no hay errores
+      console.log("---> Comienzo del fichero leido")
+      console.log(data)
+      console.log("---> Final del fichero")
+    }
+});
+```
+
+Si **ejecutamos** el programa haciendo que lea un **archivo inexistente**, obtendremos lo siguiente:
+
+```
+$ node fs_test6.js 
+
+-------> ERROR!!
+ENOENT: no such file or directory, open 'test2.txt'
+
+$
+``` 
 
 (TODO)
 
