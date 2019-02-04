@@ -360,6 +360,26 @@ Arrancando servidor...
   'upgrade-insecure-requests': '1' }
 ```
 
+### Ejemplo 10: Accediendo a la cabecera
+
+En realidad, el atributo **headers** es un **objecto**, que está definido en el formado [JSON](https://es.wikipedia.org/wiki/JSON)
+
+Los elementos que no están entre comillas son accesibles colocando un punto y a continuación su nombre. Así, por ejemplo para acceder a la propiedad host, podemos usar:  **req.headers.host**. Para acceder al atributo 'user-agent' usamos: req.headers['user-agent']
+
+```javascript
+var http = require('http');
+
+console.log("Arrancando servidor...")
+
+//-- Configurar y lanzar el servidor. Por cada peticion recibida
+//-- se imprime un mensaje en la consola
+http.createServer((req, res) => {
+  console.log("---> Peticion recibida")
+  console.log("HOST: " + req.headers.host)
+  console.log("USER AGENT: " + req.headers['user-agent'])
+}).listen(8080);
+
+```
 
 
 (TODO)
