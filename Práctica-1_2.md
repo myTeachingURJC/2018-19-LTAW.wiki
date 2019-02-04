@@ -280,6 +280,25 @@ Arrancando servidor...
 
 ```
 
+### Ejemplo 8: Servidor "nulo" más compacto
+
+Modificamos el ejemplo anterior para que tenga el mismo comportamiento, pero usando una **notación más compacta**: incorporamos la función de retrollama en el argumento de **createServer()**
+
+```javascript
+var http = require('http');
+
+console.log("Arrancando servidor...")
+
+//-- Configurar el servidor. Cada vez que llegue una peteicion se emite un
+//-- evento y se invoa a la funcion server_req
+server = http.createServer((req, res) => {
+  console.log("---> Peticion recibida")
+});
+
+//-- Queremos que el servidor escuche peticiones en puerto 8080
+server.listen(8080);
+```
+
 (TODO)
 
 ## Actividades NO guiadas
