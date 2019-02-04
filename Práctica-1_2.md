@@ -412,11 +412,10 @@ Recurso solicitado (URL): /hola
 Recurso solicitado (URL): /tienda/producto1.html
 ```
 
-(TODO)
-
 ## Actividades NO guiadas
 
-(TODO)
+* Continúa con la creación del servidor web para tu tienda
+* Para devolver el recurso solicitado tendrás que acceder al sistema de ficheros, leer los ficheros pedidos y meterlos en el mensaje de respuesta. La API sobre el mensaje de respuesta está en [este enlace](https://nodejs.org/api/http.html#http_class_http_serverresponse)
 
 # Autores
 
