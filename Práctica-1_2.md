@@ -268,7 +268,7 @@ Arrancando servidor...
 
 ```
 
-y se queda esperando a que lleguen peticiones. Si nos conectamos a [esta URL local](http://localhost:8080) desde nuestro navegador, en la consola aparecerá el mensaje de **petición recibida**:
+y se queda **esperando** a que lleguen peticiones. Si nos conectamos a [esta URL local](http://localhost:8080) desde nuestro navegador, en la consola aparecerá el mensaje de **petición recibida**:
 
 ```
 $ node http-test1.js 
