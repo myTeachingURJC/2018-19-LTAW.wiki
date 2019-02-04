@@ -317,6 +317,10 @@ http.createServer((req, res) => {
 El **funcionamiento es exactamente el mismo** que en el ejemplo anterior
 
 
+### Ejemplo 9: Mensaje de petición
+
+Cada vez que se recibe una petición, llega un [mensaje de entrada](https://nodejs.org/api/http.html#http_class_http_incomingmessage), con los datos de la petición (incoming message). Desde la página con la API del módulo http encontramos más información: [Class http_incomingmessage](https://nodejs.org/api/http.html#http_class_http_incomingmessage)
+
 (TODO)
 
 ## Actividades NO guiadas
