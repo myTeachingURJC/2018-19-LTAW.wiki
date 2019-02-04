@@ -52,6 +52,44 @@ El módulo fs invoca a esta función y le pasa dos parámetros:
 * **Err**: es un objecto que tiene información sobre el error producido. Cuando es NULL significa que NO hay error
 * **Data**: Los datos que se han leido del fichero. Si le hemos indicado el parámetro "UTF8", estos datos serán una cadena (string)
 
+### Ejemplo 2: ¡Javascript es un lenguaje orientado a eventos!
+
+No hay que perder de vista que javascript es un lenguaje orientado a eventos. ¿Qué ocurre si modificamos el programa anterior de la siguiente manera? ¿En qué orden aparecerán los mensajes en la consola?
+
+```javascript
+var fs = require('fs');
+
+console.log("Este mensaje está AL COMIENZO del código")
+
+//-- Leer el fichero. Al terminar se invoca a la función show_file
+fs.readFile('test.txt', 'utf8', show_file);
+
+//-- Funcion llamada cuando se ha terminado de leer el fichero
+function show_file(err, data) {
+    console.log("---> Comienzo del fichero leido")
+    console.log(data)
+    console.log("---> Final del fichero")
+}
+
+console.log("Este mensaje está al FINAL del código")
+```
+
+* **Ejecutar el código** y probarlo. La salida es así:
+
+```
+$ node fs_test2.js 
+Este mensaje está AL COMIENZO del código
+Este mensaje está al FINAL del código
+---> Comienzo del fichero leido
+En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
+(contenido del fichero de prueba)
+
+---> Final del fichero
+$
+``` 
+
+¿¿¿WTF???
+
 (TODO)
 
 ## Actividades NO guiadas
