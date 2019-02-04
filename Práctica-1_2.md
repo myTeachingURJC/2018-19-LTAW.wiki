@@ -110,6 +110,42 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 ---> Final del fichero
 ```
 
+### Ejemplo 3: Funciones como parámetros
+
+Como la invocación de funciones de retrollamda cuando ocurren eventos es parte central de javascript, la función que emite el evento y la función de retrollamada se agrupan. Así, el ejemplo anterior reescribe así:
+
+```javascript
+var fs = require('fs');
+
+console.log("Este mensaje está AL COMIENZO del código")
+
+//-- Leer el fichero
+fs.readFile('test.txt', 'utf8', function (err, data) {
+    console.log("---> Comienzo del fichero leido")
+    console.log(data)
+    console.log("---> Final del fichero")
+});
+
+console.log("Este mensaje está al FINAL del código")
+```
+
+En el **tercer** parámetro de readFile() se ha incluido directamente la **función** de retrollamada completa. En javascript las funciones son objetos, y se pueden definir directamente en la zona de los prámetros. Tiene la ventaja de que no es necesario ponerle un nombre. La línea se lee así:
+
+**Lanzar la lectura** del fichero test.txt y **seguir ejecutando instrucciones**. Cuando el fichero se haya leido, ejecutar las instrucciones que están entre llaves
+
+Por supuesto la salida es exactamente la misma que en el ejemplo anterior
+
+```javascript
+$ node fs_test3.js 
+Este mensaje está AL COMIENZO del código
+Este mensaje está al FINAL del código
+---> Comienzo del fichero leido
+En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
+(contenido del fichero de prueba)
+
+---> Final del fichero
+``
+
 (TODO)
 
 ## Actividades NO guiadas
