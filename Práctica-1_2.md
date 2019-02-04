@@ -89,7 +89,26 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 $
 ``` 
 
-¿¿¿WTF???
+¿¿¿COMO???. El funcionamiento cobra sentido si se tienen en cuenta los eventos. Al arrancar el programa se importa la biblioteca fs y se imprimer el primero mensaje. A continuación se invoca a la función readFile() para leer el fichero. Pero leer el fichero requiere algo de tiempo. El módulo fs no espera a que se lea el fichero, sino que se deja configurada la llamada a la función **show_file()**. Cuando se termine de leer el fichero se llamará a esta función.
+
+Mientras tanto, nodejs sigue ejecutando el resto de instrucciones. La siguiente es la declaración de **show_file()**, que no se ejecuta. Y se llega a la última instrucción que imprime el mensaje de que se ha llegado al final del código. 
+
+Por ello, los **dos primeros mensajes** que aparecen son:
+
+```
+Este mensaje está AL COMIENZO del código
+Este mensaje está al FINAL del código
+``` 
+
+Cuando node llega al final del código no se detiene porque fs.readFile() se está ejecutando (está leyendo el fichero). Cuando termina, emite el **evento** de fichero leido e invoca a la función **show_file()** que muestra el último mensaje
+
+```
+---> Comienzo del fichero leido
+En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
+(contenido del fichero de prueba)
+
+---> Final del fichero
+```
 
 (TODO)
 
