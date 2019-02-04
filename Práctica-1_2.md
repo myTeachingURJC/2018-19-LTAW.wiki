@@ -322,6 +322,46 @@ El **funcionamiento es exactamente el mismo** que en el ejemplo anterior
 
 Cada vez que se recibe una petición, llega un [mensaje de entrada](https://nodejs.org/api/http.html#http_class_http_incomingmessage), con los datos de la petición (incoming message). Desde la página con la API del módulo http encontramos más información: [Class http_incomingmessage](https://nodejs.org/api/http.html#http_class_http_incomingmessage)
 
+Modificamos nuestro mini-servidor para **procesar el mensaje recibido**. Simplemente vamos a algunos campos del objeto req. Por ejemplo su **cabecera**:
+
+```javascript
+var http = require('http');
+
+console.log("Arrancando servidor...")
+
+//-- Configurar y lanzar el servidor. Por cada peticion recibida
+//-- se imprime un mensaje en la consola
+http.createServer((req, res) => {
+  console.log("---> Peticion recibida")
+  console.log("--> Cabecera de la solicitud: ")
+  //-- Es un objeto. Esto imprimirá todas sus propiedades
+  console.log(req.headers)
+}).listen(8080);
+
+```
+
+Por cada **respuesta** que recibidos, imprimimos el atributo **headers**, que contiene información sobre la **cabecera**. Este es un ejemplo de lo recibido:
+
+```
+$ node http-test4.js 
+Arrancando servidor...
+---> Peticion recibida
+--> Cabecera de la solicitud: 
+{ host: 'localhost:8080',
+  'user-agent':
+   'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:65.0) Gecko/20100101 Firefox/65.0',
+  accept:
+   'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
+  'accept-language': 'en-US,en;q=0.5',
+  'accept-encoding': 'gzip, deflate',
+  connection: 'keep-alive',
+  cookie:
+   'username-localhost-8888="2|1:0|10:1548063057|23:username-localhost-8888|44:YjJlOWM0OTllN2U1NGU3MTk3MjVjNjUzOGFhMDRlZTU=|db5edc9e0f105df5afd0a3399fcf45d5baa03c08c99f25514d30b8731d3799ba"',
+  'upgrade-insecure-requests': '1' }
+```
+
+
+
 (TODO)
 
 ## Actividades NO guiadas
