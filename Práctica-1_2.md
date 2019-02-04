@@ -199,7 +199,7 @@ Es muy importante gestionar los errores. Para detectar si hay algún error al le
 
 El **objeto err** tiene la **propiedad message** que contiene la cadena con el **mensaje de error**, para tener una pista de qué es lo que lo ha originado
 
-```
+```javascript
 var fs = require('fs');
 
 //-- Leer el fichero
