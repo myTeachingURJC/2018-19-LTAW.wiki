@@ -163,6 +163,36 @@ fs.readFile('test.txt', 'utf8', (err, data) => {
 });
 ```
 
+### Ejemplo 5: Generando errores
+
+En los ejemplos anteriores **NO** estamos procesando **errores**. Vamos a **forzar un error** para ver qué ocurre. Intentaremos leer un fichero que NO existe: **test2.txt**
+
+```javascript
+var fs = require('fs');
+
+//-- Leer el fichero test2.txt, que NO existe
+fs.readFile('test2.txt', 'utf8', (err, data) => {
+    console.log("---> Comienzo del fichero leido")
+    console.log(data)
+    console.log("---> Final del fichero")
+});
+```
+
+Al **ejecutarlo** obtenemos esto:
+
+```
+$ node fs_test5.js 
+---> Comienzo del fichero leido
+undefined
+---> Final del fichero
+```
+
+A diferencia de otros lenguajes, **no aparece ninguna excepción**, ni se genera ningún tipo de **error en tiempo de ejecución**. Lo que ocurre es que se invoca la función de retrollamada con el **parámetro data** sin definir (porque NO hay datos), y la información sobre el error en el **parámetro err**
+
+Pero como nuestro programa no lo tiene en cuenta, simplemente **imprime** el contenido de **data**, que es **indefinido**.
+
+
+
 (TODO)
 
 ## Actividades NO guiadas
