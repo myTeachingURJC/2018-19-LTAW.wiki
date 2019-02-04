@@ -192,6 +192,7 @@ A diferencia de otros lenguajes, **no aparece ninguna excepción**, ni se genera
 
 Pero como nuestro programa no lo tiene en cuenta, simplemente **imprime** el contenido de **data**, que es **indefinido**.
 
+### Ejemplo 6: Procesando errores
 
 
 (TODO)
