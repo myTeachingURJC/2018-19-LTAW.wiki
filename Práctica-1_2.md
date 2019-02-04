@@ -150,6 +150,19 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 
 ### Ejemplo 4: Operador => 
 
+Se puede simplificar todavía un poco más usando el **operador =>**, pero el funcionamiento es exctmente igual. Estamo definiendo una función que será ejecutada cuando se termine de leer el fichero. El programa quedaría así (Se han quitado la impresión de los mensajes inicial y final)
+
+```javascript
+var fs = require('fs');
+
+//-- Leer el fichero
+fs.readFile('test.txt', 'utf8', (err, data) => {
+    console.log("---> Comienzo del fichero leido")
+    console.log(data)
+    console.log("---> Final del fichero")
+});
+```
+
 (TODO)
 
 ## Actividades NO guiadas
