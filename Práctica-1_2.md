@@ -16,6 +16,7 @@
   * [Ejemplo 6: Procesando errores](#ejemplo-6-procesando-errores)
 * [Actividades guiadas: Módulo http](#actividades-guidas-m%C3%B3dulo-http)
   * [Ejemplo 7: Creando un servidor "nulo"](#ejemplo-7-creando-un-servidor-nulo)
+  * [Ejemplo 8: Servidor nulo más compacto](#ejemplo-8-servidor-nulo-m%C3%A1s-compacto)
 
 (TODO)
 
@@ -297,6 +298,21 @@ server = http.createServer((req, res) => {
 
 //-- Queremos que el servidor escuche peticiones en puerto 8080
 server.listen(8080);
+```
+
+Y todavía se podría **compactar más** sabiendo que lo que devuelve la función createServer() es un servidor, al que se puede invocar directamente a su método listen()
+
+```javascript
+var http = require('http');
+
+console.log("Arrancando servidor...")
+
+//-- Configurar y lanzar el servidor. Por cada peticion recibida
+//-- se imprime un mensaje en la consola
+http.createServer((req, res) => {
+  console.log("---> Peticion recibida")
+}).listen(8080);
+
 ```
 
 (TODO)
