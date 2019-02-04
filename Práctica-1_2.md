@@ -12,6 +12,7 @@
   * [Ejemplo 2: ¡Javascript es un lenguaje orientado a eventos!](#ejemplo-2-javascript-es-un-lenguaje-orientado-a-eventos)
   * [Ejemplo 3: Funciones como parámetros](#ejemplo-3-funciones-como-par%C3%A1metros)
   * [Ejemplo 4: Operador =>](#ejemplo-4-operador-)
+  * [Ejemplo 5: Ejemplo 5: Generando errores](#ejemplo-5-generando-errores)
 
 (TODO)
 
