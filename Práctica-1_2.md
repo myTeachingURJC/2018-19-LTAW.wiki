@@ -11,6 +11,7 @@
   * [Ejemplo 1: Lectura de un fichero de texto](#ejemplo-1-lectura-de-un-fichero-de-texto)
   * [Ejemplo 2: ¡Javascript es un lenguaje orientado a eventos!](#ejemplo-2-javascript-es-un-lenguaje-orientado-a-eventos)
   * [Ejemplo 3: Funciones como parámetros](#ejemplo-3-funciones-como-par%C3%A1metros)
+  * [Ejemplo 4: Operador =>](#ejemplo-4-operador-)
 
 (TODO)
 
