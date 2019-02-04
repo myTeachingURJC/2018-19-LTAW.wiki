@@ -14,7 +14,6 @@
   * [Ejemplo 4: Operador =>](#ejemplo-4-operador-)
   * [Ejemplo 5: Generando errores](#ejemplo-5-generando-errores)
   * [Ejemplo 6: Procesando errores](#ejemplo-6-procesando-errores)
-
 * [Actividades guiadas: Módulo http](#actividades-guidas-m%C3%B3dulo-http)
   * [Ejemplo 7: Creando un servidor "nulo"](#ejemplo-7-creando-un-servidor-nulo)
 
