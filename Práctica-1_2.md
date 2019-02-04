@@ -399,7 +399,7 @@ http.createServer((req, res) => {
 }).listen(8080);
 ```
 
-Lo **ejecutamos** y solicitmos diferentes **recursos**. Podemos probar con estas URLs: [Raíz](http://localhost:8080/), [Hola](http://localhost:8080/hola), [tienda/producto1.html](localhost:8080/tienda/producto1.html). En la **consola** aparecerá lo siguiente:
+Lo **ejecutamos** y solicitmos diferentes **recursos**. Podemos probar con estas URLs: [Raíz](http://localhost:8080/), [Hola](http://localhost:8080/hola), [tienda/producto1.html](http://localhost:8080/tienda/producto1.html). En la **consola** aparecerá lo siguiente:
 
 ```
 $ node http-test6.js 
