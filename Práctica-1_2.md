@@ -7,6 +7,7 @@
 
 ## Contenido 
 
+* [Actividades guiadas](#actividades-guiadas)
 (TODO)
 
 ## Actividades guiadas
