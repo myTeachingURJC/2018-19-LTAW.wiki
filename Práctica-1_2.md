@@ -20,8 +20,9 @@
   * [Ejemplo 9: Mensaje de petición](#ejemplo-9-mensaje-de-petici%C3%B3n)
   * [Ejemplo 10: Accediendo a la cabecera](#ejemplo-10-accediendo-a-la-cabecera)
   * [Ejemplo 11: Accediendo al recurso solicitado (URL)](#ejemplo-11-accediendo-al-recurso-solicitado-url)
-
-(TODO)
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
 
 ## Actividades guiadas
 
