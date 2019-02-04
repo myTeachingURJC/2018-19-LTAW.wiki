@@ -17,6 +17,7 @@
 * [Actividades guiadas: Módulo http](#actividades-guidas-m%C3%B3dulo-http)
   * [Ejemplo 7: Creando un servidor "nulo"](#ejemplo-7-creando-un-servidor-nulo)
   * [Ejemplo 8: Servidor nulo más compacto](#ejemplo-8-servidor-nulo-m%C3%A1s-compacto)
+  * [Ejemplo 9: Mensaje de petición](#ejemplo-9-mensaje-de-petici%C3%B3n)
 
 (TODO)
 
