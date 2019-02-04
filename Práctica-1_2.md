@@ -365,7 +365,7 @@ Arrancando servidor...
 
 En realidad, el atributo **headers** es un **objecto**, que está definido en el formado [JSON](https://es.wikipedia.org/wiki/JSON)
 
-Los elementos que no están entre comillas son accesibles colocando un punto y a continuación su nombre. Así, por ejemplo para acceder a la propiedad host, podemos usar:  **req.headers.host**. Para acceder al atributo 'user-agent' usamos: req.headers['user-agent']
+Los elementos que no están entre comillas son accesibles colocando un punto y a continuación su nombre. Así, por ejemplo para acceder a la propiedad **host**, podemos usar:  **req.headers.host**. Para acceder al atributo **'user-agent'** usamos: **req.headers['user-agent']**
 
 ```javascript
 var http = require('http');
