@@ -314,6 +314,8 @@ http.createServer((req, res) => {
 }).listen(8080);
 
 ```
+El **funcionamiento es exactamente el mismo** que en el ejemplo anterior
+
 
 (TODO)
 
