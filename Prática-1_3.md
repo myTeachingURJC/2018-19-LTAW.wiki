@@ -2,7 +2,7 @@
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**: 
-  * Continuar trabajando en la práctica 1
+  * Continuar trabajando en la práctica 1. El servidor debería terminarse esta semana
 
 ## Contenido 
 
