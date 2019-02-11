@@ -152,6 +152,16 @@ http.createServer((req, res) => {
 
 * Probar a cambiar el tipo mime: por ejemplo poniendo una incorrecto y probarlo
 
+## Tipos mimes
+
+En general, tu servidor deberá devolver **3 tipos de ficheros**, que se corresponden con los siguientes tipos mime:
+
+* **Páginas HTML**: "text/html"
+* **Páginas de estilo: CSS**: "text/css"
+* **Imágenes**: "image/png", "image/jpg"
+
+Deberás deducir el **tipo de fichero** que te piden (puedes por ejemplo acceder a la extensión del fichero pedido) y generar la cabecera correspondiente con el tipo mime adecuado
+
 
 
 
