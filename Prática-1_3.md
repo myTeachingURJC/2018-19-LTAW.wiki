@@ -8,6 +8,7 @@
 
 * [Analizando la URL: Módulo URL](#analizando-la-url-m%C3%B3dulo-url)
 * [Generando mensaje de respuesta](#generando-el-mensaje-de-respuesta)
+* [Tipos mime](#tipos-mimes)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -160,9 +161,9 @@ En general, tu servidor deberá devolver **3 tipos de ficheros**, que se corresp
 * **Páginas de estilo: CSS**: "text/css"
 * **Imágenes**: "image/png", "image/jpg"
 
-Deberás deducir el **tipo de fichero** que te piden (puedes por ejemplo acceder a la extensión del fichero pedido) y generar la cabecera correspondiente con el tipo mime adecuado
+Deberás deducir el **tipo de fichero** que te piden (puedes por ejemplo acceder a la extensión del fichero pedido) y generar la cabecera correspondiente con el [tipo mime](https://developer.mozilla.org/es/docs/Web/HTTP/Basics_of_HTTP/MIME_types) adecuado
 
-
+## Probando tu servidor
 
 
 # Autores
