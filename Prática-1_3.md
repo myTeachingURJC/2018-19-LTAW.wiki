@@ -39,7 +39,7 @@ Recurso solicitado (URL): /test1.html
 El módulo URL de node nos permite hacer un análisis de todo lo recibido en la URL. En el caso más genérico, una URL sería así:
 
 ```
-http://localhost:8080/mi_tienda/listados.html?articulo1=pendrive&color=blanco
+http://localhost:8080/mi_tienda/listados.html?articulo=pendrive&color=blanco
 ```
 
 
