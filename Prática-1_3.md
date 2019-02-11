@@ -177,6 +177,37 @@ Tu servidor debe ser capaz de servir **HTML**, **CSS** e **imágenes**. Lo puede
 
 * Conéctate desde un navegador en **otro ordenador** del laboratorio. Debería funcionar igual
 
+El HTML de prueba es este:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Mi tienda</title>
+    <link rel="stylesheet" href="/css/micss.css">
+  </head>
+  <body>
+    <img src="logo_node.png" alt="logo de node.js">
+    <p>Esto es una prueba....</p>
+    <a href="test1.html">Artículo 1</a>
+  </body>
+</html>
+```
+
+El navegador, al procesarlo, realizará una **petición al servidor** de la **hoja de estilo**. La que se usa es esta:
+
+```css
+body {
+  background-color: lightblue;
+}
+
+p {
+  color: green;
+}
+
+```
+
 # Autores
 
 * [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
