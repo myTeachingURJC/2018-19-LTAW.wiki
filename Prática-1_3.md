@@ -165,6 +165,16 @@ Deberás deducir el **tipo de fichero** que te piden (puedes por ejemplo acceder
 
 ## Probando tu servidor
 
+Tu servidor debe ser capaz de servir **HTML**, **CSS** e **imágenes**. Lo puedes probar como se indica a continuación:
+
+* Descárgate el fichero [test.zip](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L03-Practica-1/download/test.zip)
+* Descomprímelo
+* Mete tu servidor dentro
+* Arráncalo y comprueba que funciona
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L03-Practica-1/server-01.gif)
+
+* Conéctate desde un navegador en **otro ordenador** del laboratorio. Debería funcionar igual
 
 # Autores
 
