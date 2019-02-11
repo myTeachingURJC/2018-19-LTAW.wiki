@@ -75,6 +75,26 @@ http.createServer((req, res) => {
 
 }).listen(8080);
 ```
+Si desde el navegador le pasamos la **URL** anterior:
+
+```
+http://localhost:8080/mi_tienda/listados.html?articulo=pendrive&color=blanco
+```
+, en la **consola del servidor** obtendremos lo siguiente:
+
+```
+node url-02.js 
+Arrancando servidor...
+---> Peticion recibida
+Recurso solicitado (URL): /mi_tienda/listados.html?articulo=pendrive&color=blanco
+Pathname: /mi_tienda/listados.html
+search: ?articulo=pendrive&color=blanco
+Búsqueda:
+[Object: null prototype] { articulo: 'pendrive', color: 'blanco' }
+Artículo: pendrive
+Color: blanco
+```
+
 
 # Autores
 
