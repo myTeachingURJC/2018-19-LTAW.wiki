@@ -27,7 +27,20 @@ http.createServer((req, res) => {
   console.log("Recurso solicitado (URL): " + req.url)
 }).listen(8080);
 ```
+Lo ejecutamos. Si en el navegador ponemos la **URL**:  http://localhost:8080/test1.html, lo que recibimos es lo siguiente
 
+```
+$ node url-01.js 
+Arrancando servidor...
+---> Peticion recibida
+Recurso solicitado (URL): /test1.html
+```
+
+El módulo URL de node nos permite hacer un análisis de todo lo recibido en la URL. En el caso más genérico, una URL sería así:
+
+```
+http://localhost:8080/mi_tienda/listados.html?articulo1=pendrive&color=blanco
+```
 
 
 # Autores
