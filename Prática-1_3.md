@@ -38,9 +38,14 @@ Recurso solicitado (URL): /test1.html
 
 El **módulo URL** de node nos permite hacer un análisis de todo lo recibido en la **URL**. En el caso más genérico, una URL sería así:
 
-```
-http://localhost:8080/mi_tienda/listados.html?articulo=pendrive&color=blanco
-```
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L03-Practica-1/url-01.png)
+
+Consta de tres partes:
+
+* El host
+* La ruta y nombre del recurso
+* La búsqueda. Es un conjunto de pares "etiqueta=valor" separados por el carácter &
+
 
 
 # Autores
