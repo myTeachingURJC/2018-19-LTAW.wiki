@@ -7,6 +7,7 @@
 ## Contenido 
 
 * [Analizando la URL: Módulo URL](#analizando-la-url-m%C3%B3dulo-url)
+* [Generando mensaje de respuesta](#generando-el-mensaje-de-respuesta)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -94,7 +95,7 @@ Búsqueda:
 Artículo: pendrive
 Color: blanco
 ```
-# Generando el mensaje de respuesta
+## Generando el mensaje de respuesta
 
 Cuando se recibe una **petición** a nuestro servidor web, nuestra función de **retrollamada** recibe **dos objetos**: uno contiene información sobre la **solicitud**. El otro es **mensaje de respuesta**, que tendremos que rellenar, siguiendo el **protocolo HTTP**
 
