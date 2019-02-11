@@ -49,16 +49,10 @@ TODO
 * [Ana Cuevas Bravo](https://github.com/anacuevasbr)
 * [Miguel Ángel Alba Blanco](https://github.com/miguelangelalba)
 * [Leyre Millana Caballero](https://github.com/lmillana)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-
-                          
-                            
-                                           
+* [Sergio Pérez Mazadiego](https://github.com/sperezmaz)
+* [Sergio García Sánchez](https://github.com/SergiogarciaS)
+* [Sergio Martín Corchón ](https://github.com/sergiomc95)
+* [Javier Gutiérrez de la Fuente](https://github.com/javiergutierrez10)
 
 # Autores
 
