@@ -48,6 +48,9 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 (TODO)
 
+* [Tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/)
+
+
 ## Actividades NO guiadas
 
 (TODO)
