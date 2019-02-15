@@ -16,7 +16,21 @@
 
 ## Enunciado Práctica 2
 
+
 (TODO)
+Caja de búsqueda para que el cliente humano pueda buscar en el catálogo (las bases de datos
+de productos) de la tienda. Esto desencadenará búsquedas en el lado del servidor, que consultará
+mediante filtros de Python la información pedida por el usuario.
+El sitio web debe ofrecer varias vistas: la general, sólo-bicis, sólo-libros, sólo-discos, los resultados de
+una búsqueda, etc..
+El servidor debe utilizar plantillas para generar contenidos dinámicos concretos.
+Incorporará diseño de URLs
+La tienda debe tener algún ingrediente para que el usuario humano provoque la escritura en una base
+de datos en el servidor. Lo típico es que el cliente rellene un formulario con un pedido concreto, ese
+pedido se reciba en servidor, que lo inserta en la base de datos respectiva, con un identificador único.
+Diseña los modelos de datos necesarios y la aplicación de la tienda. Cuida el aspecto de la aplicación
+en el lado del cliente usando CSS y html5.
+Si le quieres incluir mejoras opcionales, se valorarán positivamente.
 
 ### Componentes obligatorios
 
