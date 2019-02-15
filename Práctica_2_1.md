@@ -1,6 +1,7 @@
 # Sesión Laboratorio 4: Práctica 2-1
 
 * **Tiempo**: 2h
+* **Fecha**: Lunes, 18-Febrero-2019
 * **Objetivos de la sesión**: 
   * (TODO)
 
