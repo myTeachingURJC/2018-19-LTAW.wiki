@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/Portada/Portada.png)
+
 # Sesión Laboratorio 4: Práctica 2-1
 
 * **Tiempo**: 2h
