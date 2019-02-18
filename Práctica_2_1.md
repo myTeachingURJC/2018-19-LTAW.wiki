@@ -29,14 +29,6 @@ Crear una tienda usando [django](https://www.djangoproject.com/) (En el laborato
 * Cuida el aspecto usando CSS y HTML5
 
 
-### Componentes obligatorios
-
-(TODO)
-
-## Herramientas
-
-(TODO)
-
 ## Actividades guiadas
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
