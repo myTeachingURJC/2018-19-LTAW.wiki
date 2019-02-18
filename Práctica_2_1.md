@@ -11,7 +11,7 @@
 ## Contenido 
 
 * [Enunciado práctica 2](#enunciado-pr%C3%A1ctica-2)
-* [Actividades](#actividades-guiadas)
+* [Actividades guiadas](#actividades-guiadas)
 * [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -34,6 +34,25 @@ Crear una tienda usando [django](https://www.djangoproject.com/) (En el laborato
 ## Actividades guiadas
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
+
+* Comprobar la instalación de Django: Abrir un **terminal** y ejecutar
+
+```
+$ django-admin --version
+1.11.11
+```
+* Comprobar que desde python tenemos acceso a los módulos de django. Abrir un terminal de python y ejecutar:
+
+```
+$ python
+Python 2.7.15rc1 (default, Nov 12 2018, 14:31:15) 
+[GCC 7.3.0] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import django
+>>> django.VERSION
+(1, 11, 11, u'final', 0)
+>>>
+```
 
 (TODO)
 
