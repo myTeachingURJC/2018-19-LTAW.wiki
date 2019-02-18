@@ -18,21 +18,15 @@
 
 ## Enunciado Práctica 2
 
+Crear una tienda usando [django](https://www.djangoproject.com/) (En el laboratorio tenemos **django 1.11**, para python2. Es importante que uséis esta misma versión). Debe incluir las siguientes cosas:
+* Almenos 3 productos diferentes
+* Caja de búsqueda para que el cliente (humano) pueda buscar en el catálogo (base de datos) de la tienda
+* El sitio debe generar varias vistas: la general, sólo producto-1, sólo producto-2, sólo producto-3, los resultados de las búsquedas, etc...
+* Se deben utilizar plantillas para generar los contenidos dinámicos concretos
+* El cliente debe poder rellenar un formulario para relizar un pedido concreto, que se recibe en el servidor y se inserta en la base de datos
+* Diseña los modelos de datos y la aplicaón de la tienda
+* Cuida el aspecto usando CSS y HTML5
 
-(TODO)
-Caja de búsqueda para que el cliente humano pueda buscar en el catálogo (las bases de datos
-de productos) de la tienda. Esto desencadenará búsquedas en el lado del servidor, que consultará
-mediante filtros de Python la información pedida por el usuario.
-El sitio web debe ofrecer varias vistas: la general, sólo-bicis, sólo-libros, sólo-discos, los resultados de
-una búsqueda, etc..
-El servidor debe utilizar plantillas para generar contenidos dinámicos concretos.
-Incorporará diseño de URLs
-La tienda debe tener algún ingrediente para que el usuario humano provoque la escritura en una base
-de datos en el servidor. Lo típico es que el cliente rellene un formulario con un pedido concreto, ese
-pedido se reciba en servidor, que lo inserta en la base de datos respectiva, con un identificador único.
-Diseña los modelos de datos necesarios y la aplicación de la tienda. Cuida el aspecto de la aplicación
-en el lado del cliente usando CSS y html5.
-Si le quieres incluir mejoras opcionales, se valorarán positivamente.
 
 ### Componentes obligatorios
 
