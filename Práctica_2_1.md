@@ -27,6 +27,7 @@ Crear una tienda usando [django](https://www.djangoproject.com/) (En el laborato
 * El cliente debe poder **rellenar un formulario** para relizar un pedido concreto, que se recibe en el servidor y se inserta en la base de datos
 * Diseña los **modelos de datos** y la aplicaón de la tienda
 * Cuida el aspecto usando **CSS** y **HTML5**
+* Como base de datos usar **SQLite**
 
 
 ## Actividades guiadas
