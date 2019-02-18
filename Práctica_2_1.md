@@ -86,6 +86,19 @@ En el **navegador** veremos nuestro proyecto hola mundo
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-01.png)
 
+El **punto de entrada** a nuestra tienda es el fichero **urls.py**, donde se definen todas las **URLs** que implementaremos. Echamos un vistazo:
+
+```python
+from django.conf.urls import url
+from django.contrib import admin
+
+urlpatterns = [
+    url(r'^admin/', admin.site.urls),
+]
+```
+
+Se define el objecto **urlpatterns** que contiene todas las URLs implementadas. Para la implementación de las URLs se utilizan [expresiones regulares de python](https://docs.python.org/2/library/re.html). Estas expresiones son cadenas que comienzan on la **letra r**:  **r'expresion regular'** y en su interior contiene una serie de caracteres especiales para indicar la estructura de la URL
+
 
 (TODO)
 
