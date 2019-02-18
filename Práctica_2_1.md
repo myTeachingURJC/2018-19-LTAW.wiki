@@ -12,6 +12,7 @@
 
 * [Enunciado práctica 2](#enunciado-pr%C3%A1ctica-2)
 * [Actividades guiadas](#actividades-guiadas)
+  * [Comprobando la instalación](#comprobando-la-instalaci%C3%B3n)
 * [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
