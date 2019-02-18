@@ -11,7 +11,7 @@
 ## Contenido 
 
 * [Enunciado práctica 2](#enunciado-pr%C3%A1ctica-2)
-* (TODO)
+* [Actividades](#actividades-guiadas)
 * [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
