@@ -54,6 +54,8 @@ TODO
 * [Sergio Martín Corchón ](https://github.com/sergiomc95)
 * [Javier Gutiérrez de la Fuente](https://github.com/javiergutierrez10)
 * [Cristian Darío Pilco Miranda](https://github.com/cristpm)
+* [Ignacio López Peñalver](https://github.com/ignaciolp)
+
 
 # Autores
 
