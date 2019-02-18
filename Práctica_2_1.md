@@ -41,7 +41,7 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 $ django-admin --version
 1.11.11
 ```
-* Comprobar que desde python tenemos acceso a los módulos de django. Abrir un terminal de python y ejecutar:
+* Comprobar que desde python tenemos acceso a los **módulos de django**. Abrir un terminal de python y ejecutar:
 
 ```
 $ python
