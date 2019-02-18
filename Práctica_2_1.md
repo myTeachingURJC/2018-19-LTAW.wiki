@@ -193,10 +193,53 @@ def mi_producto(request, param):
 
 El parámetro (param) recibido es de tipo cadena. Lo convertimos primero a número. Y lo usaríamos para lo que necesitásemos. En este ejemplo simplemente lo enviamos en el mensaje de respuests
 
-(TODO)
+### Mi primera plantilla
 
+La **presentació**n de la información al usuario se hace usando **HTML** sobre el que se modifican datos. Se parte de una **plantilla genérica** a la que django introduce información concreta
 
+Para comprender el funcionamiento  definimos una plantilla (dentro de views.py) en la que saludamos a un **usuario genérico**.  El fichero **views.py** es:
 
+```python
+from django.http import HttpResponse
+from django.template import Template, Context
+
+def mi_funcion(request):
+	html = "Hola! Mi primera UrL!!"
+	return HttpResponse(html)
+
+def mi_producto(request, param):
+	numero = int(param)
+	html = "Acceso a producto: %i" % numero;
+	return HttpResponse(html)
+
+PLANTILLA = """
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Saludo</title>
+  </head>
+  <body>
+    <p>Bienvenido a mi tienda, {{user}}</p>
+  </body>
+</html>
+"""
+
+def saludo(request):
+    # --Procesar la plantilla
+    t = Template(PLANTILLA)
+
+    # -- Crear el contexto: Nombre de usuario real 
+    c = Context({'user':'Epic Saxo guy'})
+
+    # -- Obtener la pagina html final
+    html = t.render(c)
+    return HttpResponse(html)
+```
+
+La plantilla es **HTML**, que contiene un campo genérico **{{user}}** donde se colocará el nombre real del usuario. Esta **asociación** entre nombre real y variable {{user}} se realiza en el **contexto**. Luego se crea la página HTML final a partir de este contexto y se envía al cliente para su visualización
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-03.png)
 
 ## Actividades NO guiadas
 
