@@ -40,7 +40,7 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 ## Actividades NO guiadas
 
-(TODO)
+* Puedes **aprender mucho** sobre django usando [Estas transparencias](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/download/bastida.pdf) de los profesores **Jorge Bastida** y **Jaime Irurzun** de la **Universidad de Deusto**. Son muy claras y sencillas
 
 # Autores
 
