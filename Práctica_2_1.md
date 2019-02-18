@@ -156,7 +156,7 @@ url(r'^hola/', mi_funcion),
 ```
 * **Lanzamos el servidor** y comprobamos que tenemos acceso a la nueva URL:
 
-(foto)
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-02.png)
 
 (TODO)
 
