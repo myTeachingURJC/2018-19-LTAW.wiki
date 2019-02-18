@@ -158,14 +158,18 @@ url(r'^hola/', mi_funcion),
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-02.png)
 
+
+
 (TODO)
 
-* [Tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/)
+
 
 
 ## Actividades NO guiadas
 
 * Puedes **aprender mucho** sobre django usando [Estas transparencias](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/download/bastida.pdf) de los profesores **Jorge Bastida** y **Jaime Irurzun** de la **Universidad de Deusto**. Son muy claras y sencillas
+
+* También puedes usar el tutorial oficial de django (inglés): [Tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/), pero ten en cuenta que es para la versión 2.1 (y hay algunas diferencias con la 1.11)
 
 # Autores
 
