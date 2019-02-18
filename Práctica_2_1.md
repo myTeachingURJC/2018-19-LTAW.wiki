@@ -57,6 +57,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
 
+### Proyecto hola mundo
+
 * **Creamos** la estructura de directorios y ficheros para nuestra tienda. **Ejecutamos** el comando:
 
 ```
