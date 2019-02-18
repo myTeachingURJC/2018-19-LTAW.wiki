@@ -154,7 +154,9 @@ La segunda es una entrada en la lista **urlpatterns** donde definimos el **nobre
 ```python
 url(r'^hola/', mi_funcion),
 ```
+* **Lanzamos el servidor** y comprobamos que tenemos acceso a la nueva URL:
 
+(foto)
 
 (TODO)
 
