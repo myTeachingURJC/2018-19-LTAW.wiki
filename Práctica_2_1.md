@@ -102,7 +102,8 @@ Se define el objecto **urlpatterns** que contiene todas las URLs implementadas. 
 * '^' seguido de caracteres indica que es una palabra situada al comienzo de la cadena
 
 * Así, en el proyecto hola mundo se define la URL "admin/"
-* Actividad: Lanzar el proyecto y comprobar qué ocurre al acceder a esa URL:  [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
+* **Actividad 1**: Lanzar el proyecto y comprobar qué ocurre al acceder a esa URL:  [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
+* **Actividad 2**: Modificar la URL para que la parte de administración se encuentre en **/test**
 
 
 (TODO)
