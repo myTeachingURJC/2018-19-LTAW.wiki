@@ -97,7 +97,12 @@ urlpatterns = [
 ]
 ```
 
-Se define el objecto **urlpatterns** que contiene todas las URLs implementadas. Para la implementación de las URLs se utilizan [expresiones regulares de python](https://docs.python.org/2/library/re.html). Estas expresiones son cadenas que comienzan on la **letra r**:  **r'expresion regular'** y en su interior contiene una serie de caracteres especiales para indicar la estructura de la URL
+Se define el objecto **urlpatterns** que contiene todas las URLs implementadas. Para la implementación de las URLs se utilizan [expresiones regulares de python](https://docs.python.org/2/library/re.html). Estas expresiones son cadenas que comienzan on la **letra r**:  **r'expresion regular'** y en su interior contiene una serie de **caracteres especiales** para indicar la estructura de la URL
+
+* '^' seguido de caracteres indica que es una palabra situada al comienzo de la cadena
+
+* Así, en el proyecto hola mundo se define la URL "admin/"
+* Actividad: Lanzar el proyecto y comprobar qué ocurre al acceder a esa URL:  [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
 
 
 (TODO)
