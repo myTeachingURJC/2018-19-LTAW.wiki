@@ -54,6 +54,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
 
+* **Creamos** la estructura de directorios y ficheros para nuestra tienda. **Ejecutamos** el comando:
+
+```
+django-admin startproject mi_tienda
+```
+
+* **Echar un vistazo** a la estructura creada: Muy pocos ficheros (eso es bueno!!)
+
 (TODO)
 
 * [Tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/)
