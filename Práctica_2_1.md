@@ -158,7 +158,39 @@ url(r'^hola/', mi_funcion),
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-02.png)
 
+### Pasando parámetros a través de la URL
 
+Una forma de leer parámetros es definiendo una URL con números. Fichero **urls.py**:
+
+```python
+from django.conf.urls import url
+from django.contrib import admin
+from mi_tienda.views import mi_funcion
+from mi_tienda.views import mi_producto
+
+urlpatterns = [
+    url(r'^hola/', mi_funcion),
+    url(r'^producto/(\d{1,2})/$',mi_producto),
+    url(r'^test/', admin.site.urls),
+]
+```
+
+* Se ha definido una UrL que empieza por **producto/** y luego debe contener un número decimal de 1 ó 2 dígitos. Las siguienets URLs serían correctas:  **producto/01**, **producto/3**, **producto/99**... Cuando se detecta una URL de ese tipo de invoca a la función mi_producto, a la que se le pasa como segundo parámetro este número. Este es el fichero **views.py**
+
+```python
+from django.http import HttpResponse
+
+def mi_funcion(request):
+	html = "Hola! Mi primera UrL!!"
+	return HttpResponse(html)
+
+def mi_producto(request, param):
+	numero = int(param)
+	html = "Acceso a producto: %i" % numero;
+	return HttpResponse(html)
+```
+
+El parámetro (param) recibido es de tipo cadena. Lo convertimos primero a número. Y lo usaríamos para lo que necesitásemos. En este ejemplo simplemente lo enviamos en el mensaje de respuests
 
 (TODO)
 
