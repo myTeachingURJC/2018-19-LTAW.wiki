@@ -16,6 +16,7 @@
   * [Proyecto hola mundo](#proyecto-hola-mundo)
   * [Entendiendo las URLs](#entendiendo-las-urls)
   * [Nuestra primera URL](#nuestra-primer-url)
+  * [Pasando parámetros a través de la URL](#pasando-par%C3%A1metros-a-trav%C3%A9s-de-la-url)
 * [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
