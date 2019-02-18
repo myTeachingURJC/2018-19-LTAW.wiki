@@ -92,6 +92,8 @@ En el **navegador** veremos nuestro proyecto hola mundo
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-01.png)
 
+### Entendiendo las URLs
+
 El **punto de entrada** a nuestra tienda es el fichero **urls.py**, donde se definen todas las **URLs** que implementaremos. Echamos un vistazo:
 
 ```python
@@ -110,6 +112,7 @@ Se define el objecto **urlpatterns** que contiene todas las URLs implementadas. 
 * Así, en el proyecto hola mundo se define la URL "admin/"
 * **Actividad 1**: Lanzar el proyecto y comprobar qué ocurre al acceder a esa URL:  [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
 * **Actividad 2**: Modificar la URL para que la parte de administración se encuentre en **/test**
+
 
 
 (TODO)
