@@ -82,6 +82,9 @@ Django version 1.11.11, using settings 'mi_tienda.settings'
 Starting development server at http://127.0.0.1:8000/
 Quit the server with CONTROL-C
 ```
+En el **navegador** veremos nuestro proyecto hola mundo
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-01.png)
 
 
 (TODO)
