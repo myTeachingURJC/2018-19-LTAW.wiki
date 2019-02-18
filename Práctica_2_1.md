@@ -114,6 +114,45 @@ Se define el objecto **urlpatterns** que contiene todas las URLs implementadas. 
 * **Actividad 1**: Lanzar el proyecto y comprobar qué ocurre al acceder a esa URL:  [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
 * **Actividad 2**: Modificar la URL para que la parte de administración se encuentre en **/test**
 
+### Nuestra primer URL
+
+* Vamos a crear nuestra **primera URL**, que se llamará **/hola**, y estará accesible desde [http://127.0.0.1:8000/hola/](http://127.0.0.1:8000/hola/)
+* Creamos un nuevo fichero, **views.py**, donde implementaremos qué hacer con esa URL:
+
+```python
+from django.http import HttpResponse
+
+def mi_funcion(request):
+	html = "Hola! Mi primera UrL!!"
+
+	return HttpResponse(html)
+```
+
+* Nuestra función **mi_funcion()** crear una mensaje de respuesta HTTP que sólo contiene una cadena
+* La nueva URL la creamos desde **urls.py**
+
+```python
+from django.conf.urls import url
+from django.contrib import admin
+from mi_tienda.views import mi_funcion 
+
+urlpatterns = [
+    url(r'^hola/', mi_funcion),
+    url(r'^test/', admin.site.urls),
+]
+```
+
+Sólo hemos añadido **2 líneas**. En la primera indicamos dónde está la función **mi_función()**, que realiza la implementación de la URL
+
+```python
+from mi_tienda.views import mi_funcion 
+```
+
+La segunda es una entrada en la lista **urlpatterns** donde definimos el **nobre de la uRL** y la función que se debe ejecutar
+
+```python
+url(r'^hola/', mi_funcion),
+```
 
 
 (TODO)
