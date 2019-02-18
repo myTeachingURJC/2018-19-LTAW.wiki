@@ -53,6 +53,7 @@ TODO
 * [Sergio García Sánchez](https://github.com/SergiogarciaS)
 * [Sergio Martín Corchón ](https://github.com/sergiomc95)
 * [Javier Gutiérrez de la Fuente](https://github.com/javiergutierrez10)
+* [Cristian Darío Pilco Miranda](https://github.com/cristpm)
 
 # Autores
 
