@@ -5,7 +5,8 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 18-Febrero-2019
 * **Objetivos de la sesión**: 
-  * (TODO)
+  * Toma de contacto con django
+  * Crear el primer proyecto "Hola mundo", desde cero
 
 ## Contenido 
 
