@@ -35,6 +35,8 @@ Crear una tienda usando [django](https://www.djangoproject.com/) (En el laborato
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
+### Comprobando la instalación
+
 * Comprobar la instalación de Django: Abrir un **terminal** y ejecutar
 
 ```
