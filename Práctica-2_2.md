@@ -22,7 +22,9 @@
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
-### todo
+### Cargando plantilla desde fichero
+
+
 
 
 
