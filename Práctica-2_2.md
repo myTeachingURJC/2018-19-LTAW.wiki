@@ -98,7 +98,7 @@ En vez de usar la ruta completa, es mejor establecer un **directorio** donde **a
 /home/profes/obijuan/github/2018-19-LTAW-practicas/Practica-2/mi_tienda/mi_tienda/templates/
 ```
 
-En el fichero settings.py editamos el campo **DIRS** que está dentro de **TEMPLATES**, y ponemos la ruta:
+En el fichero **settings.py** editamos el campo **DIRS** que está dentro de **TEMPLATES**, y ponemos la ruta:
 
 ```python
 TEMPLATES = [
@@ -117,6 +117,22 @@ TEMPLATES = [
     },
 ]
 ```
+Y ahora modificamos nuestra **función index()** en **views.py** añadiendo la **get_template()** para leer la plantilla. No hace falta especificar la ruta completa, sólo el nombre del fichero. En nuestro caso **main.html**
+
+```python
+from django.http import HttpResponse
+from django.template.loader import get_template
+from django.template import Template, Context
+
+def index(request):
+    t = get_template('main.html')
+    c = {'user': 'Obijuan'}
+    html = t.render(c)
+    return HttpResponse(html)
+
+#-- Resto del fichero views.py
+```
+El código queda mucho **más compacto** y **sencillo**
 
 (TODO)
 
