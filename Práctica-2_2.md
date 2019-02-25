@@ -91,6 +91,32 @@ Y al conectarnos a la URL: **http://127.0.0.1:8080/main** nos aparecerá la pág
 
 ### Configurando el directorio de plantillas
 
+En vez de usar la ruta completa, es mejor establecer un **directorio** donde **almacenar todas las plantillas**. Creamos un directorio llamado **templates** dentro **mi_tienda/mi_tienda**. Editamos el archivo **settings.py** y poner ahí la ruta de las plantillas. En este ejemplo, la ruta a mis plantillas es:
+
+```
+/home/profes/obijuan/github/2018-19-LTAW-practicas/Practica-2/mi_tienda/mi_tienda/templates/
+```
+
+En el fichero settings.py editamos el campo **DIRS** que está dentro de **TEMPLATES**, y ponemos la ruta:
+
+```python
+TEMPLATES = [
+    {
+        'BACKEND': 'django.template.backends.django.DjangoTemplates',
+        'DIRS': ['/home/profes/obijuan/github/2018-19-LTAW-practicas/Practica-2/mi_tienda/mi_tienda/templates'],
+        'APP_DIRS': True,
+        'OPTIONS': {
+            'context_processors': [
+                'django.template.context_processors.debug',
+                'django.template.context_processors.request',
+                'django.contrib.auth.context_processors.auth',
+                'django.contrib.messages.context_processors.messages',
+            ],
+        },
+    },
+]
+```
+
 (TODO)
 
 ## Actividades NO guiadas
