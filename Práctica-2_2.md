@@ -45,7 +45,46 @@ urlpatterns = [
 
 En el fichero de las vistas, **views.py**, añadimos la **función index** que lee la página principal del fichero **main.html**
 
+```python
+from django.http import HttpResponse
+from django.template import Template, Context
 
+def index(request):
+    fp = open('/home/profes/obijuan/templates/main.html')
+    t = Template(fp.read())
+    fp.close()
+    c = Context({'user': 'Obijuan'})
+    html = t.render(c)
+    return HttpResponse(html)
+
+#-- Resto del fichero....
+```
+
+En este ejemplo, el fichero **main.html** está en la ruta: '/home/profes/obijuan/templates/', y es el siguiente:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Mi tienda</title>
+  </head>
+  <body>
+
+    <p>Página índice de mi tienda</p>
+    <p>Bienvenido {{user}}</p>
+
+  </body>
+</html>
+``` 
+
+**Lanzamos** el servidor (en el puerto 8080, por ejemplo)
+
+```
+python manage.py runserver 8080
+```
+
+Y al conectarnos a la URL: **http://127.0.0.1:8080/main** nos aparecerá la página del fichero main.html:
 
 
 
