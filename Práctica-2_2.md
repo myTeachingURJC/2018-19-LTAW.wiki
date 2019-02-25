@@ -134,6 +134,23 @@ def index(request):
 ```
 El código queda mucho **más compacto** y **sencillo**
 
+### Función render: simplificando todo
+
+Todavía se puede **simplificar más** usando la **función render()**. Internamente realiza lo que hemos hecho en los ejemplos anteriores. La nueva **función index()** para gestionar la **página principal** quedaría así:
+
+```python
+from django.http import HttpResponse
+from django.template import Template, Context
+from django.shortcuts import render
+
+def index(request):
+    return render(request, 'main.html', {'user':'Obijuan'})
+
+#-- Resto del fichero views.py
+```
+
+**¡Sólo una línea!**. A render() le pasamos como parámetros el **mensaje de solicitud** (request), el **nombre de la plantilla** y el **diccionario** con las palabras a sustituir en la plantilla
+
 (TODO)
 
 ## Actividades NO guiadas
