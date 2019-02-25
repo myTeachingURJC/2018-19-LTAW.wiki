@@ -150,8 +150,6 @@ def index(request):
 
 **¡Sólo una línea!**. A render() le pasamos como parámetros el **mensaje de solicitud** (request), el **nombre de la plantilla** y el **diccionario** con las palabras a sustituir en la plantilla
 
-(TODO)
-
 ## Actividades NO guiadas
 
 * Continúa trabajando en tu tienda
