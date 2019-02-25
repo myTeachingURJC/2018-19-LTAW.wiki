@@ -55,7 +55,7 @@ TODO
 * [Javier Gutiérrez de la Fuente](https://github.com/javiergutierrez10)
 * [Cristian Darío Pilco Miranda](https://github.com/cristpm)
 * [Ignacio López Peñalver](https://github.com/ignaciolp)
-
+* [Fernando Gutiérrez García](https://github.com/Fernandoggs)
 
 # Autores
 
