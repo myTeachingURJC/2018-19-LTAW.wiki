@@ -87,7 +87,7 @@ python manage.py runserver 8080
 
 Y al conectarnos a la URL: **http://127.0.0.1:8080/main** nos aparecerá la página del fichero main.html:
 
-
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L05-Practica-2/djando-01.png)
 
 ## Actividades NO guiadas
 
