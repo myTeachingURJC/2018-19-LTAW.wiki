@@ -1,2 +1,3 @@
 Página en sucio... para anotaciones temporales...
 
+https://docs.djangoproject.com/en/1.8/howto/static-files/
