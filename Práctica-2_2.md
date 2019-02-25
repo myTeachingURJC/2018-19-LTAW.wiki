@@ -89,6 +89,10 @@ Y al conectarnos a la URL: **http://127.0.0.1:8080/main** nos aparecerá la pág
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L05-Practica-2/djando-01.png)
 
+### Configurando el directorio de plantillas
+
+(TODO)
+
 ## Actividades NO guiadas
 
 * Continúa trabajando en tu tienda
