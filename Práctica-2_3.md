@@ -184,6 +184,8 @@ Así queda la **estructura de directorios**:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-11.png)
 
+### Carpeta static con los elementos estáticos
+
 TODO
 
 python manage.py migrate
