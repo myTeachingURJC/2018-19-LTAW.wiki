@@ -50,6 +50,10 @@ python manage.py startapp mi_tienda
 
 Nos aparecerá una **nueva carpeta**, al mismo nivel que manage.py, llamada **mi_tienda**
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-03.png)
+
+Y esta es la nueva **estructura de los directorios**:
+
 
 
 TODO
