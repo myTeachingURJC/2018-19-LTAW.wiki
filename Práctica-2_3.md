@@ -27,6 +27,7 @@ django-admin startproject mi_proyectoweb
 
 python manage.py runserver
 
+python manage.py startapp mi_tienda
 
 
 
