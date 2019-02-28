@@ -104,20 +104,22 @@ urlpatterns = [
 ]
 ```
 
-Y ahora creamos el fichero **mi_proyectoweb/mi_tienda/urls.py** con los puntos de entrada. De momento crearemos sólo el **punto de entrada principal**:
+Y ahora creamos el fichero **mi_proyectoweb/mi_tienda/urls.py** con los puntos de entrada. De momento crearemos sólo el **punto de entrada principal** 
 
 ```python
 from django.conf.urls import url
 from . import views
 
 urlpatterns = [
-    url(r'^$', views.home_view, name='home'),
+    url(r'^$', views.home_view'),
 ]
 ```
 
-TODO
+Cada vez que se acceda a la **página principal**: http://127.0.0.1:8000/  se llamará a la **función home_view()** del fichero **views.py** de nuestra App
 
-settings.py/INSTALLED_APPS --> mi_tienda
+### Punto de entrada principal en views.py
+
+TODO
 
 python manage.py migrate
 
