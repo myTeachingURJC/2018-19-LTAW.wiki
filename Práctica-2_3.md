@@ -23,7 +23,16 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 ### TODO
 
+django-admin startproject mi_proyectoweb
+
+python manage.py runserver
+
+
+
+
 TODO
+
+
 
 ## Actividades NO guiadas
 
