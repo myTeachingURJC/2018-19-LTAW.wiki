@@ -38,7 +38,7 @@ Esto ya lo conocemos. Se nos ha creado el directorio **mi_proyectoweb**, y dentr
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-01.png)
 
-La **estructura de directorios" que tenemos hasta ahora es la mostrada en esta imagen:
+La **estructura de directorios** que tenemos hasta ahora es la mostrada en esta imagen:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-02.png)
 
