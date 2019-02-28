@@ -230,6 +230,14 @@ La **estructura de directorios** ha quedado así:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-13.png)
 
+### Añadiendo un fichero javascript
+
+TODO
+
+<script src="{% static 'js/ajax.js' %}"></script>
+
+### Modelo de datos
+
 TODO
 
 python manage.py migrate
