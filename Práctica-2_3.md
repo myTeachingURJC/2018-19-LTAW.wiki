@@ -54,14 +54,12 @@ Nos aparecerá una **nueva carpeta**, al mismo nivel que manage.py, llamada **mi
 
 Y esta es la nueva **estructura de los directorios**:
 
-
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-04.png)
 
 TODO
 
 
 python manage.py runserver
-
-python manage.py startapp mi_tienda
 
 settings.py/INSTALLED_APPS --> mi_tienda
 
