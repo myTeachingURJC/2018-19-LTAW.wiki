@@ -143,6 +143,8 @@ La **estructura de los directorios** hasta el momento es la siguiente:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-09.png)
 
+### Carpeta templates de nuestra App
+
 TODO
 
 python manage.py migrate
