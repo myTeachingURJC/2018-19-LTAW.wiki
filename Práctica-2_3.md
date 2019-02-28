@@ -73,12 +73,13 @@ Veremos también que nos ha aparecido un fichero nuevo: **db.sqlite3**. Es el qu
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-07.png)
 
-### Fichero urls.py de nuestra App
+### Añadiendo nuestra App en settings.py
 
 TODO
 
+### Fichero urls.py de nuestra App
 
-python manage.py runserver
+TODO
 
 settings.py/INSTALLED_APPS --> mi_tienda
 
