@@ -146,6 +146,40 @@ La **estructura de los directorios** hasta el momento es la siguiente:
 
 ### Carpeta templates de nuestra App
 
+**Creamos** la carpeta **templates** dentro de **mi_proyectoweb/mi_tienda** y colocamos este fichero HTML, que llamaremos **index.html**
+
+```htlm
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>MI TIENDA</title>
+  </head>
+  <body>
+    <p>BIENVENIDO A MI TIENDA!!</p>
+    <p>Esto es un fichero HTML (template)</p>
+  </body>
+</html>
+```
+
+Ahora modificamos la **vista** (mi_tienda/views.py) para que lea este **fichero html**:
+
+```python
+# -*- coding: utf-8 -*-
+from __future__ import unicode_literals
+
+from django.shortcuts import render
+from django.http import HttpResponse
+
+# Create your views here.
+def home_view (request):
+    return render(request, "index.html", {})
+```
+
+Y en el **navegador** veremos que se ha **renderizado** la nueva página:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-10.png)
+
 TODO
 
 python manage.py migrate
