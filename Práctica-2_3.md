@@ -139,6 +139,10 @@ def home_view (request):
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-08.png)
 
+La **estructura de los directorios** hasta el momento es la siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-09.png)
+
 TODO
 
 python manage.py migrate
