@@ -42,10 +42,18 @@ La **estructura de directorios** que tenemos hasta ahora es la mostrada en esta 
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-02.png)
 
+Ahora creamos nuestra aplicación: la tienda. La llamaremos **mi_tienda**. Para crearla, entramos en el directorio **mi_proyectoweb**, donde se encuentra el fichero **manage.py** y **ejecutamos** el siguiente comando:
+
+```
+python manage.py startapp mi_tienda
+```
+
+Nos aparecerá una **nueva carpeta**, al mismo nivel que manage.py, llamada **mi_tienda**
+
+
+
 TODO
 
-
-django-admin startproject mi_proyectoweb
 
 python manage.py runserver
 
