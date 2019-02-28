@@ -26,7 +26,20 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 ### Creando Apps en Django
 
+Un **proyecto web** creado con Django en realidad es la **suma de muchas aplicaciones**. Podemos tener la tienda, un blog, una encuesta... de forma que sean modulares y las podamos integrar fácilmente en otros proyectos. Hasta ahora hemos trabajado con Djando sin tener en cuenta esta modularidad
+
+Vamos a crear un **proyecto nuevo**, desde cero, que llamaremos **mi_proyectoweb**. Nos vamos a la carpeta donde estén nuestros proyectos de prueba y escribimos:
+
+```
+django-admin startproject mi_proyectoweb
+```
+ 
+Esto ya lo conocemos. Se nos ha creado el directorio **mi_proyectoweb**, y dentro tenemos el fichero **manage.py** y otro directorio que se llama igual: mi_proyectoweb
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-01.png)
+
 TODO
+
 
 django-admin startproject mi_proyectoweb
 
