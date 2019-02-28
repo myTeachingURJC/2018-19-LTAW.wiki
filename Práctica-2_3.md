@@ -120,6 +120,23 @@ Cada vez que se acceda a la **página principal**: http://127.0.0.1:8000/  se ll
 
 ### Fichero views.py de nuestra App
 
+Crearemos la **vista** de nuestra **página principal**, que de momento será un "Hola mundo". Editamos el fichero **mi_proyectoweb/mi_tienda/views.py** y añadimos:
+
+```python
+# -*- coding: utf-8 -*-
+from __future__ import unicode_literals
+
+from django.shortcuts import render
+from django.http import HttpResponse
+
+# Create your views here.
+def home_view (request):
+    html = "Bienvenido a mi tienda!!"
+    return HttpResponse(html)
+```
+
+**Lanzamos** el servidor y lo probamos. En el **navegador** nos debe aparecer esto:
+
 TODO
 
 python manage.py migrate
