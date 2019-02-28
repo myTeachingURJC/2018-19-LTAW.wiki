@@ -25,6 +25,8 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 ### Creando Apps en Django
 
+TODO
+
 django-admin startproject mi_proyectoweb
 
 python manage.py runserver
