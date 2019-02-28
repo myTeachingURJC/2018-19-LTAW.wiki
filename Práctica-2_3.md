@@ -31,6 +31,8 @@ python manage.py startapp mi_tienda
 
 settings.py/INSTALLED_APPS --> mi_tienda
 
+python manage.py migrate
+
 TODO
 
 
