@@ -90,9 +90,30 @@ INSTALLED_APPS = [
 ]
 ```
 
-TODO
-
 ### Fichero urls.py de nuestra App
+
+Los **puntos de entrada** (URLS) de nuestra tienda los añadiremos dentro de la propia app, para que sea todo más **modular**. Primero tenemos que **configurar** el fichero **mi_proyectoweb/mi_proyectoweb/urls.py** para indicarle que añada los puntos de entrada que definiremos en la app:
+
+```python
+from django.conf.urls import url, include
+from django.contrib import admin
+
+urlpatterns = [
+    url(r'^admin/', admin.site.urls),
+    url(r'', include('mi_tienda.urls') ),
+]
+```
+
+Y ahora creamos el fichero **mi_proyectoweb/mi_tienda/urls.py** con los puntos de entrada. De momento crearemos sólo el **punto de entrada principal**:
+
+```python
+from django.conf.urls import url
+from . import views
+
+urlpatterns = [
+    url(r'^$', views.home_view, name='home'),
+]
+```
 
 TODO
 
