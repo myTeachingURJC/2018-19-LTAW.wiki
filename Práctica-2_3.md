@@ -76,6 +76,20 @@ Veremos también que nos ha aparecido un fichero nuevo: **db.sqlite3**. Es el qu
 
 ### Añadiendo nuestra App en settings.py
 
+Para **integrar la App** en nuestro proyecto hay que añadirla en el fichero **settings.py**, en la lista que pone **INSTALLED_APPS**. Añadimos la cadena **'mi_tienda'** al final
+
+```python
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'mi_tienda',
+]
+```
+
 TODO
 
 ### Fichero urls.py de nuestra App
