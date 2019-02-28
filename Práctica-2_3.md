@@ -117,7 +117,7 @@ urlpatterns = [
 
 Cada vez que se acceda a la **página principal**: http://127.0.0.1:8000/  se llamará a la **función home_view()** del fichero **views.py** de nuestra App
 
-### Punto de entrada principal en views.py
+### Fichero views.py de nuestra App
 
 TODO
 
