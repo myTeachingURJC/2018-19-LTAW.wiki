@@ -19,6 +19,7 @@
   * [Fichero views.py de nuestra App](#fichero-viewspy-de-nuestra-app)
   * [Carpeta templates de nuestra app](#carpeta-templates-de-nuestra-app)
   * [Carpeta static con los elementos estáticos](#carpeta-static-con-los-elementos-est%C3%A1ticos)
+  * [Añadiendo un fichero Javascript](#a%C3%B1adiendo-un-fichero-javascript)
   * TODO
 * [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
 * [Autores](#autores)
