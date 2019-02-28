@@ -187,6 +187,45 @@ Así queda la **estructura de directorios**:
 
 ### Carpeta static con los elementos estáticos
 
+Los elementos **estáticos**: estilo, imágenes y ficheros javascripts se almacenan en la carpeta **mi_tienda/static**. Para hacer un prueba creamos un fichero de estilo y lo guardamos en **static/mi-css.css**
+
+```css
+body {
+  background-color: lightblue;
+}
+```
+
+Simplemente cambia el fondo a azul claro, para comprobar que funciona. Además, añadimos esta **imagen**: [logo-urjc.png](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/download/logo-urjc.png)
+
+Modificamos el **index.html** para incluir la **imagen** y el **fichero de estilo**
+
+```html
+{% load staticfiles %}
+
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>MI TIENDA</title>
+    <link rel="stylesheet" href="{% static 'mi-css.css'%}">
+  </head>
+  <body>
+    <p>BIENVENIDO A MI TIENDA con estilo</p>
+    <img src="/static/logo-urjc.png" alt="NOPE">
+  </body>
+</html>
+```
+
+Observa que hemos añadido el siguiente **comando** para tener acceso a los **archivos estáticos**:
+
+```
+{% load staticfiles %}
+```
+
+Ahora si recargamos la **página del navegador**, veremos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-12.png)
+
 TODO
 
 python manage.py migrate
