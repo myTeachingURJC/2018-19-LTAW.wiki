@@ -33,6 +33,8 @@ settings.py/INSTALLED_APPS --> mi_tienda
 
 python manage.py migrate
 
+python manage.py makemigrations
+
 TODO
 
 
