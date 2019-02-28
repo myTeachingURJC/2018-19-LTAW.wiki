@@ -180,6 +180,10 @@ Y en el **navegador** veremos que se ha **renderizado** la nueva página:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-10.png)
 
+Así queda la **estructura de directorios**:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-11.png)
+
 TODO
 
 python manage.py migrate
