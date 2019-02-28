@@ -56,6 +56,22 @@ Y esta es la nueva **estructura de los directorios**:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-04.png)
 
+Lanzamos el servidor, como ya sabemos, para comprobar que todo está funcionando bien. **Ejecutamos** el comando:
+
+```
+python manage.py runserver
+```
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-05.png)
+
+Y desde el **navegador** comprobamos que tenemos acceso a través de la URL: [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-06.png)
+
+Veremos también que nos ha aparecido un fichero nuevo: **db.sqlite3**. Es el que contendrá la **base de datos** de nuestra tienda
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-07.png)
+
 TODO
 
 
