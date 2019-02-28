@@ -5,7 +5,9 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 4-Marzo-2019
 * **Objetivos de la sesión**: 
-  * TODO
+  * Crear nuestra "APP" de Django
+  * Aprender a meter recursos estáticos: css, js, imágenes
+  * Aprender a manejar el modelo de datos, y la base de datos
   * Continuar con la práctica 2
 
 ## Contenido 
