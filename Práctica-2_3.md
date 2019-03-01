@@ -486,6 +486,10 @@ Efectivamente, ahí aparecen los **tres artículos** que hemos metido antes. En 
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-17.gif)
 
+La **estructura de directorios final** es la siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-18.png)
+
 Ya tenemos **TODOS los ingredientes** para desarrollar nuestra tienda. ¡A por ella!
 
 ## Actividades NO guiadas
