@@ -288,6 +288,10 @@ function main()
 
 Al recargar la **página**, nos aparece lo siguiente en el navegador:
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-14.png)
+
+Al **apretar el botón** el logo desaparece. Y al volver a pulsarlo **aparece** de nuevo. En esta **animación** lo vemos en acción
+
 
 
 TODO
