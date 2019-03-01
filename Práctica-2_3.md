@@ -24,7 +24,6 @@
     * [Creando la base de datos](#creando-la-base-de-datos)
     * [Introduciendo productos en la base de datos](#introduciendo-productos-en-la-base-de-datos)
     * [Leyendo los productos de la base de datos](#leyendo-los-producto-de-la-base-de-datos)
-  * TODO
 * [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
