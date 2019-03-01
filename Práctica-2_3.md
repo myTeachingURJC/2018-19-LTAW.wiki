@@ -484,8 +484,9 @@ En el **navegador** veremos esto:
 
 Efectivamente, ahí aparecen los **tres artículos** que hemos metido antes. En esta **animación** lo vemos en funcionamiento:
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-17.gif)
 
-
+Ya tenemos **TODOS los ingredientes** para desarrollar nuestra tienda. ¡A por ella!
 
 ## Actividades NO guiadas
 
