@@ -298,6 +298,8 @@ Al **apretar el botón** el logo desaparece. Y al volver a pulsarlo **aparece** 
 
 En nuestra tienda tendremos **productos**, con sus **nombres**, **descripciones**, **precios**, **descuentos**, etc... es decir, que tenemos que **modelar los datos** que vamos a usar, y que se guardan en una **base de datos** a la que accederán nuestros programas en python
 
+#### Creando la base de datos
+
 Los **datos** los definimos en el fichero **mi_tienda/models.py**. Vamos a hacer un ejemplo en el que trabajaremos con productos con los siguientes datos: **Nombre**, **precio** y el **stock** disponible
 
 Creamos la **clase Product** y dentro de ella definimos estos tres campos, de la siguiente manera:
