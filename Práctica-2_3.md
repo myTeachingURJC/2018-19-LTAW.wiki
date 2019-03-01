@@ -263,7 +263,7 @@ Observa que hemos **añadido** la siguiente **línea** en la cabeza, para cargar
 
 El fichero **javascript** está en **static/mi-js.js**
 
-```
+```javascript
 function main()
 {
   console.log("Holaaaaaaaaaa")
