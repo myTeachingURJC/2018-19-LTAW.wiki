@@ -233,9 +233,64 @@ La **estructura de directorios** ha quedado así:
 
 ### Añadiendo un fichero javascript
 
-TODO
+Los ficheros **Javascript** son también **recursos estáticos**, así que los situamos en el directorio **static**. Modificaremos el ejemplo anterior para añadir un **botón** que nos permita **mostrar/ocultar el logo**. El HTML es el siguiente:
 
-<script src="{% static 'js/ajax.js' %}"></script>
+```html
+{% load staticfiles %}
+
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>MI TIENDA</title>
+    <link rel="stylesheet" href="{% static 'mi-css.css'%}">
+     <script src="{% static 'mi-js.js' %}"></script>
+  </head>
+  <body onload="main();">
+    <p>BIENVENIDO A MI TIENDA con estilo y js</p>
+    <img src="/static/logo-urjc.png" alt="NOPE" id="logo">
+    <br>
+    <button type="button" id="boton">Click me</button>
+  </body>
+</html>
+```
+
+Observa que hemos **añadido** la siguiente **línea** en la cabeza, para cargar el fichero **mi-js.js**:
+
+```
+<script src="{% static 'mi-js.js' %}"></script>
+```
+
+El fichero **javascript** está en **static/mi-js.js**
+
+```
+function main()
+{
+  console.log("Holaaaaaaaaaa")
+
+  var boton = document.getElementById('boton')
+  var img = document.getElementById('logo')
+
+  var img_on = true;
+
+  boton.onclick= () => {
+    if (img_on) {
+      img.style.display="None"
+      img_on = false
+    }
+    else {
+      img.style.display = "inline"
+      img_on = true
+    }
+  }
+}
+```
+
+Al recargar la **página**, nos aparece lo siguiente en el navegador:
+
+
+
+TODO
 
 ### Modelo de datos
 
