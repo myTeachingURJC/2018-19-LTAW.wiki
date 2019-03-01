@@ -296,6 +296,11 @@ Al **apretar el botón** el logo desaparece. Y al volver a pulsarlo **aparece** 
 
 ### Modelo de datos
 
+En nuestra tienda tendremos **productos**, con sus **nombres**, **descripciones**, **precios**, **descuentos**, etc... es decir, que tenemos que **modelar los datos** que vamos a usar, y que se guardan en una **base de datos** a la que accederán nuestros programas en python
+
+Los **datos** los definimos en el fichero **mi_tienda/models.py**. Vamos a hacer un ejemplo en el que trabajaremos con productos con los siguientes datos: **Nombre**, **precio** y el **stock** disponible
+
+
 TODO
 
 python manage.py migrate
