@@ -22,6 +22,7 @@
   * [Añadiendo un fichero Javascript](#a%C3%B1adiendo-un-fichero-javascript)
   * [Modelo de datos](#modelo-de-datos)
     * [Creando la base de datos](#creando-la-base-de-datos)
+    * [Introduciendo productos en la base de datos](#introduciendo-productos-en-la-base-de-datos)
 * [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -349,6 +350,8 @@ Running migrations:
   Applying sessions.0001_initial... OK
 ```
 #### Introduciendo productos en la base de datos
+
+
 
 python manage.py shell
 
