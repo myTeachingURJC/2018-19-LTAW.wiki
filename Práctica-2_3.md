@@ -348,7 +348,7 @@ Running migrations:
   Applying mi_tienda.0001_initial... OK
   Applying sessions.0001_initial... OK
 ```
-
+#### Introduciendo productos en la base de datos
 
 python manage.py shell
 
