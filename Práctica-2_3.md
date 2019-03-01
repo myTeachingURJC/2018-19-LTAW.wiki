@@ -454,7 +454,7 @@ urlpatterns = [
 ```
 Y ahora implementamos la vista en **mi_tienda/views.py**
 
-```
+```python
 # -*- coding: utf-8 -*-
 from __future__ import unicode_literals
 
