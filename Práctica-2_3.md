@@ -480,6 +480,10 @@ Cuando se accede al punto de entrada /list, se invoca a la función list(). Prim
 
 En el **navegador** veremos esto:
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-16.png)
+
+Efectivamente, ahí aparecen los **tres artículos** que hemos metido antes. En esta **animación** lo vemos en funcionamiento:
+
 
 
 
