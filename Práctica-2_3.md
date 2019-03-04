@@ -495,6 +495,7 @@ Ya tenemos **TODOS los ingredientes** para desarrollar nuestra tienda. ¡A por e
 ## Actividades NO guiadas
 
 * Continúa trabajando en tu tienda
+* Esta es la última sesión dedicada a Django. En la próxima empezamos con la Práctica 3
 
 # Autores
 
