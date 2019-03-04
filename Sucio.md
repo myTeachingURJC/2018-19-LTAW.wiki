@@ -8,3 +8,6 @@ https://www.tutorialspoint.com/django/django_apps_life_cycle.htm
 
 https://www.tutorialspoint.com/django/django_generic_views.htm
 
+AJAX-Node
+
+https://dev.to/moz5691/nodejs-and-ajax-4jb5
