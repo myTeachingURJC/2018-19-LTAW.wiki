@@ -12,8 +12,11 @@
 
 # Contenidos
 
-TODO
-
+* Práctica 1: Node.js
+* Práctica 2: Django
+* Práctica 3: TODO
+* Práctica 4: TODO
+* Práctica 5: TODO
 
 # Profesores
 
