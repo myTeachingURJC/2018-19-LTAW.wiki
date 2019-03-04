@@ -21,3 +21,29 @@ https://www.twilio.com/blog/2017/08/http-requests-in-node-js.html
 https://github.com/mtvillwock/node-ajax-example
 
 Símbolo $ en javascript: https://www.thoughtco.com/and-in-javascript-2037515
+
+## Práctica 3: Interacciónn Cliente-servidor
+
+* 2 semanas (11 y 18 de marzo)
+* Formulario que envía el servidor al cliente
+* Cliente lo rellena. Envía datos con POST (tradicional)
+* Servidor procesa y devuelve página html con los resultados
+* Uno de los campos permite autocompletado con Ajax
+
+## Práctica 4: Chat con Websockets
+
+1 http://socket.io/get-started/chat/
+
+2 semanas: 25 marzo y 1 abril
+
+¿Metemos también webRTC?
+2 https://bitbucket.org/webrtc/codelab/
+
+## Práctica 5: Electron
+
+8 - Abril
+29 - Abril
+
+
+
+
