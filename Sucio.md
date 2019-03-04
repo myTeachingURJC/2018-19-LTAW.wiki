@@ -11,3 +11,5 @@ https://www.tutorialspoint.com/django/django_generic_views.htm
 AJAX-Node
 
 https://dev.to/moz5691/nodejs-and-ajax-4jb5
+
+https://stackoverflow.com/questions/6011984/basic-ajax-send-receive-with-node-js
