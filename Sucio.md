@@ -46,6 +46,6 @@ Símbolo $ en javascript: https://www.thoughtco.com/and-in-javascript-2037515
 
 https://electronjs.org/docs/tutorial/quick-start
 
-
+https://electronjs.org/blog/simple-samples
 
 
