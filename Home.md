@@ -13,7 +13,7 @@
 # Contenidos
 
 * **Práctica 1**: [Node.js](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1)
-* Práctica 2: Django
+* **Práctica 2**: [Django](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica_2_1)
 * Práctica 3: TODO
 * Práctica 4: TODO
 * Práctica 5: TODO
