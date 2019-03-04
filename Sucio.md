@@ -19,3 +19,5 @@ https://www.webucator.com/tutorial/learn-ajax/intro-ajax-the-nodejs-server.cfm
 https://www.twilio.com/blog/2017/08/http-requests-in-node-js.html
 
 https://github.com/mtvillwock/node-ajax-example
+
+Símbolo $ en javascript: https://www.thoughtco.com/and-in-javascript-2037515
