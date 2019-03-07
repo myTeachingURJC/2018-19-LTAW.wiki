@@ -31,7 +31,7 @@ Cookies: https://en.wikipedia.org/wiki/HTTP_cookie
 ## Práctica 3: Interacciónn Cliente-servidor
 
 * 2 semanas (11 y 18 de marzo)
-* Formulario que envía el servidor al cliente
+* Formulario que envía el cliente al servidor
 * Cliente lo rellena. Envía datos con POST (tradicional)
 * Servidor procesa y devuelve página html con los resultados
 * Uno de los campos permite autocompletado con Ajax
