@@ -22,6 +22,8 @@ https://github.com/mtvillwock/node-ajax-example
 
 Símbolo $ en javascript: https://www.thoughtco.com/and-in-javascript-2037515
 
+Cookies: https://stackoverflow.com/questions/3393854/get-and-set-a-single-cookie-with-node-js-http-server
+
 ## Práctica 3: Interacciónn Cliente-servidor
 
 * 2 semanas (11 y 18 de marzo)
