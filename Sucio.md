@@ -24,6 +24,8 @@ Símbolo $ en javascript: https://www.thoughtco.com/and-in-javascript-2037515
 
 Cookies: https://stackoverflow.com/questions/3393854/get-and-set-a-single-cookie-with-node-js-http-server
 
+Cookies: https://www.quora.com/How-do-I-send-HTTP-request-with-cookie-by-NodeJS-1
+
 ## Práctica 3: Interacciónn Cliente-servidor
 
 * 2 semanas (11 y 18 de marzo)
