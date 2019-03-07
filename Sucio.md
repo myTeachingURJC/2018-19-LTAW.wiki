@@ -28,6 +28,8 @@ Cookies: https://www.quora.com/How-do-I-send-HTTP-request-with-cookie-by-NodeJS-
 
 Cookies: https://en.wikipedia.org/wiki/HTTP_cookie
 
+https://www.npmjs.com/package/cookie
+
 ## Práctica 3: Interacciónn Cliente-servidor
 
 * 2 semanas (11 y 18 de marzo)
