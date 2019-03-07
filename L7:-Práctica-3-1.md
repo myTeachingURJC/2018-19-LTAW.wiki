@@ -28,8 +28,7 @@ El objetivo de la práctica es familiarizarse con tres formas de **interacción*
 
 * **Búsqueda con autocompletado**: La tienda tendrá una caja de búsqueda, para buscar información sobre un producto. Al escribir 3 ó más caracteres, aparecerá un menú desplegable con las opciones posibles. Al apretar el botón de buscar se enviará esta inforamción, y el servidor devolverá una página con información sobre el producto 
 
-
-
+Se implementará en **Node.js**, partiendo del código de la **práctica 1**
 
 ## Actividades guiadas
 
