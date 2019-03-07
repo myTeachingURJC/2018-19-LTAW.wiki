@@ -34,7 +34,7 @@ Se implementará en **Node.js**, partiendo del código de la **práctica 1**
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
-### TODO
+### Manejando cookies
 
 TODO
 
