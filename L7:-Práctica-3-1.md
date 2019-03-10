@@ -111,6 +111,28 @@ http.createServer((req, res) => {
 }).listen(PORT);
 ```
 
+Lazamos este **servidor**
+
+```
+$ node cookie-1.js 
+Arrancando servidor en puerto 8080
+```
+
+Accedemos a la página principal desde el **navegador**: **http://localhost:8000**
+
+En la **consola** donde hemos lanzado el servidor veremos:
+
+```
+$ node cookie-1.js 
+Arrancando servidor en puerto 8080
+Petición: /
+Cookie: undefined
+```
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-01.png)
+
+El servidor ha recibido una **petición** del recurso "/", y **no** se ha recibido ninguna cookie, por lo que el servidor **no sabe** quién es el usuario que ha realizado la petición
+
 TODO
 
 ## Actividades NO guiadas
