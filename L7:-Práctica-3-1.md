@@ -39,7 +39,7 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 Las [Cookies](https://en.wikipedia.org/wiki/HTTP_cookie) son datos que envían los **servidores web** y que se almacenan en el **navegador**. De esta forma el servidor puede recordar a un usuario que se haya conectado previamente y retomar su sesión
 
-Las cookies son **cadenas de texto** compuestas por caracteres **ASCII imprimibles**, de la forma: **nombre=valor**. Ni el nombre ni el valor pueden contener **espacios** ni los caracteres **coma** (,) ni **punto y coma** (;). El carácter ; se usa para separar pares. Así por ejemplo, podemos tener una cookie así: "**nombre1=valor1; nombre2=valor2**"
+Las cookies son **cadenas de texto** compuestas por caracteres **ASCII imprimibles**, de la forma: **nombre=valor**. Ni el nombre ni el valor pueden contener **espacios** ni los caracteres **coma** (,) ni **punto y coma** (;). El carácter ; se usa para separar pares. Así por ejemplo, podemos tener una cookie como la siguiente: "**nombre1=valor1; nombre2=valor2**"
 
 TODO
 
