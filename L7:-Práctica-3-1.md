@@ -222,6 +222,16 @@ Petición: /
 Cookie: user=obijuan
 ``` 
 
+Desde el **navegador** podemos **ver las cookies** que se envían en el **mensaje de solicitud**. Para ello nos vamos la opción **web developer/network**. Recargamos la página para generar una **nueva petición** y pinchamos en la **primera petición**. Veremos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-04.png)
+
+En la parte inferior vemos la cookie:  **user=obijuan**
+
+Podemos ver todas las cookies de ese dominio accediendo a **web developer/Storage**:
+
+(foto)
+
 TODO
 
 ## Actividades NO guiadas
