@@ -77,7 +77,7 @@ http.createServer((req, res) => {
 
       //-- No hay ninguna cookie
       if (!cookie) {
-        content += "\nNo te conozco... Regístrate!\n"
+        content += "\nNo te conozco... Registrate!\n"
         content += "Accede a /login"
 
       //-- Hay definida una Cookie.
