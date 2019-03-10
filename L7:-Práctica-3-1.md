@@ -176,6 +176,21 @@ Como **no** hay cookie definidas, el **mensaje de respuest**a generado es: "No t
 
 Ahora accedemos a **http://localhost/8080:/login** desde el **navegador**
 
+En la consola veremos un nuevo mensaje indicando que **hemos accedido a /login**, y el navegador no ha enviado **ninguna cokie** todavía
+
+```
+$ node cookie-1.js 
+Arrancando servidor en puerto 8080
+Petición: /
+Cookie: undefined
+Petición: /login
+Cookie: undefined
+```
+
+En el **navegador** nos aparecerá lo siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-02.png)
+
 TODO
 
 ## Actividades NO guiadas
