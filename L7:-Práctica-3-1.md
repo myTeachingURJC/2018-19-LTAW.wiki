@@ -230,6 +230,8 @@ En la parte inferior vemos la cookie:  **user=obijuan**
 
 Podemos ver todas las cookies de ese dominio accediendo a **web developer/Storage**:
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-05.png)
+
 (foto)
 
 TODO
