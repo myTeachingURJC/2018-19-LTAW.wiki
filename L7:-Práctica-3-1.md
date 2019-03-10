@@ -246,6 +246,8 @@ TODO
 (minihtml con un campo de texto y un botón de submit)  
 (Ejemplo de servidor que envia formulario y pagina de respuesta saludando)
 (¿Cómo leer el cuerpo desde node http?)
+https://itnext.io/how-to-handle-the-post-request-body-in-node-js-without-using-a-framework-cd2038b93190
+
 
 ## Actividades NO guiadas
 
