@@ -191,6 +191,22 @@ En el **navegador** nos aparecerá lo siguiente:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-02.png)
 
+Al acceder a este recurso, el **servidor** ha ejecutado el siguiente **código**:
+
+```javascript
+//-- Pagina de acceso
+    case "/login":
+      content = "Registrado! Cookie enviada al navegador!"
+
+      //-- ESTABLECER LA COOKIE!!
+      res.setHeader('Set-Cookie', 'user=obijuan')
+      break
+```
+
+Ahora se crea la cookie **user** con el valor **obijuan**, que se envía al navegador en el mensaje de respuesta
+
+Si ahora accedemos de nuevo a la **página principal**, el navegador enviará en el **mensaje de solitud** la **cookie** recibida (a partir de ahora la enviará en **TODAS** las solicitudes). El servidor detecta la cookie y envía un mensaje diferente. En este caso envía **un mensaje personalizado**
+
 TODO
 
 ## Actividades NO guiadas
