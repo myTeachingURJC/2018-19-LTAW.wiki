@@ -133,6 +133,49 @@ Cookie: undefined
 
 El servidor ha recibido una **petición** del recurso "/", y **no** se ha recibido ninguna cookie, por lo que el servidor **no sabe** quién es el usuario que ha realizado la petición
 
+Ya conocemos la mayor parte del funcionamiento del servidor. Cada vez que se **recibe una petición** se ejecuta la función definida en **createServer**. Como parámetros se le pasa el mensaje de solicitud **req**, y el mensaje de respuesta **res** (vacío)
+
+Primero se obiene el **recurso** pedido, que se encuentra en **q.pathname**
+
+```javascript
+//-- Mostrar en la consola el recurso al que se accede
+  var q = url.parse(req.url, true);
+  console.log("Petición: " + q.pathname)
+```
+
+Luego se obtienen las **cookies enviadas por el navegador**, que están en el objeto **req.headers.cookie**
+
+```javascript
+//-- Leer las cookies
+  var cookie = req.headers.cookie;
+  console.log("Cookie: " + cookie)
+```
+
+Como el navegador **no tiene** ninguna cookie todavía, en la consola vemos **undefined**. A continuación **el servidor procesa** el recurso solicitado. En este caso se pide la **página principal**, por lo que la parte de **código** que se ejecutará es:
+
+```javascript
+//-- Pagina principal
+    case "/":
+      content = "Bienvenido a mi tienda "
+
+      //-- No hay ninguna cookie
+      if (!cookie) {
+        content += "\nNo te conozco... Regístrate!\n"
+        content += "Accede a /login"
+
+      //-- Hay definida una Cookie.
+      } else {
+        content += "Obijuan"
+      }
+
+      res.statusCode = 200;
+      break;
+```
+
+Como **no** hay cookie definidas, el **mensaje de respuest**a generado es: "No te conozco... Regístrate. Accede a /login". Nos indica que accedamos al recurso **/login** para proceder al registro. Lo suyo sería haber enviado una paǵina html como un link, pero para que el ejemplo ocupe poco se han utilizamo **mensajes de texto** y hay que introducir los recursos a mano
+
+Ahora accedemos a **http://localhost/8080:/login** desde el **navegador**
+
 TODO
 
 ## Actividades NO guiadas
