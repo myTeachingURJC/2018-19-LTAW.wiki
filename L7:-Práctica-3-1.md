@@ -238,6 +238,10 @@ Vemos que esta cookie expira al terminar la sesión con el navegador. Si cerramo
 
 Para hacer pruebas, también podemos **borrar las cookies** desde **preferences/privacy & security/Cookies and Site Data/Manage data**. Ahí buscamos **localhost**. Lo seleccionamos y pinchamos en **remove selected**
 
+### Formularios
+
+
+
 TODO
 
 ## Actividades NO guiadas
