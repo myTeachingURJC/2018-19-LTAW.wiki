@@ -241,9 +241,11 @@ Para hacer pruebas, también podemos **borrar las cookies** desde **preferences/
 
 ### Formularios
 
-
-
 TODO
+
+(minihtml con un campo de texto y un botón de submit)  
+(Ejemplo de servidor que envia formulario y pagina de respuesta saludando)
+(¿Cómo leer el cuerpo desde node http?)
 
 ## Actividades NO guiadas
 
