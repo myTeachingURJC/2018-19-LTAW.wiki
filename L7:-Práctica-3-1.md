@@ -232,7 +232,11 @@ Podemos ver todas las cookies de ese dominio accediendo a **web developer/Storag
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-05.png)
 
-(foto)
+Vemos que esta cookie expira al terminar la sesión con el navegador. Si cerramos el navegador y lo volvemos a abrir, esta cookie la habremos perdido
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-06.png)
+
+Para hacer pruebas, también podemos **borrar las cookies** desde **preferences/privacy & security/Cookies and Site Data/Manage data**. Ahí buscamos **localhost**. Lo seleccionamos y pinchamos en **remove selected**
 
 TODO
 
