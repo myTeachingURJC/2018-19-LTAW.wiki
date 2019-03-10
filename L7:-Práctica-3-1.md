@@ -41,6 +41,75 @@ Las [Cookies](https://en.wikipedia.org/wiki/HTTP_cookie) son datos que envían l
 
 Las cookies son **cadenas de texto** compuestas por caracteres **ASCII imprimibles**, de la forma: **nombre=valor**. Ni el nombre ni el valor pueden contener **espacios** ni los caracteres **coma** (,) ni **punto y coma** (;). El carácter ; se usa para separar pares. Así por ejemplo, podemos tener una cookie como la siguiente: "**nombre1=valor1; nombre2=valor2**"
 
+Para **establecer** el valor de una Cookie hay que usar el **encabezado Set-Cookie** en el mensaje de respuesta del servidor. Desde **node.js** lo hacemos usando el **método setHeader** de la biblioteca **http**
+
+#### Ejemplo 1: Estableciendo una cokie. Leyendo su valor
+
+Este es un **ejemplo** completo para **comprobar** el funcionamiento. Cópialo en el fichero **cookie-1.js**. Lo iremos probando y explicando su funcionamiento
+
+```javascript
+var http = require('http');
+var url = require('url');
+
+const PORT = 8080
+
+console.log("Arrancando servidor en puerto " + PORT)
+
+//-- Configurar y lanzar el servidor. Por cada peticion recibida
+//-- se imprime un mensaje en la consola
+http.createServer((req, res) => {
+
+  //-- Mostrar en la consola el recurso al que se accede
+  var q = url.parse(req.url, true);
+  console.log("Petición: " + q.pathname)
+
+  //-- Leer las cookies
+  var cookie = req.headers.cookie;
+  console.log("Cookie: " + cookie)
+
+  //-- Segun el recurso al que se accede
+  switch (q.pathname) {
+
+    //-- Pagina principal
+    case "/":
+      content = "Bienvenido a mi tienda "
+
+      //-- No hay ninguna cookie
+      if (!cookie) {
+        content += "\nNo te conozco... Regístrate!\n"
+        content += "Accede a /login"
+
+      //-- Hay definida una Cookie.
+      } else {
+        content += "Obijuan"
+      }
+
+      res.statusCode = 200;
+      break;
+
+    //-- Pagina de acceso
+    case "/login":
+      content = "Registrado! Cookie enviada al navegador!"
+
+      //-- ESTABLECER LA COOKIE!!
+      res.setHeader('Set-Cookie', 'user=obijuan')
+      break
+
+    //-- Se intenta acceder a un recurso que no existe
+    default:
+      content = "Error";
+      res.statusCode = 404;
+  }
+
+
+  //-- Generar el mensaje de respuesta
+  res.setHeader('Content-Type', 'text/plain')
+  res.write(content);
+  res.end();
+
+}).listen(PORT);
+```
+
 TODO
 
 ## Actividades NO guiadas
