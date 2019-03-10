@@ -11,6 +11,7 @@
 
 * [Enunciado práctica 3](#enunciado-pr%C3%A1ctica-3)
 * [Actividades guiadas](#actividades-guiadas)
+  * [Manejando cookies](#manejando-cookies)
   * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
