@@ -207,6 +207,21 @@ Ahora se crea la cookie **user** con el valor **obijuan**, que se envía al nave
 
 Si ahora accedemos de nuevo a la **página principal**, el navegador enviará en el **mensaje de solitud** la **cookie** recibida (a partir de ahora la enviará en **TODAS** las solicitudes). El servidor detecta la cookie y envía un mensaje diferente. En este caso envía **un mensaje personalizado**
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-03.png)
+
+Y en la **consola** veremos este nuevo mensaje:
+
+```
+$ node cookie-1.js 
+Arrancando servidor en puerto 8080
+Petición: /
+Cookie: undefined
+Petición: /login
+Cookie: undefined
+Petición: /
+Cookie: user=obijuan
+``` 
+
 TODO
 
 ## Actividades NO guiadas
