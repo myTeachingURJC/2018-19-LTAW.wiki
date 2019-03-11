@@ -419,13 +419,44 @@ En el navegador vemos la **página HTML** con la respuesta, donde también apare
 
 En esta **animación** se muestra su funcionamiento
 
-TODO
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-04.gif)
 
-(minihtml con un campo de texto y un botón de submit)  
-(Ejemplo de servidor que envia formulario y pagina de respuesta saludando)
-(¿Cómo leer el cuerpo desde node http?)
-https://itnext.io/how-to-handle-the-post-request-body-in-node-js-without-using-a-framework-cd2038b93190
+**Analicemos** el código. Cuando se realiza la petició de la página principal (/) se genera una página html al vuelo, con el formulario "hola mundo"
 
+Cuando el usuario ha rellenado la entrada de texto y pulsado en el botón de envío, se invoca el recurso **/myform**. En el código se comprueba primero que se ha recibido una solicitud de tipo POST:
+
+```javascript
+    case "/myform":
+
+      if (req.method === 'POST') {
+        // ...
+```
+En la variable content se sitúa la primera parte del HTML de respuesta a enviar. Para leer la información recibida en el cuerpo, se usa este código:
+
+```javascript
+    req.on('data', chunk => {
+        //-- Leer los datos (convertir el buffer a cadena)
+        data = chunk.toString();
+
+        //-- Añadir los datos a la respuesta
+        content += data;
+
+        //-- Fin del mensaje. Enlace al formulario
+        content += `
+            </p>
+              <a href="/">[Formulario]</a>
+              </body>
+          </html>
+            `
+        //-- Mostrar los datos en la consola del servidor
+        console.log("Datos recibidos: " + data)
+        res.statusCode = 200;
+     });
+```
+
+Javascript es un lenguaje orientado a eventos. Con la instrucción **req.on()** se está estableciendo la función de retrollamada para el evento de llegada de datos en el cuerpo, y se le pasa como parámetro el buffer con los datos. Estos datos se convierten a **tipo cadena** y se insertan en la variable con el HTML
+
+Mediante **req.on('end', ...)** generamos el mensaje de respuesta, una vez que se ha terminado de procesar el mensaje de solicitud
 
 ## Actividades NO guiadas
 
