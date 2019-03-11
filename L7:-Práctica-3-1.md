@@ -273,6 +273,12 @@ Si vemos la página desde el **navegador** (o con el previsualizador del Atom), 
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-01.png)
 
+Las entradas se crean mediante la etiqueta **\<input\>**. Con el **atributo type** se define el tipo de entrada. En este caso estamos colocando dos entradas. Una es de tipo texto (text), y la otra es el botón de envía (submit). Con el **atributo nam**e establecemos el nombre de la entrada, y será lo que el formulario enviará. En este caso enviará la cadena "Nombre=lo introducido por el usuario"
+
+En el caso del **botón de enviar**, el **atributo value** determina el **texto** que aparecerá sobre el botón
+
+#### Ejemplo 2: Recibiendo datos en el servidor
+
 TODO
 
 (minihtml con un campo de texto y un botón de submit)  
