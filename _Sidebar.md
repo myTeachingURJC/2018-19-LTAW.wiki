@@ -17,6 +17,7 @@
 ## Práctica 3: Interacción Cliente-Servidor
 
 [L7: Práctica 3-1](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L7:-Pr%C3%A1ctica-3-1)  
+[L8: Práctica 3-2](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L8:-Pr%C3%A1ctica-3_2)  
 
 ## Práctica 4: Websockets
 
