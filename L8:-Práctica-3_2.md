@@ -5,7 +5,8 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 18-Marzo-2019
 * **Objetivos de la sesión**: 
-  * TODO
+  * Aprender a hacer peticiones ligeras con AJAX en JSON
+  * Continuar con la práctica 3
 
 ## Contenido 
 
