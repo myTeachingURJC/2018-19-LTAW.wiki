@@ -401,7 +401,23 @@ Y en el **navegador** veremos la página del formulario:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-02.png)
 
-Introducimos un valor (por ejemplo Testing...) y pinchamos en el botón de Enviar
+Introducimos un valor (por ejemplo Testing...) y pinchamos en el **botón de Enviar**. El navegador cambiará a URL **http://localhost:8080/myform**. En la consola veremos este mensaje:
+
+```
+$ node form-1.js 
+Arrancando servidor en puerto 8080
+Petición: /
+Petición: /myform
+Datos recibidos: Nombre=Testing...
+```
+
+La cadena que se ha recibido del servidor es **Nombre=Testing**, donde **Nombre** es el texto que hemos puesto en el **atributo name** de la entrada de texto, y **Testing...** es el texto que hemos introducido
+
+En el navegador vemos la **página HTML** con la respuesta, donde también aparece la **cadena recibida**: Nombre=Testing. Es responsabilidad del servidor **analizar la cadena** recibida (parsing) y **separarla** en sus campos. En este ejemplo NO se ha hecho
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-03.png)
+
+En esta **animación** se muestra su funcionamiento
 
 TODO
 
