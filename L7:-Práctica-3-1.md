@@ -399,7 +399,7 @@ Petición: /
 
 Y en el **navegador** veremos la página del formulario:
 
-
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-02.png)
 
 TODO
 
