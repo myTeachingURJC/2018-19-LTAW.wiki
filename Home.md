@@ -8,7 +8,7 @@
 * **Teoría**: Martes, de 11 a 13h 
 * **Laboratorio**: Lunes, de 11 a 13h (L3.208 Laboratorios III)
 * **Créditos**: 6
-* **Descripción**: Estudiar el campo de los servicios multipledia a través de Internet, centrándonos en las **tecnologías de servidor**: Node .js, django, electron...
+* **Descripción**: Estudiar el campo de los servicios multimedia a través de Internet, centrándonos en las **tecnologías de servidor**: Node .js, django, electron...
 
 # Contenidos
 
