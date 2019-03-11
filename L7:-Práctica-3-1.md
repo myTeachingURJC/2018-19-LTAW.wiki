@@ -423,7 +423,7 @@ En esta **animación** se muestra su funcionamiento
 
 **Analicemos** el código. Cuando se realiza la petició de la página principal (/) se genera una página html al vuelo, con el formulario "hola mundo"
 
-Cuando el usuario ha rellenado la entrada de texto y pulsado en el botón de envío, se invoca el recurso **/myform**. En el código se comprueba primero que se ha recibido una solicitud de tipo POST:
+Cuando el usuario ha rellenado la entrada de texto y pulsado en el botón de envío, se invoca el recurso **/myform**. En el código se comprueba primero que se ha recibido una **solicitud** de tipo **POST**:
 
 ```javascript
     case "/myform":
@@ -431,7 +431,7 @@ Cuando el usuario ha rellenado la entrada de texto y pulsado en el botón de env
       if (req.method === 'POST') {
         // ...
 ```
-En la variable content se sitúa la primera parte del HTML de respuesta a enviar. Para leer la información recibida en el cuerpo, se usa este código:
+En la **variable content** se sitúa la primera parte del HTML de respuesta a enviar. Para leer la información recibida en el **cuerpo**, se usa este código:
 
 ```javascript
     req.on('data', chunk => {
@@ -454,7 +454,7 @@ En la variable content se sitúa la primera parte del HTML de respuesta a enviar
      });
 ```
 
-Javascript es un lenguaje orientado a eventos. Con la instrucción **req.on()** se está estableciendo la función de retrollamada para el evento de llegada de datos en el cuerpo, y se le pasa como parámetro el buffer con los datos. Estos datos se convierten a **tipo cadena** y se insertan en la variable con el HTML
+Javascript es un lenguaje **orientado a eventos**. Con la instrucción **req.on()** se está estableciendo la **función de retrollamada** para el evento de llegada de datos en el cuerpo, y se le pasa como parámetro el buffer con los datos. Estos datos se convierten a **tipo cadena** y se insertan en la variable con el HTML
 
 Mediante **req.on('end', ...)** generamos el mensaje de respuesta, una vez que se ha terminado de procesar el mensaje de solicitud
 
