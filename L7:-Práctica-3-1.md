@@ -15,7 +15,7 @@
     * [Ejemplo 1: Estableciendo una cookie. Leyendo su valor](#ejemplo-1-estableciendo-una-cokie-leyendo-su-valor)
   * [Formularios](#formularios)
     * [Formulario Hola Mundo](#formulario-hola-mundo)
-  * TODO
+    * [Ejemplo 2: Recibiendo datos en el servidor](#ejemplo-2-recibiendo-datos-en-el-servidor)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
