@@ -401,6 +401,8 @@ Y en el **navegador** veremos la página del formulario:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-02.png)
 
+Introducimos un valor (por ejemplo Testing...) y pinchamos en el botón de Enviar
+
 TODO
 
 (minihtml con un campo de texto y un botón de submit)  
