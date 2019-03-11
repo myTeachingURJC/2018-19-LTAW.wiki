@@ -241,6 +241,36 @@ Para hacer pruebas, también podemos **borrar las cookies** desde **preferences/
 
 ### Formularios
 
+Los **formularios** contienen **elementos html** para que el usuario **introduzca** datos: campos de texto, campos numéricos, botones de selección, etc. Se puede encontrar mucha información en [este tutorial del w3school](https://www.w3schools.com/html/html_forms.asp)
+
+Todos los elementos de entrada del formulario se sitúan entre las etiquetas **\<form\>** y **\</form\>**. Con el atributo atributo **action** definimos el recurso al que acceder en el servidor al apretarse el botón de envío. Con el atributo **method** definimos la manera de enviar esos datos al servidor: bien usando GET o bien con POST. Nosotros usaremos POST
+
+Con el **método GET** se envía un **mensaje de solicitud estándar**, sin cuerpo, y los valores del formulario se pasan como parámetros en el recurso de acceso (Ej. /solicitud?Nombre=trollface). Con el **método POST** los datos se envían en el **cuerpo del mensaje**. Esto permite que con POST se puedan enviar muchísimos más datos que con GET (incluso ficheros)
+
+#### Formulario hola mundo
+
+Para practicar usaremos un **formulario muy simple**, que sólo tiene un **campo de texto** y un **botón de envío**. El fichero HTML es el siguiente:
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>FORM 1</title>
+  </head>
+  <body>
+    <form action="/myform" method="post">
+      Nombre:
+      <input type="text" name="Nombre"/> <br />
+      <input type="submit" value="Enviar"/>
+    </form>
+  </body>
+</html>
+```
+
+Si vemos la página desde el **navegador** (o con el previsualizador del Atom), nos saldrá algo así:
+
+
 TODO
 
 (minihtml con un campo de texto y un botón de submit)  
