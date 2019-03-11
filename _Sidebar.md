@@ -28,3 +28,7 @@
 
 * 8-Abril
 * 29-Abril
+
+## Examenes
+
+* **Ordinario**: 16-Mayo-2019. Hora: 12h-15h. L3.209 y L3.210
