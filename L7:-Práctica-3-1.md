@@ -282,6 +282,125 @@ En el caso del **botón de enviar**, el **atributo value** determina el **texto*
 
 #### Ejemplo 2: Recibiendo datos en el servidor
 
+Usaremos el **formulario Hola mundo** para enviar una **cadena de texto** al **servidor**. El servidor leerá el texto recibido y generará un **mensaje de respuesta** con la cadena recibida (sin procesar). Simplemente para ver cómo los datos han viajado del cliente al servidor, y de vuelta al cliente
+
+En vez de leer el formulario del fichero .html, lo incluimos directamente en una variable en node (por simplicidad del ejemplo). El ejemplo en node.js es este:
+
+```javascript
+var http = require('http');
+var url = require('url');
+
+const PORT = 8080
+
+console.log("Arrancando servidor en puerto " + PORT)
+
+//-- Configurar y lanzar el servidor. Por cada peticion recibida
+//-- se imprime un mensaje en la consola
+http.createServer((req, res) => {
+
+  //-- Mostrar en la consola el recurso al que se accede
+  var q = url.parse(req.url, true);
+  console.log("Petición: " + q.pathname)
+
+  //-- Segun el recurso al que se accede
+  switch (q.pathname) {
+
+    //-- Pagina principal
+    case "/":
+      content = "Bienvenido a mi tienda "
+
+      content = `
+        <!DOCTYPE html>
+        <html lang="es">
+          <head>
+            <meta charset="utf-8">
+            <title>FORM 1</title>
+          </head>
+          <body>
+            <form action="/myform" method="post">
+              Nombre:
+              <input type="text" name="Nombre"/> <br />
+              <input type="submit"/>
+            </form>
+          </body>
+        </html>
+      `
+
+      res.statusCode = 200;
+      break;
+
+    //-- Pagina de acceso
+    case "/myform":
+
+      if (req.method === 'POST') {
+        // Handle post info...
+
+        var content = `
+        <!DOCTYPE html>
+        <html lang="es">
+          <head>
+            <meta charset="utf-8">
+            <title>FORM 1</title>
+          </head>
+          <body>
+            <p>Recibido: `
+
+        req.on('data', chunk => {
+            //-- Leer los datos (convertir el buffer a cadena)
+            data = chunk.toString();
+
+            //-- Añadir los datos a la respuesta
+            content += data;
+
+            //-- Fin del mensaje. Enlace al formulario
+            content += `
+                </p>
+                <a href="/">[Formulario]</a>
+              </body>
+            </html>
+            `
+            //-- Mostrar los datos en la consola del servidor
+            console.log("Datos recibidos: " + data)
+            res.statusCode = 200;
+         });
+
+         req.on('end', ()=> {
+           //-- Generar el mensaje de respuesta
+           res.setHeader('Content-Type', 'text/html')
+           res.write(content);
+           res.end();
+         })
+         return
+      }
+
+      break
+
+    //-- Se intenta acceder a un recurso que no existe
+    default:
+      content = "Error";
+      res.statusCode = 404;
+  }
+
+  //-- Generar el mensaje de respuesta
+  res.setHeader('Content-Type', 'text/html')
+  res.write(content);
+  res.end();
+
+}).listen(PORT);
+```
+
+**Arrancamos** el servidor y lanzamos la **petición** de la página principal. En la **consola** nos aparecerá lo siguiente:
+
+```
+$ node form-1.js 
+Arrancando servidor en puerto 8080
+Petición: /
+```
+
+Y en el **navegador** veremos la página del formulario:
+
+
+
 TODO
 
 (minihtml con un campo de texto y un botón de submit)  
