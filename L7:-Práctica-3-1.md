@@ -269,8 +269,9 @@ Para practicar usaremos un **formulario muy simple**, que sólo tiene un **campo
 </html>
 ```
 
-Si vemos la página desde el **navegador** (o con el previsualizador del Atom), nos saldrá algo así:
+Si vemos la página desde el **navegador** (o con el previsualizador del Atom), nos saldrá esto:
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-01.png)
 
 TODO
 
