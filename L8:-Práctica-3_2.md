@@ -17,8 +17,7 @@
     * [El servidor: servidor-json2](#el-servidor-servidor-json2)
     * [Fichero HTML: index.html](#fichero-html-indexhtml)
     * [Cliente javascript: client-2.js](#cliente-javascript-client-2js)
-    
-* TODO
+    * [Probándolo todo](#prob%C3%A1ndolo-todo)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
