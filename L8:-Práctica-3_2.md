@@ -311,7 +311,7 @@ function main()
 ```
 #### Probándolo todo
 
-Primer arrancamos el servidor:
+Primer **arrancamos** el servidor:
 
 ```
 $ node server-json-2.js 
