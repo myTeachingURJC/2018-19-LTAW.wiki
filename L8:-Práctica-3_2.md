@@ -142,7 +142,6 @@ TODO
 
 ### TODO
 
-* Prueba 1: URL myquery: Servidor que devuelve un json con la lista de productos
 * prueba 2: Servidor que devuelve index.html en /, y los .js. El query.js (en cliente) hace una petición ajax al servidor al apretar un pulsador (y le pasa un parametro de ejemplo)
 * Práctica: que aparezcan los productos que empiezan por las primeras letras introducidas en la caja
 
