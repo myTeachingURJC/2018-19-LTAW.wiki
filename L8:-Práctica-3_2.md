@@ -320,20 +320,20 @@ Arrancando servidor en puerto 8080
 
 Ahora desde el **navegador** nos conectamos a la **página principal**
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-04.png)
 
+Si abrimos la **consola de javascript** podremos ver la **traza "Hola"** y comprobar que nuestro cliente javascript se está ejecutando. Ahora apretamos el botón de **Ver productos** y nos aparece la información en la parte inferior
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-05.png)
+
+¡Hemos hecho nuestra primera petición AJAX!
+
+### Ejemplo 3: Petición AJAX con parámetros
 
 TODO
 
-
-
-### TODO
-
 * prueba 2: Servidor que devuelve index.html en /, y los .js. El query.js (en cliente) hace una petición ajax al servidor al apretar un pulsador (y le pasa un parametro de ejemplo)
 * Práctica: que aparezcan los productos que empiezan por las primeras letras introducidas en la caja
-
-AJAX
-
-(TODO)
 
 ## Actividades NO guiadas
 
