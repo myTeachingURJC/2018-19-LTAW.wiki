@@ -326,18 +326,51 @@ Si abrimos la **consola de javascript** podremos ver la **traza "Hola"** y compr
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-05.png)
 
-¡Hemos hecho nuestra primera petición AJAX!
+(TODO: Animación)
+
+¡Hemos hecho nuestra **primera petición AJAX**!
 
 ### Ejemplo 3: Petición AJAX con parámetros
 
-TODO
+Por último nos queda por aprender cómo hacer una **petición AJAX** pasando **parámetros**. Es muy fácil. En el **cliente** sólo hay que añadir los parámetros en la URL de la petición. Por ejemplo:
 
-* prueba 2: Servidor que devuelve index.html en /, y los .js. El query.js (en cliente) hace una petición ajax al servidor al apretar un pulsador (y le pasa un parametro de ejemplo)
-* Práctica: que aparezcan los productos que empiezan por las primeras letras introducidas en la caja
+```javascript
+//-- Configurar la petición
+    m.open("GET","http://localhost:8080/myquery?param1=hola&param2=wei", true);
+```
+
+Estamos pasando los parámetros **param1** y **param2**, con los valores **hola** y **wei** respectivamente
+
+En el servidor, al atender al **recurso /myquery** podemos obtener los parámetros así:
+
+```javascript
+  //-- Acceso al recurso JSON
+    case "/myquery":
+
+      //-- Leer los parámetros recibidos en la peticion
+      var params = q.query;
+
+      //-- No hacemos nada con ellos, simplemente los mostramos en
+      //-- la consola
+      console.log("Parametros: " +params.param1 + ' y ' + params.param2);
+```
+
+En este servidor NO hacemos nada con los parámetros, simplemente los **mostramos en la consola**
+
+Al **probar** el nuevo servidor obtendremos esto:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-06.png)
+
+En la **consola** nos aparecerá:
+
+```
+Petición: /myquery
+Parametros: hola y wei
+```
 
 ## Actividades NO guiadas
 
-(TODO)
+* Continuar con la práctica 3. Esta es la última semana dedicada a la práctica 3
 
 # Autores
 
