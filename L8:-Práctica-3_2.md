@@ -141,8 +141,6 @@ En esta **animación** lo vemos en funcionamiento. En la **consola** en la parte
 
 Para probar nuestra primera **petición AJAX** necesitamos que se ejecute un **cliente javascript en el navegador**. Este cliente se llama desde la **página HTML** principal. Por ello, lo primero es tener un **servidor** capaz de atender la petición de **3 recursos** al menos: la **página principal** HTML (al acceder al recurso /), el **fichero javascript** (que lo pide automáticamente el navegador al leer el HTML) y finalmente los **datos JSON** (recurso /myquery), que los pide la **aplicación cliente**
 
-TODO
-
 #### El servidor: servidor-json2
 
 TODO
