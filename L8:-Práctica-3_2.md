@@ -11,6 +11,7 @@
 ## Contenido 
 
 * [Actividades guiadas](#actividades-guiadas)
+  * [Peticiones AJAX](#peticiones-ajax)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
