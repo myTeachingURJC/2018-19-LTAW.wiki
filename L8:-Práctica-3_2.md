@@ -311,6 +311,17 @@ function main()
 ```
 #### Probándolo todo
 
+Primer arrancamos el servidor:
+
+```
+$ node server-json-2.js 
+Arrancando servidor en puerto 8080
+``` 
+
+Ahora desde el **navegador** nos conectamos a la **página principal**
+
+
+
 TODO
 
 
