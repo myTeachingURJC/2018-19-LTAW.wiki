@@ -224,11 +224,28 @@ http.createServer((req, res) => {
 }).listen(PORT);
 ```
 
-TODO
+#### Fichero HTML: index.html
 
-#### Fichero HTML
+El **fichero HTML** principal carga el cliente javascript (client-2.js). Cuando se ha terminado de cargar la página completa, se llama a la función **main()** de client-2.js
 
-TODO
+Se incluye un **botón** identificado como **"ver"** y un párrafo vacio para mostrar el resultado de la petición AJAX, identificado como **"resultado"*
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>AJAX test</title>
+    <script src="client-2.js"></script>
+  </head>
+  <body onload="main();">
+    <p>Bienvenido a mi tienda</p>
+    <p>Prueba de petición AJAX</p>
+    <input type="button" id="ver" value="Ver productos"/>
+    <p id="resultado"></p>
+  </body>
+</html>
+```
 
 #### Cliente javascript: cliente2.js
 
