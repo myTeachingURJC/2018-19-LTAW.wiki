@@ -13,6 +13,7 @@
 * [Actividades guiadas](#actividades-guiadas)
   * [Peticiones AJAX](#peticiones-ajax)
   * [Ejemplo 1: Servidor json](#ejemplo-1-servidor-json)
+  * [Ejemplo 2: Mi primera petición AJAX](#ejemplo-2-mi-primera-petici%C3%B3n-ajax)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
