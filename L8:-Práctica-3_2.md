@@ -18,6 +18,7 @@
     * [Fichero HTML: index.html](#fichero-html-indexhtml)
     * [Cliente javascript: client-2.js](#cliente-javascript-client-2js)
     * [Probándolo todo](#prob%C3%A1ndolo-todo)
+  * [Ejemplo 3: Petición AJAX con parámetros](#ejemplo-3-petici%C3%B3n-ajax-con-par%C3%A1metros)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
