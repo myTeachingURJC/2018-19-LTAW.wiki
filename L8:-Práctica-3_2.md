@@ -132,7 +132,7 @@ El servidor nos devuelve la **página HTML** para humanos. Ahora accedemos al **
 
 El **Firefox** por defecto cuando recibe un fichero JSON cambia la vista y nos permite visualizarlo para distinguir mejor su estructura. Si pinchamos en el **botón de SAVE** se nos grabará una copia local del JSON
 
-En esta **animación** lo vemos en funcionamiento. En la **consola** en la parte inferior podemos ver las trazas del servidor
+En esta **animación** lo vemos en funcionamiento. En la **consola** en la parte inferior podemos ver las **trazas del servidor**
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-03.gif)
 
