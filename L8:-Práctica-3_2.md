@@ -16,6 +16,7 @@
   * [Ejemplo 2: Mi primera petición AJAX](#ejemplo-2-mi-primera-petici%C3%B3n-ajax)
     * [El servidor: servidor-json2](#el-servidor-servidor-json2)
     * [Fichero HTML: index.html](#fichero-html-indexhtml)
+    * [Cliente javascript: client-2.js](#cliente-javascript-cliente2js)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -248,7 +249,7 @@ Se incluye un **botón** identificado como **"ver"** y un párrafo vacio para mo
 </html>
 ```
 
-#### Cliente javascript: cliente2.js
+#### Cliente javascript: client-2.js
 
 TODO
 
