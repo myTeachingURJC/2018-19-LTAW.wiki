@@ -144,7 +144,7 @@ Para probar nuestra primera **petición AJAX** necesitamos que se ejecute un **c
 
 #### El servidor: servidor-json2
 
-Este es el **servidor** de prueba. Es muy básico y limitado, sólo lo usaremos para hacer esta prueba y comprobar las peticiones AJAX. Implemente el acceso a los siguientes recursos:
+Este es el **servidor** de prueba. Es muy básico y limitado, sólo lo usaremos para hacer esta prueba y comprobar las peticiones AJAX. Implementa el acceso a los siguientes **recursos**:
 
 * **Página principal**: fichero index.html
 * **Programa cliente**: client-2.js
