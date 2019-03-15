@@ -29,11 +29,103 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 Así, el **servidor web** deberá atender a **dos tipos** de peticiones:
 * Las **peticiones del usuario**, que serán páginas html, imágenes, etc.
-* Las **peticiones de la aplicación**: serán datos
+* Las **peticiones de la aplicación**: serán datos (JSON)
 
 El **protocolo** usado en ambos casos es **HTTP**
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/src/ajax-01.svg?sanitize=true)
+
+Los datos se devuelven con **estructura**, y se usan formatos como **XML** o **JSON**. Originalmente AJAX estaba diseñado para trabajar con XML, sin embargo, actualmente se maneja con JSON. Es lo que haremos nosotros
+
+La única diferencia entre las peticiones de usuario y de datos es que en las segundas se devuelve un **fichero JSON**, mientras que en las primeras será un **HTML** o algo que el usuario pueda entender
+
+### Ejemplo 1: Servidor-json
+
+Como ejemplo, haremos un **servidor** que tiene dos puntos de acceso: **/** (Página principal, para humanos) y **/myquery** (datos).  La parte de los datos se hace exactamente igual que fuese un archivo HTML. Lo **único** que tenemos que hacer es generar una **cadena** (o leerla de un fichero) con los **datos en formato JSON** y asignar a la cabecera **Content-Type** el valor **application/json**
+
+```javascript
+var http = require('http');
+var url = require('url');
+
+const PORT = 8080
+
+console.log("Arrancando servidor en puerto " + PORT)
+
+//-- Configurar y lanzar el servidor. Por cada peticion recibida
+//-- se imprime un mensaje en la consola
+http.createServer((req, res) => {
+
+  //-- Mostrar en la consola el recurso al que se accede
+  var q = url.parse(req.url, true);
+  console.log("Petición: " + q.pathname)
+
+  //-- Segun el recurso al que se accede
+  switch (q.pathname) {
+
+    //-- Pagina principal
+    case "/":
+      content = `
+      <!DOCTYPE html>
+      <html lang="en" dir="ltr">
+        <head>
+          <meta charset="utf-8">
+          <title>JSON Test</title>
+        </head>
+        <body>
+          <p>Prueba de acceso a fichero JSON</p>
+          <p>Accede al recurso <a href="myquery">/myquery</a> para
+          recibir un objeto JSON con información</p>
+        </body>
+      </html>`
+
+      res.statusCode = 200;
+      break;
+
+    //-- Acceso al recurso JSON
+    case "/myquery":
+
+      //-- Contenido en formato JSON
+      //-- Es lo que se va a devolver en la petición
+      content = `
+      {
+        "productos": ["FPGA", "RISC-V", "74ls00"]
+      }
+      `
+      //-- Generar el mensaje de respuesta
+      //-- IMPORTANTE! Hay que indicar que se trata de un objeto JSON
+      //-- en la cabecera Content-Type
+      res.setHeader('Content-Type', 'application/json')
+      res.write(content);
+      res.end();
+      return
+      break
+
+    //-- Se intenta acceder a un recurso que no existe
+    default:
+      content = "Error";
+      res.statusCode = 404;
+  }
+
+  //-- Generar el mensaje de respuesta
+  res.setHeader('Content-Type', 'text/html')
+  res.write(content);
+  res.end();
+
+}).listen(PORT);
+```
+
+La **página pricipal** es un HTML generado al vuelo, con información para humanos, y que incluye un enlace al recurso /myquery para probarlo. **Lanzamos el servidor**:
+
+```
+$ node server-json-1.js 
+Arrancando servidor en puerto 8080
+```
+
+Desde el **navegador** accedemos a la **página principal**
+
+TODO
+
+
 
 ### TODO
 
