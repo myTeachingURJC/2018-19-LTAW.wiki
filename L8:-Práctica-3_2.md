@@ -22,6 +22,14 @@
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
+### Peticiones AJAX
+
+[AJAX](https://es.wikipedia.org/wiki/AJAX) es una **técnica de desarrollo web** mediante la cual hacemos que nuestros **programas javascript** del cliente realicen **peticiones de datos** al servidor web
+
+Así, el **servidor web** deberá atender a dos tipos de peticiones:
+* Las **peticiones del usuario**, que serán páginas html, imágenes, etc.
+* Las **peticiones de la aplicación**: serán datos
+
 ### TODO
 
 * Prueba 1: URL myquery: Servidor que devuelve un json con la lista de productos
