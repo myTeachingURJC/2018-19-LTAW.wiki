@@ -33,6 +33,8 @@ Así, el **servidor web** deberá atender a **dos tipos** de peticiones:
 
 El **protocolo** usado en ambos casos es **HTTP**
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/src/ajax-01.svg?sanitize=true)
+
 ### TODO
 
 * Prueba 1: URL myquery: Servidor que devuelve un json con la lista de productos
