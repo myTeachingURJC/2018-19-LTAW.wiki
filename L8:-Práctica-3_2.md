@@ -17,6 +17,7 @@
     * [El servidor: servidor-json2](#el-servidor-servidor-json2)
     * [Fichero HTML: index.html](#fichero-html-indexhtml)
     * [Cliente javascript: client-2.js](#cliente-javascript-client-2js)
+    
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -250,6 +251,66 @@ Se incluye un **botón** identificado como **"ver"** y un párrafo vacio para mo
 ```
 
 #### Cliente javascript: client-2.js
+
+Este es el **cliente** que corre en el **navegador**. Una vez que se ha cargado la página, se invoca a la función **main()**. Lo primero que se hace es imprimir la traza "Hola" en la consola para comprobar que está funcionando bien
+
+Cuando se aprieta el **botón de VER** se lanza la **petición AJAX** para obtener el objeto JSON con los productos. Se recorren todos los productos recibidos y se **añaden** al párrafo identificado como **"resultado"**, por lo que nos aparecen renderizados en la pantalla del navegador
+
+```javascript
+function main()
+{
+  //-- Traza de prueba
+  console.log("Hola!")
+
+  //-- Obtener el botón de VER del DOM
+  var ver = document.getElementById('ver')
+
+  //-- Obtener el párrafo del DOM donde mostrar el resultado
+  var resultado = document.getElementById('resultado');
+
+  //-- Cuando el usuario aprieta el botón de ver los productos
+  ver.onclick = ()=>{
+
+    //-- Crear objeto para hacer peticiones AJAX
+    m = new XMLHttpRequest();
+
+    //-- Configurar la petición
+    m.open("GET","http://localhost:8080/myquery", true);
+
+    //-- Cuando la haya alguna noticia sobre la peticion
+    //-- ejecuta este código
+    m.onreadystatechange=function(){
+       //-- Petición enviada y recibida. Todo OK!
+       if (m.readyState==4 && m.status==200){
+
+         //-- La respuesta es un objeto JSON
+         var o = JSON.parse(m.responseText)
+
+         //-- Borrar el resultado anterior que hubiese en el párrafo
+         //-- de resultado
+         resultado.innerHTML = "";
+
+         //--Recorrer los productos del objeto JSON
+         for (i=0; i < o.productos.length; i++) {
+
+           //-- Añadir cada producto al párrafo de visualización
+           resultado.innerHTML += o.productos[i];
+
+           //-- Separamos los productos por ',''
+           if (i<o.productos.length-1) {
+             resultado.innerHTML += ', ';
+           }
+         }
+       }
+     }
+
+     //-- Enviar la petición!
+     m.send();
+  }
+
+}
+```
+#### Probándolo todo
 
 TODO
 
