@@ -22,7 +22,7 @@
 ## Práctica 4: Websockets
 
 [L9: Práctica 4-1](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L9:-Pr%C3%A1ctica-4_1)(TODO)  
-[L10: Práctica 4-2](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L10:-Pr%C3%A1ctica-4_2)  
+[L10: Práctica 4-2](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L10:-Pr%C3%A1ctica-4_2)(TODO)   
 
 ## Práctica 5: Electron
 
