@@ -29,6 +29,9 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 TODO
 
 * [Express](https://expressjs.com/)
+  * Hacer hola mundo en express... y probarlo (app.js)
+
+
 
 ## Actividades NO guiadas
 
