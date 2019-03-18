@@ -3,8 +3,8 @@
 # Sesión Laboratorio 12: Práctica 5-2
 
 * **Tiempo**: 2h
-* **Fecha**: Lunes, 01-Abril-2019
-* **Objetivos de la sesión**: 29-Abril-2019 
+* **Fecha**: Lunes, 29-Abril-2019 
+* **Objetivos de la sesión**: 
   * TODO
 
 ## Contenido 
