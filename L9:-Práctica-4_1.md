@@ -192,7 +192,7 @@ La instalación es muy fácil. Sólo hay ejecutar el siguiente **comando**:
 npm install socket.io
 ```
 
-### Puesta en marcha
+#### Puesta en marcha
 
 Además del **servidor** node, en el **cliente** se tiene que ejecutar **otro programa javascript**, que es el que se comunicará con el servidor. Comenzaremos con un fichero de cliente "Hola mundo", que simplemente imprime un mensaje en la consola para comprobar que se ha cargado correctamente. Será nuestro **chat-client.js**
 
