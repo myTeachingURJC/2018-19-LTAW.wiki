@@ -4,8 +4,10 @@
 
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 25-Marzo-2019
-* **Objetivos de la sesión**: 
-  * TODO
+* **Objetivos de la sesión**:
+  * Explicar el enunciado de la práctica 4 
+  * Utilizar express
+  * Aprender a enviar mensajes entre cliente y servidor usando socket.io
 
 ## Contenido 
 
@@ -20,7 +22,7 @@
     * [Detectando la conexión de un cliente](#detectando-la-conexi%C3%B3n-de-un-cliente)
     * [Detectando la desconexión del cliente](#detectando-la-desconexi%C3%B3n-del-cliente)
     * [Envindo mensajes al servidor](#enviando-mensajes-al-servidor)
-* TODO
+    * [Recibiendo mensajes del servidor](#recibiendo-mensajes-del-servidor)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -486,7 +488,7 @@ Y en esta **animación** se puede ver en **funcionamiento**:
 
 ## Actividades NO guiadas
 
-TODO
+* Comenzar con la práctica 4
 
 # Autores
 
