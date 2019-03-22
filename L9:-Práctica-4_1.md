@@ -387,8 +387,101 @@ El **servidor** estará atento al evento **"new_message"**. Cuando se produzca, 
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-4.gif)
 
-TODO
+#### Recibiendo mensajes del servidor
 
+Por último, cada vez que el servidor reciba un mensaje de algún cliente, lo emitirá a todos (incluido el que lo envió). En los clientes cada vez que se reciba un mensaje se mostrará:
+
+```javascript
+function main() {
+  console.log("Hola!!!!-------------")
+
+  //-- Crear el websocket
+  var socket = io();
+
+  //-- Obtener los elementos de interfaz:
+
+  //-- Boton de envio de mensaje
+  var send = document.getElementById('send')
+
+  //-- Parrafo para mostrar mensajes recibidos
+  var display = document.getElementById('display')
+
+  //-- Caja con el mensaje a enviar
+  var msg = document.getElementById("msg")
+
+  //-- Cuando se aprieta el botón de enviar...
+  send.onclick = () => {
+
+    //-- Enviar el mensaje, con el evento "new_message"
+    socket.emit('new_message', msg.value);
+
+    //-- Lo notificamos en la consola del navegador
+    console.log("Mensaje emitido")
+  }
+
+  //-- Cuando se reciba un mensaje del servidor se muestra
+  //-- en el párrafo
+  socket.on('new_message', msg => {
+    display.innerHTML = msg;
+  });
+
+}
+```
+
+Este es el código del **servidor**:
+
+```javascript
+var app = require('express')();
+var http = require('http').Server(app);
+var io = require('socket.io')(http);
+
+//--Servir la pagina principal
+app.get('/', function(req, res){
+  res.sendFile(__dirname + '/index.html');
+  console.log("Página principal: /")
+});
+
+//-- Servir el cliente javascript
+app.get('/chat-client.js', function(req, res){
+  res.sendFile(__dirname + '/chat-client.js');
+  console.log("Fichero js solicituado")
+});
+
+//-- Lanzar el servidor
+http.listen(3000, function(){
+  console.log('listening on *:3000');
+});
+
+
+//-- Evento: Nueva conexion recibida
+//-- Un nuevo cliente se ha conectado!
+io.on('connection', function(socket){
+  console.log('--> Usuario conectado!');
+
+  //-- Detectar si el usuario se ha desconectado
+  socket.on('disconnect', function(){
+    console.log('--> Usuario Desconectado');
+  });
+
+  //-- Detectar si se ha recibido un mensaje del cliente
+  socket.on('new_message', msg => {
+
+    //-- Notificarlo en la consola del servidor
+    console.log("Mensaje recibido: " + msg)
+
+    //-- Emitir un mensaje a todos los clientes conectados
+    io.emit('new_message', msg);
+  })
+
+});
+```
+En este **pantallazo** se muestra el resultado de enviar mensajes desde diferentes clientes
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-06.png)
+
+Y en esta **animación** se puede ver en **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-05.gif)
 
 
 ## Actividades NO guiadas
