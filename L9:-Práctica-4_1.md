@@ -251,6 +251,7 @@ http.listen(3000, function(){
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-01.png)
 
+#### Detectando la conexión de un cliente
 
 TODO
 
