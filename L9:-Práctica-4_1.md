@@ -81,7 +81,9 @@ Ahora al conectarnos en el **navegador** a la URL **localhost:3000** nos aparece
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-01.png)
 
-En esta **animación** lo vemos en acción. Si nos conectamos a un recurso no implementado, express nos infora
+En esta **animación** lo vemos en acción. Si nos conectamos a un recurso no implementado, express nos informa
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-02.gif)
 
 TODO
 
