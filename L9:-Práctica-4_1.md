@@ -172,6 +172,12 @@ http.listen(PORT, function(){
 });
 ```
 
+**Ejecutamos** el servidor y en el **navegador** veremos nuestra página html:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-05.png)
+
+¡Listos para hacer nuestro chat!
+
 ### Socket.io
 
 Los [websockets](https://es.wikipedia.org/wiki/WebSocket) nos permite que haya una comunicación bidireccional entre clientes y servidores a través de HTTP. Gracias a bibliotecas como [Socket.io](https://socket.io/) es muy sencillo su implementación
