@@ -145,6 +145,33 @@ Modificamos el **punto de entrada** pricipal para devolver un fichero html. El *
 </html>
 ```
 
+Y en el **nuevo código** sólo tenemos que invocar a **res.sendFile()** pasándole como argumento el nombre del fichero a devolver
+
+```javascript
+const express = require('express')
+const app = express()
+const http = require('http').Server(app);
+
+//-- Puerto donde lanzar el servidor
+const PORT = 3000
+
+//-- Punto de entrada pricipal
+app.get('/', (req, res) => {
+  res.sendFile(__dirname + '/index.html');
+  console.log("/index.html")
+})
+
+app.get('/woala', (req, res) => {
+  res.send('WOALA!!! Chuck norris approved!!! :-)')
+  console.log("Acceso a /woala")
+})
+
+//-- Lanzar servidor
+http.listen(PORT, function(){
+  console.log('Servidor lanzado en puerto ' + PORT);
+});
+```
+
 ### Socket.io
 
 Los [websockets](https://es.wikipedia.org/wiki/WebSocket) nos permite que haya una comunicación bidireccional entre clientes y servidores a través de HTTP. Gracias a bibliotecas como [Socket.io](https://socket.io/) es muy sencillo su implementación
