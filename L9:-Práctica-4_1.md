@@ -13,6 +13,7 @@
 * [Actividades guiadas](#actividades-guiadas)
   * [Express](#express)
     * [Añadiendo un nuevo punto de entrada](#a%C3%B1adiendo-un-nuevo-punto-de-entrada)
+    * [Devolviendo el fichero index.html](#devolviendo-el-fichero-indexhtml)
   * [Socket.io](#socketio)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
