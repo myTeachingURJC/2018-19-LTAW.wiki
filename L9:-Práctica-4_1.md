@@ -16,6 +16,7 @@
     * [Devolviendo el fichero index.html](#devolviendo-el-fichero-indexhtml)
   * [Socket.io](#socketio)
     * [Instalación](#instalaci%C3%B3n)
+    * [Puesta en marcha](#puesta-en-marcha)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
