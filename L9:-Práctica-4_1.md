@@ -40,7 +40,17 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 Para implementar **servidores web** más fácilmente con **node.js** existen bibliotecas ya creadas, que nos hacen la vida mucho más fácil. Una de ellas es [Express](https://expressjs.com/). Veremos un **ejemplo** de cómo ponerla en marcha
 
+* **Creamos** un directorio de trabajo (por ejemplo test-express) y entramos en él
+* **Instalamos Express** ejecutando el **comando**:
 
+```
+npm install express
+```
+
+* Creamos nuestro **servidor web** con express en el fichero **test.js**. Sólo tendrá el punto de entrada raiz (/). Este es el código
+
+```javascript
+```
 
 TODO
 
