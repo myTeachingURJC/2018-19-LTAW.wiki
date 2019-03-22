@@ -246,8 +246,9 @@ http.listen(3000, function(){
 });
 ```
 
-**Ejecutamos** el servidor y nos conectamos desde el **navegador**. Si abrimos la **consola de Firefox** veremos el mensaje "Hola!!!" que ha escrito nuestro cliente. Se ha transferido correctamente desde el servidor y se ha ejecutado. ¡Estamos listos para probar la biblioteca socket.io!
+**Ejecutamos** el servidor y nos conectamos desde el **navegador**. Si abrimos la **consola de Firefox** veremos el mensaje "Hola!!!" que ha escrito nuestro cliente. Se ha transferido correctamente desde el servidor y se ha ejecutado. **¡Estamos listos para probar la biblioteca socket.io!**
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-01.png)
 
 
 TODO
