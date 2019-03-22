@@ -196,9 +196,30 @@ npm install socket.io
 Además del **servidor** node, en el **cliente** se tiene que ejecutar **otro programa javascript**, que es el que se comunicará con el servidor. Comenzaremos con un fichero de cliente "Hola mundo", que simplemente imprime un mensaje en la consola para comprobar que se ha cargado correctamente. Será nuestro **chat-client.js**
 
 ```javascript
-
+function main() {
+  console.log("Hola!!!!")
+}
 ```
 
+Desde el **index.html** cargamos este javascript, y también la **biblioteca de socket.io** para el cliente
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>MI CHAT</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chat-client.js"></script>
+  </head>
+  <body onload="main();">
+    <p>Plantilla para mi chat....</p>
+    <input id="msg" autocomplete="off" />
+    <button type="button" id="send">SEND</button>
+    <p id="display"></p>
+  </body>
+</html>
+```
 
 
 TODO
