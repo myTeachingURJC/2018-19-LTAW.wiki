@@ -304,11 +304,86 @@ Lo **ejecutamos**. Veremos que nos aparece el mensaje en la **consola del servid
 
 #### Detectando la desconexión del cliente
 
-La desconexión la detectamos con el evento "disconnect". Una vez que la conexión está establecida, si se recibe el evento de desconexion lo notificaremos en la consola. El nuevo servidor es el siguiente:
+La **desconexión** la detectamos con el evento **"disconnect"**. Una vez que la conexión está establecida, si se recibe el evento de desconexion lo **notificaremos en la consola**. El nuevo **servidor** es el siguiente:
 
 ```javascript
+var app = require('express')();
+var http = require('http').Server(app);
+var io = require('socket.io')(http);
 
+//--Servir la pagina principal
+app.get('/', function(req, res){
+  res.sendFile(__dirname + '/index.html');
+  console.log("Página principal: /")
+});
+
+//-- Servir el cliente javascript
+app.get('/chat-client.js', function(req, res){
+  res.sendFile(__dirname + '/chat-client.js');
+  console.log("Fichero js solicituado")
+});
+
+//-- Lanzar el servidor
+http.listen(3000, function(){
+  console.log('listening on *:3000');
+});
+
+//-- Evento: Nueva conexion recibida
+//-- Un nuevo cliente se ha conectado!
+io.on('connection', function(socket){
+  console.log('--> Usuario conectado!');
+
+  //-- Detectar si el usuario se ha desconectado
+  socket.on('disconnect', function(){
+    console.log('--> Usuario Desconectado');
+  });
+  
+});
 ```
+
+Y en esta **animación** se muestra su funcionamiento. Al cerrar las pestañas se **detecta la desconexión**
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-03.gif)
+
+#### Enviando mensajes al servidor
+
+Para **enviar** un mensaje al **servidor** hay que llamar al método **socket.emit()**, pasándo como argumento el nombre del **evento** (usaremos por ejemplo "new_message") y el mensaje a enviar
+
+En el **cliente**, cada vez que apretemos el **botón de SEND** se emitirá el mensaje y se mostrará en la consola el texto "Mensaje emitido"
+
+```javascript
+function main() {
+  console.log("Hola!!!!-------------")
+
+  //-- Crear el websocket
+  var socket = io();
+
+  //-- Obtener los elementos de interfaz:
+
+  //-- Boton de envio de mensaje
+  var send = document.getElementById('send')
+
+  //-- Parrafo para mostrar mensajes recibidos
+  var display = document.getElementById('display')
+
+  //-- Caja con el mensaje a enviar
+  var msg = document.getElementById("msg")
+
+  //-- Cuando se aprieta el botón de enviar...
+  send.onclick = () => {
+
+    //-- Enviar el mensaje, con el evento "new_message"
+    socket.emit('new_message', msg.value);
+
+    //-- Lo notificamos en la consola del navegador
+    console.log("Mensaje emitido")
+  }
+}
+```
+
+El **servidor** estará atento al evento **"new_message"**. Cuando se produzca, recibirá el mensaje y lo **mostrará en la consola**. En esta **animación** se muestra su funcionamiento
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-4.gif)
 
 TODO
 
