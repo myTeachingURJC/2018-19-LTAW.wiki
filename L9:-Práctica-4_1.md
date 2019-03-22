@@ -88,7 +88,7 @@ En esta **animación** lo vemos en acción. Si nos conectamos a un recurso no im
 
 #### Añadiendo un nuevo punto de entrada
 
-Añadir un nuevo **punto de entrada* es tan fácil como invocar la función **app.get()** pasándole como argumento el nombre del recurso. En este código hemos añadido el recurso **/woala**
+Añadir un nuevo **punto de entrada** es tan fácil como invocar la función **app.get()** pasándole como argumento el nombre del recurso. En este código hemos añadido el recurso **/woala**
 
 ```javascript
 const express = require('express')
