@@ -221,6 +221,34 @@ Desde el **index.html** cargamos este javascript, y también la **biblioteca de 
 </html>
 ```
 
+Modificamos el **servidor** para que sirva el fichero chat-client.js
+
+```javascript
+var app = require('express')();
+var http = require('http').Server(app);
+var io = require('socket.io')(http);
+
+//--Servir la pagina principal
+app.get('/', function(req, res){
+  res.sendFile(__dirname + '/index.html');
+  console.log("Página principal: /")
+});
+
+//-- Servir el cliente javascript
+app.get('/chat-client.js', function(req, res){
+  res.sendFile(__dirname + '/chat-client.js');
+  console.log("Fichero js solicituado")
+});
+
+//-- Lanzar el servidor
+http.listen(3000, function(){
+  console.log('listening on *:3000');
+});
+```
+
+**Ejecutamos** el servidor y nos conectamos desde el **navegador**. Si abrimos la **consola de Firefox** veremos el mensaje "Hola!!!" que ha escrito nuestro cliente. Se ha transferido correctamente desde el servidor y se ha ejecutado. ¡Estamos listos para probar la biblioteca socket.io!
+
+
 
 TODO
 
