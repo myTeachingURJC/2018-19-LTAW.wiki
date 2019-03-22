@@ -85,6 +85,35 @@ En esta **animación** lo vemos en acción. Si nos conectamos a un recurso no im
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-02.gif)
 
+#### Añadiendo un nuevo punto de entrada
+
+Añadir un nuevo **punto de entrada* es tan fácil como invocar la función **app.get()** pasándole como argumento el nombre del recurso. En este código hemos añadido el recurso **/woala**
+
+```javascript
+const express = require('express')
+const app = express()
+const http = require('http').Server(app);
+
+//-- Puerto donde lanzar el servidor
+const PORT = 3000
+
+//-- Punto de entrada pricipal
+app.get('/', (req, res) => {
+  res.send('Probando express... ¡¡¡qué fácil!!!')
+  console.log("Acceso a /")
+})
+
+app.get('/woala', (req, res) => {
+  res.send('WOALA!!! Chuck norris approved!!! :-)')
+  console.log("Acceso a /woala")
+})
+
+//-- Lanzar servidor
+http.listen(PORT, function(){
+  console.log('Servidor lanzado en puerto ' + PORT);
+});
+``` 
+
 TODO
 
 
