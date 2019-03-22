@@ -115,6 +115,12 @@ http.listen(PORT, function(){
 });
 ``` 
 
+Lo **ejecutamos** de nuevo y desde el navegador nos conectamos **localhost:3000/woala**
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-03.png)
+
+En esta **animación** lo vemos en funcionamiento
+
 TODO
 
 
