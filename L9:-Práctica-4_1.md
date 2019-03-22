@@ -19,6 +19,7 @@
     * [Puesta en marcha](#puesta-en-marcha)
     * [Detectando la conexión de un cliente](#detectando-la-conexi%C3%B3n-de-un-cliente)
     * [Detectando la desconexión del cliente](#detectando-la-desconexi%C3%B3n-del-cliente)
+    * [Envindo mensajes al servidor](#enviando-mensajes-al-servidor)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
