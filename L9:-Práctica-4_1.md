@@ -254,6 +254,54 @@ http.listen(3000, function(){
 
 #### Detectando la conexión de un cliente
 
+En el **fichero cliente** simplemente creamos un objeto **io**:
+
+```javascript
+function main() {
+  console.log("Hola!!!!")
+
+  //-- Crear un socket.io. Se establece la conexion
+  //-- con el servidor
+  var socket = io();
+}
+```
+
+Y en el servidor se recibirá el **evento connection** cada vez que se conecte un usuario. Lo capturamos con la función **io.on()**. Simplemente lo **notificamos en la consola** para comprobarlo
+
+```javascript
+var app = require('express')();
+var http = require('http').Server(app);
+var io = require('socket.io')(http);
+
+//--Servir la pagina principal
+app.get('/', function(req, res){
+  res.sendFile(__dirname + '/index.html');
+  console.log("Página principal: /")
+});
+
+//-- Servir el cliente javascript
+app.get('/chat-client.js', function(req, res){
+  res.sendFile(__dirname + '/chat-client.js');
+  console.log("Fichero js solicituado")
+});
+
+//-- Lanzar el servidor
+http.listen(3000, function(){
+  console.log('listening on *:3000');
+});
+
+
+//-- Evento: Nueva conexion recibida
+//-- Un nuevo cliente se ha conectado!
+io.on('connection', function(socket){
+  console.log('--> Usuario conectado!');
+});
+```
+
+Lo **ejecutamos**. Veremos que nos aparece el mensaje en la **consola del servidor**. Si abrimos **varias pestañas**, nos aparecerán notificaciones por cada una nueva abierta
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-02.png)
+
 TODO
 
 
