@@ -126,6 +126,10 @@ En esta **animación** lo vemos en funcionamiento
 
 ### Socket.io
 
+Los [websockets](https://es.wikipedia.org/wiki/WebSocket) nos permite que haya una comunicación bidireccional entre clientes y servidores a través de HTTP. Gracias a bibliotecas como [Socket.io](https://socket.io/) es muy sencillo su implementación
+
+
+
 TODO
 
 
