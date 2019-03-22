@@ -35,10 +35,13 @@ El servidor, además, responderá a los **comandos** que empiezan por **/**. Los
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
-TODO
+### Express
 
-* [Express](https://expressjs.com/)
-  * Hacer hola mundo en express... y probarlo (app.js)
+Para implementar servidores más fácilmente con node.js existen bibliotecas ya creadas, que nos hacen la vida mucho más fácil. Una de ellas es [Express](https://expressjs.com/). Veremos un ejemplo de cómo ponerla en marcha
+
+
+
+TODO
 
 
 
