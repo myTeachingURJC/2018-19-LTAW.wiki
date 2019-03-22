@@ -26,10 +26,10 @@ La conexión al servidor será a través del **navegador**. Una vez conectado el
 
 El servidor, además, responderá a los **comandos** que empiezan por **/**. Los comandos implementados serán:
 
-* "/help": Mostrará una lista con todos los comandos soportados
-* "/list": Devolverá el número de usuarios conectados
-* "/hello": El servidor nos devolverá el saludo
-* "/date": Nos devolverá la fecha
+* **/help**: Mostrará una lista con todos los comandos soportados
+* **/list**: Devolverá el número de usuarios conectados
+* **/hello**: El servidor nos devolverá el saludo
+* **/date**: Nos devolverá la fecha
 
 ## Actividades guiadas
 
