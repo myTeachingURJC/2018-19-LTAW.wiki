@@ -124,6 +124,26 @@ En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-04.gif)
 
+#### Devolviendo el fichero index.html
+
+Modificamos el **punto de entrada** pricipal para devolver un fichero html. El **index.hmtl** que usaremos es:
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>MI CHAT</title>
+  </head>
+  <body">
+    <p>Plantilla para mi chat....</p>
+    <input id="msg" autocomplete="off"/>
+    <button type="button" id="send">SEND</button>
+    <p id="display"></p>
+  </body>
+</html>
+```
+
 ### Socket.io
 
 Los [websockets](https://es.wikipedia.org/wiki/WebSocket) nos permite que haya una comunicación bidireccional entre clientes y servidores a través de HTTP. Gracias a bibliotecas como [Socket.io](https://socket.io/) es muy sencillo su implementación
