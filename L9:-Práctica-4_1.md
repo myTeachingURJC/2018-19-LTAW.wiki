@@ -15,6 +15,7 @@
     * [Añadiendo un nuevo punto de entrada](#a%C3%B1adiendo-un-nuevo-punto-de-entrada)
     * [Devolviendo el fichero index.html](#devolviendo-el-fichero-indexhtml)
   * [Socket.io](#socketio)
+    * [Instalación](#instalaci%C3%B3n)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -183,6 +184,20 @@ http.listen(PORT, function(){
 Los [websockets](https://es.wikipedia.org/wiki/WebSocket) nos permite que haya una comunicación bidireccional entre clientes y servidores a través de HTTP. Gracias a bibliotecas como [Socket.io](https://socket.io/) es muy sencillo su implementación
 
 #### Instalación
+
+La instalación es muy fácil. Sólo hay ejecutar el siguiente **comando**:
+
+```
+npm install socket.io
+```
+
+### Puesta en marcha
+
+Además del **servidor** node, en el **cliente** se tiene que ejecutar **otro programa javascript**, que es el que se comunicará con el servidor. Comenzaremos con un fichero de cliente "Hola mundo", que simplemente imprime un mensaje en la consola para comprobar que se ha cargado correctamente. Será nuestro **chat-client.js**
+
+```javascript
+
+```
 
 
 
