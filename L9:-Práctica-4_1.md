@@ -302,6 +302,14 @@ Lo **ejecutamos**. Veremos que nos aparece el mensaje en la **consola del servid
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-02.png)
 
+#### Detectando la desconexión del cliente
+
+La desconexión la detectamos con el evento "disconnect". Una vez que la conexión está establecida, si se recibe el evento de desconexion lo notificaremos en la consola. El nuevo servidor es el siguiente:
+
+```javascript
+
+```
+
 TODO
 
 
