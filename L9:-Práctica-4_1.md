@@ -68,6 +68,17 @@ http.listen(PORT, function(){
 });
 ```
 
+Este programa **lanza el servidor web** en el **puerto 3000**. Mediante **app.get('/')** configuramos la función de **retrollamada** para que se ejecute cada vez que un cliente se conecta a la **página principal**
+
+**Ejecutamos** el programa:
+
+```
+$ node test.js
+Servidor lanzado en puerto 3000
+```
+
+Ahora al conectarnos en el **navegador** a la URL **localhost:3000** nos aparecerá lo siguiente
+
 TODO
 
 
