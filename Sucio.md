@@ -68,3 +68,5 @@ https://electronjs.org/docs/tutorial/quick-start
 https://electronjs.org/blog/simple-samples
 
 https://electronjs.org/docs/tutorial/application-distribution
+
+https://github.com/electron-userland/electron-builder
