@@ -385,7 +385,52 @@ function main() {
 }
 ```
 
-El **servidor** estará atento al evento **"new_message"**. Cuando se produzca, recibirá el mensaje y lo **mostrará en la consola**. En esta **animación** se muestra su funcionamiento
+El **servidor** estará atento al evento **"new_message"**. Cuando se produzca, recibirá el mensaje y lo **mostrará en la consola**. El código queda así:
+
+```javascript
+var app = require('express')();
+var http = require('http').Server(app);
+var io = require('socket.io')(http);
+
+//--Servir la pagina principal
+app.get('/', function(req, res){
+  res.sendFile(__dirname + '/index.html');
+  console.log("Página principal2: /")
+});
+
+//-- Servir el cliente javascript
+app.get('/chat-client.js', function(req, res){
+  res.sendFile(__dirname + '/chat-client.js');
+  console.log("Fichero js solicituado")
+});
+
+//-- Lanzar el servidor
+http.listen(3000, function(){
+  console.log('listening on *:3000');
+});
+
+//-- Evento: Nueva conexion recibida
+//-- Un nuevo cliente se ha conectado!
+io.on('connection', function(socket){
+  console.log('--> Usuario conectado!');
+
+  //-- Detectar si el usuario se ha desconectado
+  socket.on('disconnect', function(){
+    console.log('--> Usuario Desconectado');
+  });
+
+  //-- Detectar si se ha recibido un mensaje del cliente
+   socket.on('new_message', msg => {
+
+   //-- Notificarlo en la consola del servidor
+   console.log("Mensaje recibido: " + msg)
+ });
+
+});
+
+```
+
+En esta **animación** se muestra su funcionamiento
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-4.gif)
 
