@@ -44,6 +44,17 @@ https://www.npmjs.com/package/cookie
 
 2 semanas: 25 marzo y 1 abril
 
+Para añadir elementos li a ul en javascript:
+
+https://stackoverflow.com/questions/20673959/how-to-add-new-li-to-ul-onclick-with-javascript
+
+El codigo es este:
+
+var ul = document.getElementById("list");
+  var li = document.createElement("li");
+  li.appendChild(document.createTextNode("Four"));
+  ul.appendChild(li);
+
 ¿Metemos también webRTC?
 2 https://bitbucket.org/webrtc/codelab/
 
