@@ -5,28 +5,12 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 01-Abril-2019
 * **Objetivos de la sesión**: 
-  * TODO
-
-## Contenido 
-
-* [Actividades guiadas](#actividades-guiadas)
-* TODO
-* [Actividades NO guiadas](#actividades-no-guiadas)
-* [Autores](#autores)
-* [Licencia](#licencia)
-* [Enlaces](#enlaces)
-
-
-## Actividades guiadas
-
-Actividades **guiadas** por el profesor. Haremos lo siguiente:
-
-TODO
+  * Continuar con la práctica 4
 
 
 ## Actividades NO guiadas
 
-TODO
+* Continuar con la práctica 4. Esta es la última sesión dedicada a esta práctica
 
 # Autores
 
