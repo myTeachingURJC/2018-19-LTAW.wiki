@@ -31,7 +31,7 @@
 
 ## Enunciado Práctica 4
 
-Hacer un **chat** en el que multiples usuarios puedan hablar entre sí. Primero hay que lanzar el servidor (hecho con node) al que se conectarán los **usuarios**. Cada vez que un usuario se conecte el servidor le enviará un **mensaje de Bienvenida**, y anunciará al resto de participantes que se ha conectado alguien nuevo
+Hacer un **chat** en el que múltiples usuarios puedan hablar entre sí. Primero hay que lanzar el servidor (hecho con node) al que se conectarán los **usuarios**. Cada vez que un usuario se conecte el servidor le enviará un **mensaje de Bienvenida**, y anunciará al resto de participantes que se ha conectado alguien nuevo
 
 La conexión al servidor será a través del **navegador**. Una vez conectado el servidor devuelve la página html y los ficheros javascript y de estilo necesarios
 
