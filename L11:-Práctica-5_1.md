@@ -22,12 +22,23 @@
 
 TODO
 
+* Convertir el cliente del chat de la práctica 4 en una aplicación ejecutable con electron
+
 ## Actividades guiadas
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
+### Programa javascript de prueba, en el navegador
+
+
+TODO
+### Convirtiéndolo en una aplicación independiente, con electron
+
 TODO
 
+### Distribuyendo la aplicación, en Linux
+
+TODO
 
 ## Actividades NO guiadas
 
