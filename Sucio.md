@@ -70,3 +70,6 @@ https://electronjs.org/blog/simple-samples
 https://electronjs.org/docs/tutorial/application-distribution
 
 https://github.com/electron-userland/electron-builder
+
+https://github.com/AppImage/AppImageKit/wiki/Bundling-Electron-apps
+
