@@ -18,6 +18,7 @@
   * [Creando la ventana principal](#creando-la-ventana-principal)
   * [Definiendo la interfaz en html](#definiendo-la-interfaz-en-html)
   * [Dando estilo](#dando-estilo)
+  * [Javascript de control de la interfaz gráfica](#javascript-de-control-de-la-interfaz-gr%C3%A1fica)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
