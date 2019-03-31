@@ -107,6 +107,10 @@ Lo **ejecutamos**:
 
 Efectivamente vemos la traza de Ready. **¡Nuestro código ya tiene el control!**
 
+### Creando la ventana principal
+
+(TODO)
+
 ### Programa javascript de prueba, en el navegador
 
 
