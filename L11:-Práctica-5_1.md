@@ -319,7 +319,7 @@ Una vez arrancada la aplicación, cada vez que se **apriete el botón** veremos 
 
 También veremos en la consola unos **warning de seguridad**. De momento no nos preocupamos por ellos
 
-(Screenshot)
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-10.png)
 
 (Animación)
 
