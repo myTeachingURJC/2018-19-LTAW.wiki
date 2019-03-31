@@ -142,6 +142,35 @@ En esta **animación** se muestra en **funcionamiento**:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-06.gif)
 
+Este **menú** por defecto lo podemos **eliminar** invocando a **setMenuBarVisibility(false)**. El código sería el siguiente:
+
+```js
+const electron = require('electron')
+
+console.log("Arrancando electron...")
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', ()=>{
+  console.log("Evento Ready!")
+
+  // Crear la ventana principal de nuestra Interfaz Gráfica
+  win = new electron.BrowserWindow({
+    width: 600,
+    height: 400
+  })
+
+  //-- En la parte superior se nos ha creado el menu
+  //-- por defecto
+  //-- Si lo queremos quitar, hay que añadir esta línea
+  win.setMenuBarVisibility(false)
+})
+```
+
+No obstante, como ahora estamos aprendiendo, **es mejor dejarlo**. En el **menú Help** encontraremos los enlaces a la documentación de electron y también necesitaremos el acceso a las **herramientas del desarrollador** (developers tools), en el **menú View**
+
+
+
 (TODO)
 
 ### Programa javascript de prueba, en el navegador
