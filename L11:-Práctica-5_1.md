@@ -15,6 +15,7 @@
   * [Arrancando electron](#arrancando-electron)
   * [Programa javascript de prueba, en el navegador](#programa-javascript-de-prueba-en-el-navegador)
   * [El evento Ready](#el-evento-ready)
+  * [Creando la ventana principal](#creando-la-ventana-principal)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
