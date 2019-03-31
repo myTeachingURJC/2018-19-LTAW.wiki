@@ -321,9 +321,11 @@ También veremos en la consola unos **warning de seguridad**. De momento no nos 
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-10.png)
 
-(Animación)
+En esta **animación** se muestra en funcionamiento. También se **abre la consola** para ver las trazas que aparecen al apretar el botón
 
-TODO
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-11.gif)
+
+**¡Ya tenemos nuestra primera app en electron funcionando!**
 
 ### Distribuyendo la aplicación, en Linux
 
