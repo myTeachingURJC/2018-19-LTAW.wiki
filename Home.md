@@ -28,7 +28,7 @@
 * **Práctica 2**: [Django](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica_2_1)
 * **Práctica 3**: [Interacción Cliente-Servidor](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L7:-Pr%C3%A1ctica-3-1)
 * **Práctica 4**: [WebSockets](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L9:-Pr%C3%A1ctica-4_1)
-* Práctica 5: Electron
+* **Práctica 5**: [Electron](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L11:-Pr%C3%A1ctica-5_1)
 
 # Profesores
 
