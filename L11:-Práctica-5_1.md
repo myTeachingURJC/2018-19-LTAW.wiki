@@ -273,13 +273,6 @@ Y la **aplicación** ahora se ve así:
 
 ### Javascript de control de la interfaz gráfica
 
-
-
-
-
-TODO
-### Convirtiéndolo en una aplicación independiente, con electron
-
 TODO
 
 ### Distribuyendo la aplicación, en Linux
