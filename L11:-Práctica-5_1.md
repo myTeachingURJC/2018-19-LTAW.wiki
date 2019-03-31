@@ -103,9 +103,9 @@ electron.app.on('ready', ()=>{
 
 Lo **ejecutamos**:
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-04.png)
 
-
-(Screenshot)
+Efectivamente vemos la traza de Ready. **¡Nuestro código ya tiene el control!**
 
 ### Programa javascript de prueba, en el navegador
 
