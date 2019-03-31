@@ -12,6 +12,7 @@
 * [Enunciado práctica 5](#enunciado-pr%C3%A1ctica-5)
 * [Actividades guiadas](#actividades-guiadas)
   * [Instalando electron](#instalando-electron)
+  * [Arrancando electron](#arrancando-electron)
   * [Programa javascript de prueba, en el navegador](#programa-javascript-de-prueba-en-el-navegador)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
