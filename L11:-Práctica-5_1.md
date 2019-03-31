@@ -333,7 +333,7 @@ Para **distribuir** nuestra aplicación, y que se pueda ejecutar en otros ordena
 
 Para el caso de **Linux**, nos bajamos este fichero: [electron-v4.1.3-linux-x64.zip](electron-v4.1.3-linux-x64.zip) y lo descomprimimos y entramos en la carpeta
 
-Dentro de **resources** creamos la carpeta **app** y ahí colocamos todos nuestros ficheros fuente
+Dentro de **resources** creamos la carpeta **app** y ahí colocamos todos nuestros **ficheros fuente**
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-12.png)
 
