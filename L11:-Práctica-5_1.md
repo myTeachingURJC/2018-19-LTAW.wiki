@@ -5,7 +5,8 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 08-Abril-2019
 * **Objetivos de la sesión**: 
-  * TODO
+  * Enunciado de la práctica 5
+  * Aprender a hacer nuestra primera aplicación con electron
 
 ## Contenido 
 
@@ -28,9 +29,7 @@
 
 ## Enunciado Práctica 5
 
-TODO
-
-* Convertir el cliente del chat de la práctica 4 en una aplicación ejecutable con electron
+Converir el **cliente del chat** de la **práctica 4** en una **aplicación nativa ejecutable**, con **electron**.  Por un lado se deberá **lanzar el servidor**, al que se podrán conectar clientes web como en la práctica 4. En esta práctica añadimos un cliente nuevo: el nativo, que tendrá la misma apariencia que en la práctica 4, pero que no se lanzará desde el navegador
 
 ## Actividades guiadas
 
@@ -343,7 +342,18 @@ En la **carpeta principal** renombramos el ejecutable **electron** al nombre que
 
 ## Actividades NO guiadas
 
-TODO
+* Empezar con la práctica 5
+* Ahora el **cliente nativo** es otra aplicación en node. Para comunicarte con los **websockets** con el servidor tendrás que instalar el **paquete socket.io-client**
+
+```
+npm install socket.io-client
+```
+* Para que el cliente **establezca la conexión con el servidor** necesitarás estas dos líneas:
+
+```js
+const io = require('socket.io-client');
+const socket = io('http://localhost:3000');
+```
 
 # Autores
 
