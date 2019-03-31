@@ -27,11 +27,21 @@ TODO
 
 ## Actividades guiadas
 
-Actividades **guiadas** por el profesor. Haremos lo siguiente:
+Actividades **guiadas** por el profesor. Comenzaremos por hacer un ejemplo "hola mundo" en el **navegador**, en javascript, que luego convertiremos a una **aplicación ejecutable** usando **electron**
+
+### Instalando electron
+
+Empezamos nuestro proyecto. Lo primero será instalar electron. Es muy fácil: es un paquete que se instala con npm. Creamos un directorio nuevo donde hacer el proyecto de prueba, entramos en él y ejecutamos:
+
+```
+npm install electron
+```
+
+
 
 ### Programa javascript de prueba, en el navegador
 
-Comenzaremos por hacer un ejemplo "hola mundo" en el **navegador**, en javascript, que luego convertiremos a una **aplicación ejecutable** usando **electron**
+
 
 
 
