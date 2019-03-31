@@ -171,6 +171,10 @@ No obstante, como ahora estamos aprendiendo, **es mejor dejarlo**. En el **menú
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-07.png)
 
+### Definiendo la interfaz en HTML
+
+TODO
+
 ### Programa javascript de prueba, en el navegador
 
 
