@@ -295,7 +295,25 @@ function main()
 }
 ```
 
+Modificamos el fichero **index.html** para que se **cargue** el **fichero app.js** y se invoque a la **función main** cuando se termine de visualizar la **página** en la ventana principal
 
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>TEST!</title>
+    <link rel="stylesheet" href="mycss.css">
+    <script src="app.js"></script>
+  </head>
+  <body onload="main();">
+    <h3>MI PRIMERA APP EN ELECTRON!!!</h3>
+    <br>
+    <button type="button" id="button">Click</button>
+    <p id="display"> </p>
+  </body>
+</html>
+```
 
 TODO
 
