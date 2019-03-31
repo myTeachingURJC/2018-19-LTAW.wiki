@@ -43,7 +43,9 @@ Esto es lo que aparece en el **terminal**. No nos preocupamos por los warnings q
 
 En el **directorio** de nuestro proyecto nos aparecerán dos elementos: el directorio node_modules y el fichero package-lock.json
 
-(Screenshot)
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-02.png)
+
+(TODO)
 
 
 ### Programa javascript de prueba, en el navegador
