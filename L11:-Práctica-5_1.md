@@ -138,6 +138,10 @@ La **ventana** que se nos crea está en **blanco**, porque todavía **no hemos a
 
 Nuestra aplicación todavía no hace nada pero... **¡Hemos creado nuestra primera aplicación gráfica multiplataforma!**
 
+En esta **animación** se muestra en **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-06.gif)
+
 (TODO)
 
 ### Programa javascript de prueba, en el navegador
