@@ -84,6 +84,26 @@ En el **terminal** veremos esto:
 
 El programa **no termina**, sino que el control lo toma electron y se queda esperando a que ocurran eventos. Para terminarlo hay que pulsar **ctrl-c**
 
+### El evento ready
+
+La aplicación principal de electron la controlamos con el objeto electron.app. Lo primero que hacemos es capturar el evento "ready". Nos indica que está todo inicializado y listo para ejecutar nuestro código. Como siempre, de momento colocamos sólo una traza para ver lo que está pasando. El código de **main.js** es ahora:
+
+```javascript
+const electron = require('electron')
+
+console.log("Arrancando electron...")
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', ()=>{
+  console.log("Evento Ready!")
+})
+```
+
+Lo **ejecutamos**:
+
+(Screenshot)
+
 ### Programa javascript de prueba, en el navegador
 
 
