@@ -174,6 +174,55 @@ No obstante, como ahora estamos aprendiendo, **es mejor dejarlo**. En el **menú
 
 ### Definiendo la interfaz en HTML
 
+Ahora ya podemos definir la **interfaz** de nuestra app en **HTML**, igual que se hace en las páginas web. En el fichero index.html creamos este página:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>TEST!</title>
+  </head>
+  <body>
+    <h3>MI PRIMERA APP EN ELECTRON!!!</h3>
+    <button type="button" id="button">Click</button>
+    <p id="display"></p>
+  </body>
+</html>  
+```
+
+Utilizamos el método **loadFile()** para cargar el **index.html** y que se renderice en nuestra ventana
+
+```js
+const electron = require('electron')
+
+console.log("Arrancando electron...")
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', ()=>{
+  console.log("Evento Ready!")
+
+  // Crear la ventana principal de nuestra Interfaz Gráfica
+  win = new electron.BrowserWindow({
+    width: 600,
+    height: 400
+  })
+
+  //-- En la parte superior se nos ha creado el menu
+  //-- por defecto
+  //-- Si lo queremos quitar, hay que añadir esta línea
+  //win.setMenuBarVisibility(false)
+
+  //-- Cargar la interfaz gráfica, que se encuentra en el
+  //-- fichero index.html
+  win.loadFile('index.html')
+})
+```
+
+Al **ejecutarlo**, la **ventana** que aparece tiene esta pinta:
+
+(Screenshot)
 
 TODO
 
