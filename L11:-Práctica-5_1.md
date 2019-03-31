@@ -31,12 +31,19 @@ Actividades **guiadas** por el profesor. Comenzaremos por hacer un ejemplo "hola
 
 ### Instalando electron
 
-Empezamos nuestro proyecto. Lo primero será instalar electron. Es muy fácil: es un paquete que se instala con npm. Creamos un directorio nuevo donde hacer el proyecto de prueba, entramos en él y ejecutamos:
+Empezamos nuestro proyecto. Lo primero será **instalar electron**. Es muy fácil: es un paquete que se instala con **npm**. Creamos un directorio nuevo donde hacer el proyecto de prueba, entramos en él y **ejecutamos** este comando en el **terminal**:
 
 ```
 npm install electron
 ```
 
+Esto es lo que aparece en el **terminal**. No nos preocupamos por los warnings que aparecen:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-01.png)
+
+En el **directorio** de nuestro proyecto nos aparecerán dos elementos: el directorio node_modules y el fichero package-lock.json
+
+(Screenshot)
 
 
 ### Programa javascript de prueba, en el navegador
