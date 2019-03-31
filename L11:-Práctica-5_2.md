@@ -5,28 +5,13 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 29-Abril-2019 
 * **Objetivos de la sesión**: 
-  * TODO
-
-## Contenido 
-
-* [Actividades guiadas](#actividades-guiadas)
-* TODO
-* [Actividades NO guiadas](#actividades-no-guiadas)
-* [Autores](#autores)
-* [Licencia](#licencia)
-* [Enlaces](#enlaces)
-
-
-## Actividades guiadas
-
-Actividades **guiadas** por el profesor. Haremos lo siguiente:
-
-TODO
-
+  * Terminar la práctica 5
+  
 
 ## Actividades NO guiadas
 
-TODO
+* Continuar con la práctica 5
+* ¡Enhorabuena! ¡Has completado la asignatura del Laboratorio de Tecnologías Audiovisuales Web! :-)
 
 # Autores
 
