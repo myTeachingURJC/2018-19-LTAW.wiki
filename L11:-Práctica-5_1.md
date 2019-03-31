@@ -270,8 +270,32 @@ Y la **aplicación** ahora se ve así:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-09.png)
 
-
 ### Javascript de control de la interfaz gráfica
+
+Escribiremos **código javascript** para implementar la funcionalidad del botón, que simplemente **imprimirá** una cadena en el **párrafo** inferior cada vez que se apriete. Lo guardamos en el fichero **app.js**:
+
+```js
+function main()
+{
+  console.log("Estoy en app.js...")
+
+  //-- Obtener los elementos del interfaz, del DOM
+  let button = document.getElementById('button')
+  let display = document.getElementById('display')
+
+  //-- Cuando se aprieta el botón...
+  button.onclick = () => {
+
+    //-- Sacar un mensaje en la consola
+    console.log("click!")
+
+    //-- Añadir la cadena al párrafo
+    display.innerHTML += "holi "
+  }
+}
+```
+
+
 
 TODO
 
