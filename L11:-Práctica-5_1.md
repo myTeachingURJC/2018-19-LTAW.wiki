@@ -112,6 +112,30 @@ Efectivamente vemos la traza de Ready. **¡Nuestro código ya tiene el control!*
 
 ### Creando la ventana principal
 
+La **ventana principal** de nuestra aplicación se crea llamando al método **electron.BrowserWindow()**, al que se le pasa como **parámetro** un **objeto** donde se definen las **propiedades de la ventana**. Nosotros le pasaremos los atributos **width** y **height** para establecer el **tamaño a 600x200**
+
+```js
+const electron = require('electron')
+
+console.log("Arrancando electron...")
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', ()=>{
+  console.log("Evento Ready!")
+
+  // Crear la ventana principal de nuestra Interfaz Gráfica
+  win = new electron.BrowserWindow({
+    width: 600,
+    height: 400
+  })
+})
+```
+
+La **ventana** que se nos crea está en **blanco**, porque todavía **no hemos añadido nada**. Nos aparecerá en su parte superior el **menú por defecto**, que tiene las opciones de **File**, **Edit**, **View**, **Window** y **Help**
+
+(screenshot)
+
 (TODO)
 
 ### Programa javascript de prueba, en el navegador
