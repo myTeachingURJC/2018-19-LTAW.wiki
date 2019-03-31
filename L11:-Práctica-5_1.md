@@ -77,8 +77,11 @@ Se importa el **módulo electron** y se imprime una traza en la consola. Para pr
 npm start
 ```
 
+En el **terminal** veremos esto:
 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-03.png)
 
+(TODO)
 
 ### Programa javascript de prueba, en el navegador
 
