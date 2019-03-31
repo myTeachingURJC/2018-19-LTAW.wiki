@@ -267,7 +267,8 @@ Modificamos el **index.html** para leer esta **hoja de estilo**:
 
 Y la **aplicación** ahora se ve así:
 
-(screenshot)
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-09.png)
+
 
 ### Programa javascript de prueba, en el navegador
 
