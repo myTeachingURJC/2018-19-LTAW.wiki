@@ -331,7 +331,11 @@ En esta **animación** se muestra en funcionamiento. También se **abre la conso
 
 Para **distribuir** nuestra aplicación, y que se pueda ejecutar en otros ordenadores directamente, hay que bajarse primero los [ejecutables de electron](https://github.com/electron/electron/releases)
 
-Para el caso de **Linux**, nos bajamos este fichero: [electron-v4.1.3-linux-x64.zip](electron-v4.1.3-linux-x64.zip) y lo descomprimimos
+Para el caso de **Linux**, nos bajamos este fichero: [electron-v4.1.3-linux-x64.zip](electron-v4.1.3-linux-x64.zip) y lo descomprimimos y entramos en la carpeta
+
+Dentro de **resources** creamos la carpeta **app** y ahí colocamos todos nuestros ficheros fuente
+
+(Screenshot) 
 
 TODO
 
