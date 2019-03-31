@@ -337,10 +337,9 @@ Dentro de **resources** creamos la carpeta **app** y ahí colocamos todos nuestr
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-12.png)
 
-En la carpeta principal renombramos el ejecutable electron al nombre que queramos, por ejemplo **mi_app**, y lo lanzamos
+En la **carpeta principal** renombramos el ejecutable **electron** al nombre que queramos, por ejemplo **mi_app**, y lo lanzamos
 
-
-TODO
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-13.gif)
 
 ## Actividades NO guiadas
 
