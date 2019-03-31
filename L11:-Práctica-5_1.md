@@ -270,7 +270,7 @@ Y la **aplicación** ahora se ve así:
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-09.png)
 
 
-### Programa javascript de prueba, en el navegador
+### Javascrip de control de la interfaz gráfica
 
 
 
