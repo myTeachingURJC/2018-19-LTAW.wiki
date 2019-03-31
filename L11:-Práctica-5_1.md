@@ -226,6 +226,25 @@ Al **ejecutarlo**, la **ventana** que aparece tiene esta pinta:
 
 Si apretamos el **botón** no sucede nada todavía, porque no lo hemos programado
 
+### Dando estilo
+
+El **estilo** se lo damos igual que en cualquier página html: usando una **hoja de estilo** en css. Creamos el fichero **mycss.css**:
+
+```css
+h3 {
+  margin: auto;
+  width: 93%;
+  padding: 20px;
+  background-color: lightgreen;
+  border-radius: 10px;
+}
+
+#display {
+    border: 2px solid lightblue;
+    padding: 10px;
+}
+```
+
 ### Programa javascript de prueba, en el navegador
 
 
