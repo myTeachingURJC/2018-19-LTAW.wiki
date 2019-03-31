@@ -16,6 +16,7 @@
   * [Programa javascript de prueba, en el navegador](#programa-javascript-de-prueba-en-el-navegador)
   * [El evento Ready](#el-evento-ready)
   * [Creando la ventana principal](#creando-la-ventana-principal)
+  * [Definiendo la interfaz en html](#definiendo-la-interfaz-en-html)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -172,6 +173,7 @@ No obstante, como ahora estamos aprendiendo, **es mejor dejarlo**. En el **menú
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-07.png)
 
 ### Definiendo la interfaz en HTML
+
 
 TODO
 
