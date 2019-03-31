@@ -315,6 +315,14 @@ Modificamos el fichero **index.html** para que se **cargue** el **fichero app.js
 </html>
 ```
 
+Una vez arrancada la aplicación, cada vez que se **apriete el botón** veremos aparecer una nueva **cadena** en el **párrafo interior**, así como una **traza en la consola**. Todas las llamadas a **console.log()** desde app.js se visualizarán en la consola de la ventana principal (que es en realidad un navegador)
+
+También veremos en la consola unos **warning de seguridad**. De momento no nos preocupamos por ellos
+
+(Screenshot)
+
+(Animación)
+
 TODO
 
 ### Distribuyendo la aplicación, en Linux
