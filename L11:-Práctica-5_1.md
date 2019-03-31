@@ -42,7 +42,7 @@ Esto es lo que aparece en el **terminal**. No nos preocupamos por los warnings q
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-01.png)
 
-En el **directorio** de nuestro proyecto nos aparecerán dos elementos: el directorio node_modules y el fichero package-lock.json
+En el **directorio** de nuestro proyecto nos aparecerán dos elementos: el directorio **node_modules** y el fichero **package-lock.json**
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-02.png)
 
