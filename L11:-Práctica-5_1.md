@@ -222,7 +222,7 @@ electron.app.on('ready', ()=>{
 
 Al **ejecutarlo**, la **ventana** que aparece tiene esta pinta:
 
-(Screenshot)
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-08.png)
 
 TODO
 
