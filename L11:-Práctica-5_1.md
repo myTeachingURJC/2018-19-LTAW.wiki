@@ -224,7 +224,7 @@ Al **ejecutarlo**, la **ventana** que aparece tiene esta pinta:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-08.png)
 
-TODO
+Si apretamos el **botón** no sucede nada todavía, porque no lo hemos programado
 
 ### Programa javascript de prueba, en el navegador
 
