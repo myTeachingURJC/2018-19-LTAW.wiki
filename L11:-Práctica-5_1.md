@@ -134,7 +134,9 @@ electron.app.on('ready', ()=>{
 
 La **ventana** que se nos crea está en **blanco**, porque todavía **no hemos añadido nada**. Nos aparecerá en su parte superior el **menú por defecto**, que tiene las opciones de **File**, **Edit**, **View**, **Window** y **Help**
 
-(screenshot)
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-05.png)
+
+Nuestra aplicación todavía no hace nada pero... **¡Hemos creado nuestra primera aplicación gráfica multiplataforma!**
 
 (TODO)
 
