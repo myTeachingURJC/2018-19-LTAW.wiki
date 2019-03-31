@@ -26,8 +26,8 @@
 
 ## Práctica 5: Electron
 
-[L11: Práctica 5-1](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L11:-Pr%C3%A1ctica-5_1)(TODO)  
-[L12: Práctica 5-2](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L11:-Pr%C3%A1ctica-5_2)(TODO)
+[L11: Práctica 5-1](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L11:-Pr%C3%A1ctica-5_1)  
+[L12: Práctica 5-2](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L11:-Pr%C3%A1ctica-5_2)  
 
 ## Examenes
 
