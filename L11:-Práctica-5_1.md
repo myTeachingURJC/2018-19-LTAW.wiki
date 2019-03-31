@@ -82,7 +82,7 @@ En el **terminal** veremos esto:
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-03.png)
 
-(TODO)
+El programa **no termina**, sino que el control lo toma electron y se queda esperando a que ocurran eventos. Para terminarlo hay que pulsar **ctrl-c**
 
 ### Programa javascript de prueba, en el navegador
 
