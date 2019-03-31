@@ -246,6 +246,29 @@ h3 {
 }
 ```
 
+Modificamos el **index.html** para leer esta **hoja de estilo**:
+
+```htlm
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>TEST!</title>
+    <link rel="stylesheet" href="mycss.css">
+  </head>
+  <body">
+    <h3>MI PRIMERA APP EN ELECTRON!!!</h3>
+    <br>
+    <button type="button" id="button">Click</button>
+    <p id="display"> </p>
+  </body>
+</html>
+```
+
+Y la **aplicación** ahora se ve así:
+
+(screenshot)
+
 ### Programa javascript de prueba, en el navegador
 
 
