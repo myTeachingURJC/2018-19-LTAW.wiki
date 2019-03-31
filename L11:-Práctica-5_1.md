@@ -66,6 +66,8 @@ Creamos el fichero **package.json** con el siguiente contenido:
 }
 ```
 
+Ahora que ya sabemos más, nos damos cuenta de que el package.json está en formato JSON, que ya conocemos. Se está declarando un **objeto** con cuatro **propiedades**: name, version, main y scripts. Esta última propiedad es a su vez otro **objeto**, con la propiedad **start**
+
 Nuestro programa se almacenará en el fichero **main.js**, que de momento sólo tendrá lo siguiente:
 
 ```javascript
