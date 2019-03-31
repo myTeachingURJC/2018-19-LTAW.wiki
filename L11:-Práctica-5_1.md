@@ -31,6 +31,9 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 ### Programa javascript de prueba, en el navegador
 
+Comenzaremos por hacer un ejemplo "hola mundo" en el **navegador**, en javascript, que luego convertiremos a una **aplicación ejecutable** usando **electron**
+
+
 
 TODO
 ### Convirtiéndolo en una aplicación independiente, con electron
