@@ -46,9 +46,6 @@ En el **directorio** de nuestro proyecto nos aparecerán dos elementos: el direc
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-02.png)
 
-(TODO)
-
-
 ### Programa javascript de prueba, en el navegador
 
 
