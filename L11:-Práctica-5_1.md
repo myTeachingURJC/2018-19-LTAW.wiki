@@ -335,7 +335,10 @@ Para el caso de **Linux**, nos bajamos este fichero: [electron-v4.1.3-linux-x64.
 
 Dentro de **resources** creamos la carpeta **app** y ahí colocamos todos nuestros ficheros fuente
 
-(Screenshot) 
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-12.png)
+
+En la carpeta principal renombramos el ejecutable electron al nombre que queramos, por ejemplo **mi_app**, y lo lanzamos
+
 
 TODO
 
