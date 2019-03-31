@@ -169,9 +169,7 @@ electron.app.on('ready', ()=>{
 
 No obstante, como ahora estamos aprendiendo, **es mejor dejarlo**. En el **menú Help** encontraremos los enlaces a la documentación de electron y también necesitaremos el acceso a las **herramientas del desarrollador** (developers tools), en el **menú View**
 
-
-
-(TODO)
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-07.png)
 
 ### Programa javascript de prueba, en el navegador
 
