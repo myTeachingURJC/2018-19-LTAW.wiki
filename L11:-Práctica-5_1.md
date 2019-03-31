@@ -17,6 +17,7 @@
   * [El evento Ready](#el-evento-ready)
   * [Creando la ventana principal](#creando-la-ventana-principal)
   * [Definiendo la interfaz en html](#definiendo-la-interfaz-en-html)
+  * [Dando estilo](#dando-estilo)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
