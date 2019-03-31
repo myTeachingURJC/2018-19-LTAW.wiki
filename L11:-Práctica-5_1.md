@@ -46,6 +46,40 @@ En el **directorio** de nuestro proyecto nos aparecerán dos elementos: el direc
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L11-Practica-5/electron-02.png)
 
+### Arrancando electron
+
+Nuestro primer **hola mundo** simplemente sacará un **mensaje por la consola**. Lo usaremos para comprobar que electron se ha instalado bien y que todo está funcionando
+
+Creamos el fichero **package.json** con el siguiente contenido:
+
+```json
+{
+  "name": "mi-electron-app",
+  "version": "0.1.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  }
+}
+```
+
+Nuestro programa se almacenará en el fichero **main.js**, que de momento sólo tendrá lo siguiente:
+
+```javascript
+const electron = require('electron')
+
+console.log("Arrancando electron...")
+```
+
+Se importa el **módulo electron** y se imprime una traza en la consola. Para probarlo hay que **ejecutar** el siguiente **comando**:
+
+```
+npm start
+```
+
+
+
+
 ### Programa javascript de prueba, en el navegador
 
 
