@@ -249,7 +249,7 @@ h3 {
 
 Modificamos el **index.html** para leer esta **hoja de estilo**:
 
-```htlm
+```html
 <!DOCTYPE html>
 <html lang="es" dir="ltr">
   <head>
