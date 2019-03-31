@@ -19,7 +19,7 @@
   * [Definiendo la interfaz en html](#definiendo-la-interfaz-en-html)
   * [Dando estilo](#dando-estilo)
   * [Javascript de control de la interfaz gráfica](#javascript-de-control-de-la-interfaz-gr%C3%A1fica)
-  * [Distribuyendo la aplicación en Linux](#distribuyendo-la-aplicaci%C3%B3n-en-linux)
+  * [Distribuyendo la aplicación](#distribuyendo-la-aplicaci%C3%B3n)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
