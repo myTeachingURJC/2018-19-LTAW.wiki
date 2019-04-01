@@ -56,7 +56,9 @@ var ul = document.getElementById("list");
   ul.appendChild(li);
 
 ¿Metemos también webRTC?
-2 https://bitbucket.org/webrtc/codelab/
+https://bitbucket.org/webrtc/codelab/
+
+https://www.html5rocks.com/en/tutorials/webrtc/basics/
 
 ## Práctica 5: Electron
 
