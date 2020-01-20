@@ -1,9 +1,11 @@
 # Sesión Laboratorio 1: Práctica 1-1
 
 * **Tiempo**: 2h
+* **Fechas**: Lunes, 27 de Enero de 2020
 * **Objetivos de la sesión**: 
+  * Enunciado de la práctica 1
   * Toma de contacto con node
-  * Aprender a manejar github desde Atom
+  * Recordar el uso de github desde Atom
   * Saber hacer programas simples con node
   * Poner en marcha un servidor web muy básico
 
@@ -31,16 +33,16 @@
 
 ## Enunciado Práctica 1
 
-Construir un **servidor web** usando **Node.js**, que sirva las páginas de la **web de una tienda**. Las páginas serán **estáticas** (en HTML), y consistirán en textos, fotos y vídeos enlazados, compartiendo una **hoja de estilo**
+Construir un **servidor web** usando **Node.js**, que sirva las páginas de la **web de una tienda**. Las páginas serán **estáticas** (en HTML), y consistirán en textos, fotos y vídeos enlazados, compartiendo una **hoja de estilo**. En la tienda deberá haber al menos **3 productos**, cada uno con su propia página
 
 ### Componentes obligatorios
 
-* Usar el móudlo http de Node.js
-* Documentos HTML, horas de estilo (.css), vídeo, audio e imágenes
+* Usar el **módulo http** de Node.js
+* Documentos HTML, hojas de estilo (.css) e imágenes
 
 ## Herramientas
 
-Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), [Github](https://github.com) y [Node.js](https://nodejs.org/es/) (V10.15.0LTS)
+Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), [Github](https://github.com) y [Node.js](https://nodejs.org/es/) (V13.6.0)
 
 ## Actividades guiadas
 
